@@ -51,17 +51,6 @@ Read 00 first, then 01–06 in sequence with corresponding practice. Notebook 07
 
 These are not required for the first pass through strings. Revisit them after the named prerequisite. Some concept notebooks introduce the techniques early; do not get stuck on a hard problem while learning basic string operations.
 
-## 5. How to study independently
-
-1. Read a concept, predict the code output, and run its examples.
-2. Attempt the matching question without reading the answer. Write a correct baseline.
-3. Identify repeated work and derive the invariant for an improved approach.
-4. Code the recommended method, then compare with the supplied alternatives and assertions.
-5. State time and auxiliary space, including string slicing and immutability costs. Explain the solution in your own simple English.
-6. After the 32 foundation and strengthening questions, revise the cheat sheet and attempt 10–15 unseen problems using patterns you know. Revisit later applications as prerequisites are completed.
-
-You do not need to memorize 119 functions. Understand why each approach works and when to choose it. A fixed question list cannot guarantee every possible interview problem.
-
 **[Full question-by-question checklist](questions/README.md)** · [Back to Foundations](../README.md)
 
 Next: Hashing, then Recursion.
