@@ -56,16 +56,6 @@ These are previews, not prerequisites for finishing the Recursion foundation. Re
 
 First finish the 19 must-do and 5 strengthening questions. Each question has all meaningful approaches in one code cell, shared assertions, a dry run and a single simple-English interview paragraph. For recursion, the practical optimal solution may be iterative. Completing a fixed question list is not a guarantee of mastery.
 
-## 6. Run the examples
-
-Run each notebook from top to bottom in VS Code. To execute all concept and practice code cells using the Python standard library, run from the repository root:
-
-```bash
-python3 01_foundations/05_recursion/verify_notebooks.py
-```
-
-The script reports the notebook and cell if execution fails. Slow baselines are for small inputs; do not disable assertions or blindly increase the recursion limit.
-
 **[Open the full question-by-question practice checklist](questions/README.md)** · [Study standard](../../00_guide/dsa_study_format.md) · [Back to Foundations](../README.md)
 
 Next: [Core problem-solving patterns](../../02_core_problem_solving_patterns/README.md), beginning with Sorting.
