@@ -1,6 +1,6 @@
 # Strings — Practice roadmap and question checklist
 
-**38 questions · 10 focused notebooks · 118 complete Python implementations.** Each question has the same five-section interview format as Arrays. Only meaningful alternatives are included; methods with identical asymptotic bounds may teach different trade-offs.
+**38 questions · 10 focused notebooks · 119 complete Python implementations.** Each question has the same five-section interview format as Arrays. Only meaningful alternatives are included; methods with identical asymptotic bounds may teach different trade-offs.
 
 [Back to Strings concept roadmap](../README.md)
 
@@ -115,3 +115,6 @@ Review concept notebook(s) 01, 03.
 Tick a question only when you can independently write a valid solution, explain why it works, state complexity, and test edge cases. The code cells include assertions; execute them and add your own tests. Use the single English interview paragraph as a speaking guide, not a script to memorize. Brute-force or exponential solutions are for tiny tests only.
 
 [Revision cheat sheet](../concepts/08_detailed_revision_cheatsheet.ipynb) · [Full concept roadmap](../README.md)
+
+
+[Repository-wide DSA study format](../../../00_guide/dsa_study_format.md)

@@ -1,6 +1,6 @@
 # Strings in Python — DSA learning roadmap
 
-Self-study from Python string fundamentals to interview-ready patterns. **9 concept notebooks · 10 practice notebooks · 38 selected interview questions · 118 solution implementations**, plus introductory drills. All examples use Python 3 and the standard library.
+Self-study from Python string fundamentals to interview-ready patterns. **9 concept notebooks · 10 practice notebooks · 38 selected interview questions · 119 solution implementations**, plus introductory drills. All examples use Python 3 and the standard library.
 
 This chapter follows the Arrays format: problem understanding and clarifying questions, brute force, better approach where useful, recommended/optimal approach, dry run, complete alternative implementations in one executable cell, shared assertions, and a single simple-English interview pitch.
 
@@ -64,7 +64,7 @@ These are not required for the first pass through strings. Revisit them after th
 5. State time and auxiliary space, including string slicing and immutability costs. Explain the solution in your own simple English.
 6. After the 32 foundation and strengthening questions, revise the cheat sheet and attempt 10–15 unseen problems using patterns you know. Revisit later applications as prerequisites are completed.
 
-You do not need to memorize 118 functions. Understand why each approach works and when to choose it. A fixed question list cannot guarantee every possible interview problem.
+You do not need to memorize 119 functions. Understand why each approach works and when to choose it. A fixed question list cannot guarantee every possible interview problem.
 
 ## 6. Run and verify
 
@@ -90,3 +90,6 @@ The script stops at the first exception and identifies the notebook/cell in the 
 **[Full question-by-question checklist](questions/README.md)** · [Back to Foundations](../README.md)
 
 Next: Hashing, then Recursion.
+
+
+[Repository-wide DSA study format](../../00_guide/dsa_study_format.md)
