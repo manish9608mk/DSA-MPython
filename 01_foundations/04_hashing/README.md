@@ -1,9 +1,5 @@
 # Hashing in Python — DSA learning roadmap
 
-**9 concept notebooks · 9 practice notebooks · 36 selected questions · 113 complete solution implementations.** Start with Notebook 00. All runnable examples use the Python standard library.
-
-The chapter follows the same five-section format as Arrays and Strings, including meaningful alternatives in one code cell, dry runs, exact complexity, shared assertions and one natural English interview paragraph.
-
 ## 1. Study concepts in order
 
 | Order | Notebook | What to learn |
@@ -55,28 +51,6 @@ Read 00–04 first. Study 06 for collision handling and design after basic patte
 - Arrays: [Two Sum and related lookup applications](../02_arrays/questions/09_hashing_and_ranking_applications.ipynb), [prefix-sum applications](../02_arrays/questions/05_prefix_suffix_and_range_queries.ipynb).
 - Strings: [frequency and signatures](../03_strings/questions/03_frequency_and_signatures.ipynb), [sliding window basics](../03_strings/questions/05_sliding_window_foundations.ipynb), [advanced windows](../03_strings/questions/06_advanced_substring_windows.ipynb), [pattern matching](../03_strings/questions/07_pattern_matching.ipynb).
 - Repeated problems in this chapter reinforce a different invariant (e.g. frequency vs earliest prefix). If already mastered, review the specific trade-off and move on.
-
-## 6. Test your understanding
-
-Do not memorize 113 implementations. Independently derive a baseline, choose the information stored per key, justify the invariant and state expected complexity. After the 29 foundation/revision questions, attempt 10–15 unfamiliar problems involving the same patterns, and review any mistakes.
-
-Every notebook can be run from top to bottom in VS Code. To execute all code cells with assertions enabled, from the repository root run:
-
-```bash
-python3 - <<'PY'
-import json
-from pathlib import Path
-root = Path("01_foundations/04_hashing")
-for path in sorted(root.rglob("*.ipynb")):
-    namespace = {"__name__": "__main__"}
-    for i, cell in enumerate(json.loads(path.read_text(encoding="utf-8"))["cells"], 1):
-        if cell["cell_type"] == "code":
-            exec(compile("".join(cell["source"]), f"{path}:cell{i}", "exec"), namespace)
-    print("PASS:", path)
-PY
-```
-
-The script stops at the first error and identifies its notebook/cell. These representative checks do not replace independent testing on new inputs. Do not use Python -O because it disables assertions.
 
 **[Full practice checklist](questions/README.md)** · [Study standard](../../00_guide/dsa_study_format.md) · [Foundations](../README.md)
 

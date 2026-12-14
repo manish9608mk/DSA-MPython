@@ -1,11 +1,5 @@
 # Arrays in Python — DSA learning roadmap
 
-Learn arrays from the basic Python list syntax to interview-ready problem-solving. This chapter contains **7 concept notebooks, 16 practice notebooks, 56 interview questions and 178 Python implementations**, plus beginner drills in Notebook 00.
-
-## What should I solve first?
-
-**Start with the 27 must-do questions below.** They cover the main array patterns. Then solve the 8 strengthening questions to complete the standalone foundation (35 questions total). Save the remaining 21 for later chapters so you do not have to learn every advanced technique at once.
-
 ## 1. Concept study order
 
 | Order | Notebook | What to learn |
