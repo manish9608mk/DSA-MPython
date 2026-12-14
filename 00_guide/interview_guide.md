@@ -108,7 +108,7 @@ For every blind problem explain in this order: clarify, example, brute force, op
 | Databases | SQL basics, indexes, transactions; caching (Redis) |
 | System design basics | scaling, caching, queues, replication, consistency, rate limiting |
 
-DSA that matters most for infrastructure roles: hashing, arrays/strings, graphs (dependency graphs, topological sort), heaps/scheduling, queues, caches (LRU/LFU), rate limiters, trees (file systems), basic DP. `24_design_problems` covers LRU/LFU, rate limiter, consistent hashing.
+DSA that matters most for infrastructure roles: hashing, arrays/strings, graphs (dependency graphs, topological sort), heaps/scheduling, queues, caches (LRU/LFU), rate limiters, trees (file systems), basic DP. `05_advanced_interview_preparation/03_design_problems` covers LRU/LFU, rate limiter, consistent hashing.
 
 **Show it:** 2 or 3 real projects: a containerized app with a CI/CD pipeline, deployed on a cloud free tier, with monitoring. A README with an architecture diagram beats ten tutorial copies.
 
@@ -154,7 +154,7 @@ DSA that matters most for infrastructure roles: hashing, arrays/strings, graphs 
 7. How would you design an agent that can call tools safely? What are its failure modes?
 8. How do embeddings and vector search work? What is approximate nearest neighbour search?
 
-**DSA links that actually help here:** hash maps (caching, deduplication), heaps (top-k retrieval), tries (prefix search), graphs (workflow/agent DAGs, dependency ordering), queues and rate limiters (`24_design_problems`), and LRU/LFU caches.
+**DSA links that actually help here:** hash maps (caching, deduplication), heaps (top-k retrieval), tries (prefix search), graphs (workflow/agent DAGs, dependency ordering), queues and rate limiters (`05_advanced_interview_preparation/03_design_problems`), and LRU/LFU caches.
 
 **Three portfolio projects (build them in this order):**
 1. **RAG over your own documents** with a small **evaluation harness** (a test set, retrieval hit-rate, answer quality checks) and citations. Deploy it on a cloud free tier.

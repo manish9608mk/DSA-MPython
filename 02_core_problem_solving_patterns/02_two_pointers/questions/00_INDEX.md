@@ -1,4 +1,4 @@
-# 06_two_pointers / questions
+# Two Pointers / Questions
 
 18 two-pointer problems in your repo's solution-file format (long study notes in the docstring, then the code).
 Every file contains **all approaches** (brute force, better, optimal), a LeetCode `Solution` class, `run_tests()`, extra approach implementations, and `run_additional_tests()` which **cross-checks every approach against each other on hundreds of random inputs**.

@@ -1,6 +1,6 @@
 # Sorting — Questions and Solutions
 
-`05_sorting/questions/`
+`./questions/`
 
 ## Questions
 
