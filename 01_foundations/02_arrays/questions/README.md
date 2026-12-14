@@ -1,6 +1,6 @@
 # Arrays — Practice roadmap
 
-46 questions, 13 focused notebooks, 142 executable Python implementations. Each question retains its original number and five-section interview coaching format, including all meaningful approaches, complexity, dry run, shared tests and speaking script. Open one notebook at a time. The questions are grouped by pattern rather than strictly by number.
+56 questions, 16 focused notebooks, 178 executable Python implementations. Each question retains its original number and five-section interview coaching format, including all meaningful approaches, complexity, dry run, shared tests and speaking script. Open one notebook at a time. The questions are grouped by pattern rather than strictly by number.
 
 | Notebook | Questions | Focus |
 |---|---|---|
@@ -17,9 +17,12 @@
 | [Binary search applications](11_binary_search_applications.ipynb) | Q35, Q36, Q37, Q38 | Revisit after Binary Search. Distinguish searching positions from searching feasible answers. |
 | [Construction, inversions and selection](12_construction_inversions_and_selection.ipynb) | Q40, Q41, Q44 | Pascal construction, merge/Fenwick inversion counting, and heap/quickselect trade-offs. |
 | [Stack and advanced DP applications](13_stack_and_advanced_dp.ipynb) | Q45, Q46 | Optional cross-topic problems. Revisit after Stack and Dynamic Programming. |
+| [Compaction, sorted squares and permutation](14_compaction_and_permutation.ipynb) | Q47, Q48, Q49, Q50 | Core extensions: stable compaction, endpoint comparisons and lexicographic rearrangement. |
+| [Product and majority variants](15_product_and_majority_variants.ipynb) | Q51, Q53, Q55 | Core extensions: maximum/minimum ending state and generalized voting. Q55 previews binary search. |
+| [Duplicate, matrix construction and extrema](16_duplicate_matrix_and_extrema.ipynb) | Q52, Q54, Q56 | Q52 previews Floyd cycle detection; revisit after Linked List. Q54 and Q56 are core array/matrix extensions. |
 
 ## Learning order
 
-Complete core Q01–Q27 first (in notebooks 01–08, skipping advanced questions until prerequisites are covered). Then revisit mixed Q28–Q46 as the relevant later topics are learned. Do not memorize the implementations: identify the invariant, derive the optimization, run the shared assertions, and solve a fresh variation without hints. A fixed question collection cannot guarantee coverage of every possible interview problem.
+Complete core Q01–Q27 first (in notebooks 01–08, skipping advanced questions until prerequisites are covered). Next study extensions Q47–Q51, Q53–Q54 and Q56 (notebooks 14–16). Revisit mixed Q28–Q46, Q52 (Floyd cycle detection) and Q55 (binary search) after their prerequisites. Do not memorize the implementations: identify the invariant, derive the optimization, run the shared assertions, and solve a fresh variation without hints. A fixed question collection cannot guarantee coverage of every possible interview problem.
 
 [Return to Foundations](../../README.md)
