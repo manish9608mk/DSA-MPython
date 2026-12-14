@@ -6,13 +6,13 @@
 |---|---|---|
 | 00 | [string and python basics](concepts/00_string_and_python_basics.ipynb) | Start from zero: text, indexing, slicing, methods, immutability, ASCII/Unicode, basic drills. |
 | 01 | [traversal and string building](concepts/01_traversal_and_string_building.ipynb) | Scan invariants, filtering, reversal, word boundaries, prefixes and subsequences. |
-| 02 | [frequency counting and hashing](concepts/02_frequency_counting_and_hashing.ipynb) | Dictionary, Counter, 26-slot counts, two-way mapping and canonical signatures. |
-| 03 | [two pointers and sliding window](concepts/03_two_pointers_and_sliding_window.ipynb) | Fixed windows, distinct windows, replacement, anagram counts and minimum coverage. |
-| 04 | [palindromes and manacher](concepts/04_palindromes_and_manacher.ipynb) | Opposite pointers, odd/even centers, count and construct palindromes; advanced linear method. |
-| 05 | [pattern matching kmp z rabin karp](concepts/05_pattern_matching_kmp_z_rabin_karp.ipynb) | Naive matching, LPS, KMP, Z, verified rolling hash, periods and rotations. |
-| 06 | [parsing and simulation](concepts/06_parsing_and_simulation.ipynb) | ATOI, digit carry, multiplication, versions, runs, zigzag and edge cases. |
+| 02 | [frequency counting and hashing](concepts/02_frequency_counting_and_hashing.ipynb) | Dictionary, Counter, 26-slot counts, two-way mapping, canonical signatures and correctness. |
+| 03 | [two pointers and sliding window](concepts/03_two_pointers_and_sliding_window.ipynb) | Fixed windows, distinct windows, exact/historical replacement, anagram counts and minimum-cover dry runs. |
+| 04 | [palindromes and manacher](concepts/04_palindromes_and_manacher.ipynb) | Opposite pointers, odd/even centers, count and construct palindromes; advanced linear method with radius mapping. |
+| 05 | [pattern matching kmp z rabin karp](concepts/05_pattern_matching_kmp_z_rabin_karp.ipynb) | Naive matching, LPS, KMP, Z-box tracing, verified rolling hash, borders, periods and rotations. |
+| 06 | [parsing and simulation](concepts/06_parsing_and_simulation.ipynb) | ATOI, reusable digit carry, multiplication, long version comparison, runs, zigzag and edge cases. |
 | 07 | [unicode regex and python toolkit](concepts/07_unicode_regex_and_python_toolkit.ipynb) | Unicode, bytes, normalization, casefold, regex and practical methods. |
-| 08 | [detailed revision cheatsheet](concepts/08_detailed_revision_cheatsheet.ipynb) | Patterns, invariants, complexity, traps and final revision. |
+| 08 | [detailed revision cheatsheet](concepts/08_detailed_revision_cheatsheet.ipynb) | Patterns, invariants, complexity, traps and independent self-test. |
 
 Read 00 first, then 01–06 in sequence with corresponding practice. Notebook 07 is optional context for real-world text/Unicode and useful Python methods. Use 08 for revision. Learn center expansion before Manacher and naive search before KMP. Hashing, sliding window, stack and DP have dedicated later chapters; revisit harder applications after learning them.
 
@@ -50,6 +50,16 @@ Read 00 first, then 01–06 in sequence with corresponding practice. Notebook 07
 | After Dynamic Programming | [Q37 — Longest Common Subsequence (LC 1143) — DP](questions/10_cross_topic_interview_problems.ipynb); [Q38 — Edit Distance (LC 72) — DP](questions/10_cross_topic_interview_problems.ipynb) |
 
 These are not required for the first pass through strings. Revisit them after the named prerequisite. Some concept notebooks introduce the techniques early; do not get stuck on a hard problem while learning basic string operations.
+
+## 5. How to know that you understand strings
+
+- Can you explain immutability, character versus byte indexing, and the cost of slicing and joining?
+- Can you derive scan, two-pointer, frequency, fixed/variable window and palindrome invariants without copying code?
+- Can you explain KMP fallback, Z-box reuse, rolling-hash verification and the difference between a period and a repeated block?
+- Can you parse and compare digit strings without converting the whole input to integers?
+- Can you independently solve 10–15 unfamiliar variations after the 23 must-do and 9 strengthening questions?
+
+Use notebook 08 to revise. Manacher and advanced matching are extensions; learn the simpler patterns first.
 
 **[Full question-by-question checklist](questions/README.md)** · [Back to Foundations](../README.md)
 
