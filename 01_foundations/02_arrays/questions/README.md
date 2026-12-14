@@ -23,7 +23,7 @@
 
 ## Interview speaking practice
 
-Each of the 56 questions now has an expanded Section 5 with seven speaking stages: confirm the contract, explain the baseline, compare optimizations, narrate the recommended algorithm and ask permission, walk through an example aloud, justify complexity and edge cases, and deliver a short wrap-up. Practice in your own words rather than memorizing scripts. The existing code cells remain unchanged.
+Each question ends with one simple English paragraph explaining the baseline, why an improvement is possible, the chosen algorithm, complexity and a natural request to begin coding. Read it once, then explain the solution in your own words. The detailed dry run and complete code remain in Section 4.
 
 ## Learning order
 
