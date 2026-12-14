@@ -21,6 +21,10 @@
 | [Product and majority variants](15_product_and_majority_variants.ipynb) | Q51, Q53, Q55 | Core extensions: maximum/minimum ending state and generalized voting. Q55 previews binary search. |
 | [Duplicate, matrix construction and extrema](16_duplicate_matrix_and_extrema.ipynb) | Q52, Q54, Q56 | Q52 previews Floyd cycle detection; revisit after Linked List. Q54 and Q56 are core array/matrix extensions. |
 
+## Interview speaking practice
+
+Each of the 56 questions now has an expanded Section 5 with seven speaking stages: confirm the contract, explain the baseline, compare optimizations, narrate the recommended algorithm and ask permission, walk through an example aloud, justify complexity and edge cases, and deliver a short wrap-up. Practice in your own words rather than memorizing scripts. The existing code cells remain unchanged.
+
 ## Learning order
 
 Complete core Q01–Q27 first (in notebooks 01–08, skipping advanced questions until prerequisites are covered). Next study extensions Q47–Q51, Q53–Q54 and Q56 (notebooks 14–16). Revisit mixed Q28–Q46, Q52 (Floyd cycle detection) and Q55 (binary search) after their prerequisites. Do not memorize the implementations: identify the invariant, derive the optimization, run the shared assertions, and solve a fresh variation without hints. A fixed question collection cannot guarantee coverage of every possible interview problem.
