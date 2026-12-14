@@ -1,6 +1,4 @@
-# Arrays — Practice roadmap
-
-56 questions, 16 focused notebooks, 178 executable Python implementations. Each question retains its original number and five-section interview coaching format, including all meaningful approaches, complexity, dry run, shared tests and speaking script. Open one notebook at a time. The questions are grouped by pattern rather than strictly by number.
+# Arrays — Practice
 
 | Notebook | Questions | Focus |
 |---|---|---|
@@ -20,10 +18,6 @@
 | [Compaction, sorted squares and permutation](14_compaction_and_permutation.ipynb) | Q47, Q48, Q49, Q50 | Core extensions: stable compaction, endpoint comparisons and lexicographic rearrangement. |
 | [Product and majority variants](15_product_and_majority_variants.ipynb) | Q51, Q53, Q55 | Core extensions: maximum/minimum ending state and generalized voting. Q55 previews binary search. |
 | [Duplicate, matrix construction and extrema](16_duplicate_matrix_and_extrema.ipynb) | Q52, Q54, Q56 | Q52 previews Floyd cycle detection; revisit after Linked List. Q54 and Q56 are core array/matrix extensions. |
-
-## Interview speaking practice
-
-Each question ends with one simple English paragraph explaining the baseline, why an improvement is possible, the chosen algorithm, complexity and a natural request to begin coding. Read it once, then explain the solution in your own words. The detailed dry run and complete code remain in Section 4.
 
 ## Learning order
 
