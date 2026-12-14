@@ -1,9 +1,5 @@
 # Strings in Python — DSA learning roadmap
 
-Self-study from Python string fundamentals to interview-ready patterns. **9 concept notebooks · 10 practice notebooks · 38 selected interview questions · 119 solution implementations**, plus introductory drills. All examples use Python 3 and the standard library.
-
-This chapter follows the Arrays format: problem understanding and clarifying questions, brute force, better approach where useful, recommended/optimal approach, dry run, complete alternative implementations in one executable cell, shared assertions, and a single simple-English interview pitch.
-
 ## 1. Concept study order
 
 | Order | Notebook | What to learn |
@@ -65,27 +61,6 @@ These are not required for the first pass through strings. Revisit them after th
 6. After the 32 foundation and strengthening questions, revise the cheat sheet and attempt 10–15 unseen problems using patterns you know. Revisit later applications as prerequisites are completed.
 
 You do not need to memorize 119 functions. Understand why each approach works and when to choose it. A fixed question list cannot guarantee every possible interview problem.
-
-## 6. Run and verify
-
-Use VS Code's Python 3 notebook kernel (your existing virtual environment works; no third-party package required for the code examples). Run each notebook top to bottom. Included assertions cover representative and edge cases, but are not exhaustive. You can also execute all code cells with this standard-library-only check from the repository root:
-
-```bash
-python3 - <<'PY'
-import json
-from pathlib import Path
-root = Path("01_foundations/03_strings")
-for path in sorted(root.rglob("*.ipynb")):
-    notebook = json.loads(path.read_text(encoding="utf-8"))
-    namespace = {"__name__": "__main__"}
-    for i, cell in enumerate(notebook["cells"], 1):
-        if cell["cell_type"] == "code":
-            exec(compile("".join(cell["source"]), f"{path}:cell{i}", "exec"), namespace)
-    print("PASS:", path)
-PY
-```
-
-The script stops at the first exception and identifies the notebook/cell in the traceback. Run normally, without Python's -O flag, so assertions execute.
 
 **[Full question-by-question checklist](questions/README.md)** · [Back to Foundations](../README.md)
 
