@@ -1,6 +1,6 @@
 # Design Problems — Python learning roadmap
 
-**6 concept/revision notebooks · 4 practice notebooks · 12 questions.**
+**6 concept/revision notebooks · 5 practice notebooks · 16 questions.**
 
 Study operation contracts, state invariants, caches, histories, iterators, aggregation and system-flavoured interview designs.
 
@@ -23,16 +23,22 @@ Study operation contracts, state invariants, caches, histories, iterators, aggre
 - [Q09 — Design Underground System (LC 1396)](questions/03_iterators_and_history.ipynb) — **Medium**. Active map stores check-in; completed route map stores total duration and count. Remove active entry on checkout.
 - [Q10 — Logger Rate Limiter (LC 359)](questions/04_system_flavoured_design.ipynb) — **Easy**. For each message accept iff absent or t-last>=10; update only on acceptance.
 
-## 3. Strengthening questions — 3
+## 3. Strengthening questions — 5
 
 - [Q06 — TTL cache — expiration and overwrite](questions/02_cache_eviction.ipynb) — **Guided**. Heap records (expiry,version,key); dictionary records current version. Ignore stale expirations from overwrites.
 - [Q08 — Snapshot Array (LC 1146)](questions/03_iterators_and_history.ipynb) — **Medium**. Per-index sorted history of (snap ID,value); overwrite current unsnapped record and binary search predecessor for get.
 - [Q11 — Sliding-window rate limiter](questions/04_system_flavoured_design.ipynb) — **Guided**. Deque expires timestamps <=t-W, then accept iff active count<k.
 
-## 4. Prerequisite-based applications — 2
+- [Q13 — Design Twitter (LC 355)](questions/05_ordered_streams_and_frequency_design.ipynb) — **Medium**. Maintain per-user tweet lists and follow sets.
+- [Q14 — Flatten Nested List Iterator (LC 341)](questions/05_ordered_streams_and_frequency_design.ipynb) — **Medium**. Lazy iterator keeps stack of iterators over nested lists.
+
+## 4. Prerequisite-based applications — 4
 
 - [Q05 — LFU Cache (LC 460)](questions/02_cache_eviction.ipynb) — **Hard**. Map keys to value/frequency, frequency to OrderedDict of recency, and track minimum live frequency. Promote by one on access; new key resets minimum to1.
 - [Q12 — Bloom Filter — approximate membership](questions/04_system_flavoured_design.ipynb) — **Guided**. Set all k positions on insert; reject if any position is zero. Repeated insert is idempotent. Hashing must be stable across operations.
+
+- [Q15 — Maximum Frequency Stack (LC 895)](questions/05_ordered_streams_and_frequency_design.ipynb) — **Hard**. Frequency buckets: group[f] stores values in order they reached frequency f, maxFreq tracks highest nonempty group.
+- [Q16 — All O(1) Data Structure (LC 432)](questions/05_ordered_streams_and_frequency_design.ipynb) — **Hard**. Keep counts in sorted buckets, key→bucket map.
 
 ## 5. Mastery checklist
 
