@@ -28,7 +28,7 @@ Read 00 first, then 01–06 in sequence with corresponding practice. Notebook 07
 | Pattern matching | [Q24 — Find First Occurrence (LC 28)](questions/07_pattern_matching.ipynb); [Q25 — Repeated Substring Pattern (LC 459)](questions/07_pattern_matching.ipynb) |
 | Parsing and simulation | [Q28 — String to Integer (LC 8)](questions/08_parsing_and_number_strings.ipynb); [Q29 — Add Strings (LC 415)](questions/08_parsing_and_number_strings.ipynb); [Q32 — String Compression (LC 443)](questions/09_simulation_and_runs.ipynb) |
 
-## 3. Strengthening questions — 9
+## 3. Strengthening questions — 10
 
 - [Q19 — Longest Repeating Character Replacement (LC 424)](questions/05_sliding_window_foundations.ipynb) — Derive replacement count from window length minus maximum frequency.
 - [Q20 — Permutation in String (LC 567)](questions/05_sliding_window_foundations.ipynb) — Compare fixed-window counts with a pattern.
@@ -40,7 +40,9 @@ Read 00 first, then 01–06 in sequence with corresponding practice. Notebook 07
 - [Q34 — Zigzag Conversion (LC 6)](questions/09_simulation_and_runs.ipynb) — Simulate rows and direction or use cycle indices.
 - [Q36 — Backspace String Compare (LC 844)](questions/10_cross_topic_interview_problems.ipynb) — Skip deleted characters without building two outputs.
 
-## 4. Later applications — 6
+- [Q39 — Encode and Decode Strings (LC 271)](questions/11_serialization_and_justification.ipynb) — **Medium**. Prefix each word by its character count and '#'.
+
+## 4. Later applications — 7
 
 | Prerequisite | Questions |
 |---|---|
@@ -50,6 +52,8 @@ Read 00 first, then 01–06 in sequence with corresponding practice. Notebook 07
 | After Dynamic Programming | [Q37 — Longest Common Subsequence (LC 1143) — DP](questions/10_cross_topic_interview_problems.ipynb); [Q38 — Edit Distance (LC 72) — DP](questions/10_cross_topic_interview_problems.ipynb) |
 
 These are not required for the first pass through strings. Revisit them after the named prerequisite. Some concept notebooks introduce the techniques early; do not get stuck on a hard problem while learning basic string operations.
+
+- [Q40 — Text Justification (LC 68)](questions/11_serialization_and_justification.ipynb) — **Hard**. When the next word cannot fit, emit the current line.
 
 ## 5. How to know that you understand strings
 

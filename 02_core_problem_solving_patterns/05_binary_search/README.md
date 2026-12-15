@@ -1,6 +1,6 @@
 # Binary Search in Python — DSA learning roadmap
 
-**8 concept/revision notebooks · 6 practice notebooks · 18 question entries.**
+**8 concept/revision notebooks · 7 practice notebooks · 21 question entries.**
 
 Start with dictionary-like sorted search, derive boundary invariants and monotone predicates, then study rotated arrays, feasibility checks and partition search. Prerequisites: Arrays, Sorting, Two Pointers and basic complexity.
 
@@ -36,7 +36,7 @@ Start with dictionary-like sorted search, derive boundary invariants and monoton
 - [Q13 — Koko Eating Bananas (LC 875)](questions/05_minimum_feasible_answer.ipynb) — **Medium**. Hours=sum(ceil(p/speed)); nonincreasing in speed. Find first speed <=h hours.
 - [Q14 — Capacity To Ship Packages Within D Days (LC 1011)](questions/05_minimum_feasible_answer.ipynb) — **Medium**. Greedy minimizes days for fixed cap; feasibility nondecreasing with capacity. Find first true.
 
-## 3. Strengthening questions — 3
+## 3. Strengthening questions — 4
 
 - [Q10 — Search in Rotated Sorted Array II (LC 81)](questions/03_rotated_search_and_minimum.ipynb) — **Medium**. If a[l]==a[m]==a[r] and midpoint not target, remove both boundaries. Otherwise sorted-half rule applies.
 
@@ -44,11 +44,16 @@ Start with dictionary-like sorted search, derive boundary invariants and monoton
 
 - [Q15 — Magnetic Force Between Two Balls (LC 1552)](questions/05_minimum_feasible_answer.ipynb) — **Medium**. If distance d feasible, all smaller d feasible. Greedy earliest placement maximizes count. Binary-search last true.
 
-## 4. Prerequisite-based applications — 3
+- [Q21 — Minimum Number of Days to Make m Bouquets (LC 1482)](questions/07_rank_and_feasibility_extensions.ipynb) — **Medium**. For a day d, greedily consume each run of k bloomed flowers and reset count on unbloomed cells.
+
+## 4. Prerequisite-based applications — 5
 
 - [Q16 — Split Array Largest Sum (LC 410)](questions/06_partition_and_rank_applications.ipynb) — **Hard**. For candidate cap, greedy minimum groups <=k implies feasible: split further if needed without raising maximum. First true over [max,sum].
 - [Q17 — Kth Smallest Element in a Sorted Matrix (LC 378)](questions/06_partition_and_rank_applications.ipynb) — **Medium**. Count entries <=mid in O(R+C) by staircase. First value with count>=k is kth order statistic.
 - [Q18 — Median of Two Sorted Arrays (LC 4)](questions/06_partition_and_rank_applications.ipynb) — **Hard**. Partition shorter array: i+j=(m+n+1)//2. Valid if both left boundaries <= opposite right boundaries. Move i based on failed inequality.
+
+- [Q19 — Find K-th Smallest Pair Distance (LC 719)](questions/07_rank_and_feasibility_extensions.ipynb) — **Hard**. Sort values, binary search minimum distance d with at least k pairs of distance<=d.
+- [Q20 — Kth Smallest Number in Multiplication Table (LC 668)](questions/07_rank_and_feasibility_extensions.ipynb) — **Hard**. For threshold x, row i contributes min(n,x//i) entries <=x.
 
 ## 5. Connect to previous chapters
 

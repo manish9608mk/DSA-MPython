@@ -62,7 +62,7 @@ Read [concept 04](../concepts/04_counting_windows_and_exactly_k.ipynb) first.
 
 - [Q15 — Count Number of Nice Subarrays (LC 1248)](06_counting_subarrays.ipynb) — **Medium**. Exactly k = atMost(k)-atMost(k-1). Count each valid suffix ending at r in the at-most scan.
 
-## Stage C — 4 prerequisite-based applications
+## Stage C — 5 prerequisite-based applications
 
 ### Permutation and minimum multiset cover
 
@@ -82,5 +82,9 @@ Read [concept 05](../concepts/05_monotonic_deque_and_advanced_windows.ipynb) fir
 
 - [Q17 — Sliding Window Maximum (LC 239)](07_deque_and_signed_extensions.ipynb) — **Hard**. Maintain decreasing deque of indices; expire out-of-range front; discard dominated back. Front gives maximum.
 - [Q18 — Shortest Subarray with Sum at Least K (LC 862)](07_deque_and_signed_extensions.ipynb) — **Hard**. Increasing deque of prefix candidates. Pop qualifying front after recording its length; discard dominated back when new prefix <= old. Then append current index.
+
+### Additional practice
+
+- [Q19 — Substring with Concatenation of All Words (LC 30)](08_concatenated_word_windows.ipynb) — **Hard**. For each offset 0..L-1, scan token-sized steps. [Concept](../concepts/03_frequency_and_distinct_windows.ipynb).
 
 [Study format](../../../00_guide/dsa_study_format.md) · [Back to chapter](../README.md)

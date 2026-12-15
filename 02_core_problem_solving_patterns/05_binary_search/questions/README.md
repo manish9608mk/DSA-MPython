@@ -33,7 +33,7 @@ First state the search domain and invariant, then prove each elimination or the 
 - [Q13 — Koko Eating Bananas (LC 875)](05_minimum_feasible_answer.ipynb) — **Medium**. Hours=sum(ceil(p/speed)); nonincreasing in speed. Find first speed <=h hours. Read [concept 05](../concepts/05_feasibility_capacity_and_greedy_checks.ipynb).
 - [Q14 — Capacity To Ship Packages Within D Days (LC 1011)](05_minimum_feasible_answer.ipynb) — **Medium**. Greedy minimizes days for fixed cap; feasibility nondecreasing with capacity. Find first true. Read [concept 05](../concepts/05_feasibility_capacity_and_greedy_checks.ipynb).
 
-## Stage B — 3 strengthening questions
+## Stage B — 4 strengthening questions
 
 ### Rotated arrays and duplicate ambiguity
 
@@ -47,12 +47,21 @@ First state the search domain and invariant, then prove each elimination or the 
 
 - [Q15 — Magnetic Force Between Two Balls (LC 1552)](05_minimum_feasible_answer.ipynb) — **Medium**. If distance d feasible, all smaller d feasible. Greedy earliest placement maximizes count. Binary-search last true. Read [concept 05](../concepts/05_feasibility_capacity_and_greedy_checks.ipynb).
 
-## Stage C — 3 prerequisite-based applications
+### Additional practice
+
+- [Q21 — Minimum Number of Days to Make m Bouquets (LC 1482)](07_rank_and_feasibility_extensions.ipynb) — **Medium**. For a day d, greedily consume each run of k bloomed flowers and reset count on unbloomed cells. [Concept](../concepts/05_feasibility_capacity_and_greedy_checks.ipynb).
+
+## Stage C — 5 prerequisite-based applications
 
 ### Partition minimax and value-rank search
 
 - [Q16 — Split Array Largest Sum (LC 410)](06_partition_and_rank_applications.ipynb) — **Hard**. For candidate cap, greedy minimum groups <=k implies feasible: split further if needed without raising maximum. First true over [max,sum]. Read [concept 05](../concepts/05_feasibility_capacity_and_greedy_checks.ipynb).
 - [Q17 — Kth Smallest Element in a Sorted Matrix (LC 378)](06_partition_and_rank_applications.ipynb) — **Medium**. Count entries <=mid in O(R+C) by staircase. First value with count>=k is kth order statistic. Read [concept 06](../concepts/06_advanced_rank_and_continuous_search.ipynb).
 - [Q18 — Median of Two Sorted Arrays (LC 4)](06_partition_and_rank_applications.ipynb) — **Hard**. Partition shorter array: i+j=(m+n+1)//2. Valid if both left boundaries <= opposite right boundaries. Move i based on failed inequality. Read [concept 04](../concepts/04_matrix_and_partition_search.ipynb).
+
+### Additional practice
+
+- [Q19 — Find K-th Smallest Pair Distance (LC 719)](07_rank_and_feasibility_extensions.ipynb) — **Hard**. Sort values, binary search minimum distance d with at least k pairs of distance<=d. [Concept](../concepts/06_advanced_rank_and_continuous_search.ipynb).
+- [Q20 — Kth Smallest Number in Multiplication Table (LC 668)](07_rank_and_feasibility_extensions.ipynb) — **Hard**. For threshold x, row i contributes min(n,x//i) entries <=x. [Concept](../concepts/06_advanced_rank_and_continuous_search.ipynb).
 
 [Study standard](../../../00_guide/dsa_study_format.md) · [Back to chapter](../README.md)

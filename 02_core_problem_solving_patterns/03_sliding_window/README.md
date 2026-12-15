@@ -1,6 +1,6 @@
 # Sliding Window in Python — DSA learning roadmap
 
-**7 concept/revision notebooks · 7 practice notebooks · 18 question entries.**
+**7 concept/revision notebooks · 8 practice notebooks · 19 question entries.**
 
 Learn how contiguous windows avoid repeated work, starting with rolling totals and progressing to frequency maps, exact-count transformations and monotonic deques. Prerequisites: Arrays, Strings, Hashing and Two Pointers.
 
@@ -42,7 +42,7 @@ Learn how contiguous windows avoid repeated work, starting with rolling totals a
 
 - [Q15 — Count Number of Nice Subarrays (LC 1248)](questions/06_counting_subarrays.ipynb) — **Medium**. Exactly k = atMost(k)-atMost(k-1). Count each valid suffix ending at r in the at-most scan.
 
-## 4. Prerequisite-based applications — 4
+## 4. Prerequisite-based applications — 5
 
 - [Q13 — Minimum Window Substring (LC 76)](questions/05_multiset_matching.ipynb) — **Hard**. Expand right, decrease deficit if required, shrink while missing==0. When removing creates a deficit, stop shrinking. Record bounds, slice once.
 
@@ -50,6 +50,8 @@ Learn how contiguous windows avoid repeated work, starting with rolling totals a
 
 - [Q17 — Sliding Window Maximum (LC 239)](questions/07_deque_and_signed_extensions.ipynb) — **Hard**. Maintain decreasing deque of indices; expire out-of-range front; discard dominated back. Front gives maximum.
 - [Q18 — Shortest Subarray with Sum at Least K (LC 862)](questions/07_deque_and_signed_extensions.ipynb) — **Hard**. Increasing deque of prefix candidates. Pop qualifying front after recording its length; discard dominated back when new prefix <= old. Then append current index.
+
+- [Q19 — Substring with Concatenation of All Words (LC 30)](questions/08_concatenated_word_windows.ipynb) — **Hard**. For each offset 0..L-1, scan token-sized steps.
 
 ## 5. Connect to previous chapters
 

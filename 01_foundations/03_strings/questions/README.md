@@ -64,7 +64,7 @@ Read concept notebook(s) 06 first.
 - [Q29 — Add Strings (LC 415)](08_parsing_and_number_strings.ipynb) — Right-to-left digit carry.
 - [Q32 — String Compression (LC 443)](09_simulation_and_runs.ipynb) — Read/write pointers and consecutive run counts.
 
-## Stage B — 9 strengthening questions
+## Stage B — 10 strengthening questions
 
 ### 1. Sliding-window variations
 
@@ -90,7 +90,11 @@ Review concept notebook(s) 01, 03.
 
 - [Q36 — Backspace String Compare (LC 844)](10_cross_topic_interview_problems.ipynb) — Skip deleted characters without building two outputs.
 
-## Stage C — 6 prerequisite-based applications
+### Additional practice
+
+- [Q39 — Encode and Decode Strings (LC 271)](11_serialization_and_justification.ipynb) — **Medium**. Prefix each word by its character count and '#'. [Concept](../concepts/06_parsing_and_simulation.ipynb).
+
+## Stage C — 7 prerequisite-based applications
 
 ### After Sliding Window and Hashing
 
@@ -109,6 +113,10 @@ Review concept notebook(s) 01, 03.
 
 - [Q37 — Longest Common Subsequence (LC 1143) — DP](10_cross_topic_interview_problems.ipynb) — LCS: prefix states and rolling rows.
 - [Q38 — Edit Distance (LC 72) — DP](10_cross_topic_interview_problems.ipynb) — Edit Distance: insertion, deletion and replacement transitions.
+
+### Additional practice
+
+- [Q40 — Text Justification (LC 68)](11_serialization_and_justification.ipynb) — **Hard**. When the next word cannot fit, emit the current line. [Concept](../concepts/06_parsing_and_simulation.ipynb).
 
 [Revision cheat sheet](../concepts/08_detailed_revision_cheatsheet.ipynb) · [Full concept roadmap](../README.md)
 
