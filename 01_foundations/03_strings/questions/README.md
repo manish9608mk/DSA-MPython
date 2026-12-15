@@ -4,7 +4,7 @@
 
 [Back to Strings concept roadmap](../README.md)
 
-## Stage A — 23 must-do questions
+## Must-do
 
 ### 1. Scanning and construction
 
@@ -64,7 +64,7 @@ Read concept notebook(s) 06 first.
 - [Q29 — Add Strings (LC 415)](08_parsing_and_number_strings.ipynb) — Right-to-left digit carry.
 - [Q32 — String Compression (LC 443)](09_simulation_and_runs.ipynb) — Read/write pointers and consecutive run counts.
 
-## Stage B — 10 strengthening questions
+## Strengthening
 
 ### 1. Sliding-window variations
 
@@ -94,7 +94,7 @@ Review concept notebook(s) 01, 03.
 
 - [Q39 — Encode and Decode Strings (LC 271)](11_serialization_and_justification.ipynb) — **Medium**. Prefix each word by its character count and '#'. [Concept](../concepts/06_parsing_and_simulation.ipynb).
 
-## Stage C — 7 prerequisite-based applications
+## Advanced / prerequisites
 
 ### After Sliding Window and Hashing
 

@@ -4,7 +4,7 @@
 
 First state the search domain and invariant, then prove each elimination or the feasibility predicate. Attempt independently and run the shared tests.
 
-## Stage A — 12 must-do questions
+## Must-do
 
 ### Exact search and insertion boundaries
 
@@ -33,7 +33,7 @@ First state the search domain and invariant, then prove each elimination or the 
 - [Q13 — Koko Eating Bananas (LC 875)](05_minimum_feasible_answer.ipynb) — **Medium**. Hours=sum(ceil(p/speed)); nonincreasing in speed. Find first speed <=h hours. Read [concept 05](../concepts/05_feasibility_capacity_and_greedy_checks.ipynb).
 - [Q14 — Capacity To Ship Packages Within D Days (LC 1011)](05_minimum_feasible_answer.ipynb) — **Medium**. Greedy minimizes days for fixed cap; feasibility nondecreasing with capacity. Find first true. Read [concept 05](../concepts/05_feasibility_capacity_and_greedy_checks.ipynb).
 
-## Stage B — 4 strengthening questions
+## Strengthening
 
 ### Rotated arrays and duplicate ambiguity
 
@@ -51,7 +51,7 @@ First state the search domain and invariant, then prove each elimination or the 
 
 - [Q21 — Minimum Number of Days to Make m Bouquets (LC 1482)](07_rank_and_feasibility_extensions.ipynb) — **Medium**. For a day d, greedily consume each run of k bloomed flowers and reset count on unbloomed cells. [Concept](../concepts/05_feasibility_capacity_and_greedy_checks.ipynb).
 
-## Stage C — 5 prerequisite-based applications
+## Advanced / prerequisites
 
 ### Partition minimax and value-rank search
 

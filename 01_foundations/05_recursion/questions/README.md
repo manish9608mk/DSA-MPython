@@ -2,7 +2,7 @@
 
 [Back to Recursion concept roadmap](../README.md)
 
-## Stage A — 19 must-do questions
+## Must-do
 
 ### 1. Number recursion
 
@@ -53,7 +53,7 @@ Read concept notebook(s) 03, 06 first.
 - [Q23 — Permutations (LC 46)](06_branching_and_generation.ipynb) — Choose unused elements and undo choices.
 - [Q24 — Tower of Hanoi](06_branching_and_generation.ipynb) — Trace two recursive calls with pending work.
 
-## Stage B — 5 strengthening questions
+## Strengthening
 
 ### 1. Stack unwinding
 
@@ -75,7 +75,7 @@ Read concept notebook(s) 03, 04 first.
 - [Q17 — Maximum Subarray (LC 53 — divide-and-conquer revision)](05_divide_and_conquer_and_memoization.ipynb) — Combine segment summaries.
 - [Q18 — Majority Element (LC 169 — divide-and-conquer revision)](05_divide_and_conquer_and_memoization.ipynb) — Find and verify half candidates.
 
-## Stage C — 4 prerequisite-based applications
+## Advanced / prerequisites
 
 ### 1. Backtracking
 

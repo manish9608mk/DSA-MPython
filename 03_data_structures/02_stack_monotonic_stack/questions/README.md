@@ -2,7 +2,7 @@
 
 [Concept roadmap](../README.md) · [Revision](../concepts/05_detailed_revision_cheatsheet.ipynb)
 
-## Stage A — 7 must-do questions
+## Must-do
 
 ### Matching and expression stacks
 
@@ -26,7 +26,7 @@ Read [concept 4](../concepts/04_stack_design_and_simulation.ipynb).
 
 - [Q12 — Min Stack (LC 155)](04_design_and_simulation.ipynb) — **Medium**. Store minimum-so-far with each element.
 
-## Stage B — 4 strengthening questions
+## Strengthening
 
 ### Next greater and span
 
@@ -45,7 +45,7 @@ Read [concept 4](../concepts/04_stack_design_and_simulation.ipynb).
 
 - [Q15 — Car Fleet (LC 853)](05_stack_boundaries_and_expression_extensions.ipynb) — **Medium**. Scan nearest target first, maintain time of last fleet. [Concept](../concepts/03_histogram_contributions_and_boundaries.ipynb).
 
-## Stage C — 7 prerequisite-based applications
+## Advanced / prerequisites
 
 ### Boundary and greedy applications
 

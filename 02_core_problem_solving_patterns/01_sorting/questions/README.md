@@ -2,7 +2,7 @@
 
 [Concept roadmap](../README.md)
 
-## Stage A — 18 must-do questions
+## Must-do
 
 ### Elementary algorithms
 
@@ -52,7 +52,7 @@ Read concept 05,07 first.
 
 - [Q32 — H-index (LC 274)](08_advanced_and_cross_topic.ipynb) — Clamp frequencies to possible ranks.
 
-## Stage B — 6 strengthening questions
+## Strengthening
 
 ### Integer buckets
 
@@ -80,7 +80,7 @@ Read concept 01,03 first.
 - [Q33 — Pancake Sorting (LC 969)](09_restricted_rearrangements.ipynb) — Fix suffix using allowed prefix flips.
 - [Q34 — Sort Array by Parity II (LC 922)](09_restricted_rearrangements.ipynb) — Match parity with position.
 
-## Stage C — 10 prerequisite-based applications
+## Advanced / prerequisites
 
 ### Heap / priority queue
 

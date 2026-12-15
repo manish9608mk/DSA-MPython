@@ -8,7 +8,7 @@
 
 Read the relevant concept notebook, attempt the problem without looking at the answer, derive a correct baseline, improve it using the pattern, and explain the invariant and complexity. Run the shared assertions and add your own edge cases. Practise the one-paragraph English interview pitch in your own words. You do not need to memorize all 178 implementations. Tick a question only when you can independently reproduce and explain a valid solution.
 
-## Stage A — 27 must-do questions
+## Must-do
 
 ### 1. Scanning and basic state
 
@@ -67,9 +67,9 @@ Read concept notebook 05 before this group.
 - [Q26 — Spiral matrix (LC 54)](08_matrix_patterns.ipynb) — Shrink four boundaries.
 - [Q27 — Set matrix zeroes (LC 73)](08_matrix_patterns.ipynb) — Discover markers before applying changes.
 
-## Stage B — 8 pattern-strengthening questions
+## Strengthening
 
-Complete these after Stage A to learn variations of familiar ideas, rather than treating every variation as a new trick.
+Complete these after Must-do to learn variations of familiar ideas, rather than treating every variation as a new trick.
 
 - [Q09 — Plus one (LC 66)](03_carry_running_state_and_rotation.ipynb) — Carry from right to left.
 - [Q14 — Maximum sum circular subarray (LC 918)](04_kadane_and_subarray_variants.ipynb) — Circular interval as complement of a minimum interval.
@@ -80,7 +80,7 @@ Complete these after Stage A to learn variations of familiar ideas, rather than 
 - [Q54 — Spiral Matrix II (LC 59)](16_duplicate_matrix_and_extrema.ipynb) — Construct a spiral rather than just reading one.
 - [Q56 — Maximum Distance in Arrays (LC 624)](16_duplicate_matrix_and_extrema.ipynb) — Compare running extrema before updating them.
 
-## Stage C — 21 cross-topic questions
+## Advanced / prerequisites
 
 Do these after the named prerequisite. Do not get stuck on advanced questions while learning arrays for the first time. Some are natural array applications; others require techniques from later chapters.
 
@@ -122,6 +122,6 @@ Do these after the named prerequisite. Do not get stuck on advanced questions wh
 
 ## Mastery check
 
-After Stages A and B, revisit the [revision cheat sheet](../concepts/06_detailed_revision_cheatsheet.ipynb). Pick 10–15 unfamiliar array problems whose prerequisites you already know. Try them without solution hints or pattern labels; explain your approach, code it and test it. Review the concept behind every mistake and retry difficult questions on another day. A fixed question list cannot guarantee every possible interview problem.
+After Must-do and Strengthening, revisit the [revision cheat sheet](../concepts/06_detailed_revision_cheatsheet.ipynb). Pick 10–15 unfamiliar array problems whose prerequisites you already know. Try them without solution hints or pattern labels; explain your approach, code it and test it. Review the concept behind every mistake and retry difficult questions on another day. A fixed question list cannot guarantee every possible interview problem.
 
 [Back to Foundations](../../README.md)

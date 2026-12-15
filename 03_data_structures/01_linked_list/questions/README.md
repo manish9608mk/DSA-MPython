@@ -4,7 +4,7 @@
 
 Trace references before coding. Run the tests and distinguish node identity from value equality.
 
-## Stage A — 9 must-do questions
+## Must-do
 
 ### Basic link operations
 
@@ -33,7 +33,7 @@ Read [concept 03](../concepts/03_merge_sort_and_rearrangement.ipynb) first.
 
 - [Q17 — Add Two Numbers (LC 2)](05_reversal_arithmetic_and_duplicates.ipynb) — **Medium**. Simulate school addition from least significant digit with carry. [Concept](../concepts/01_operations_dummy_and_reversal.ipynb).
 
-## Stage B — 6 strengthening questions
+## Strengthening
 
 ### Basic link operations
 
@@ -59,7 +59,7 @@ Read [concept 03](../concepts/03_merge_sort_and_rearrangement.ipynb) first.
 - [Q16 — Reorder List (LC 143)](05_reversal_arithmetic_and_duplicates.ipynb) — **Medium**. Find midpoint with slow/fast pointers, detach second half, reverse it, then weave one node from each half. [Concept](../concepts/01_operations_dummy_and_reversal.ipynb).
 - [Q19 — Remove Duplicates from Sorted List II (LC 82)](05_reversal_arithmetic_and_duplicates.ipynb) — **Medium**. Sorted equal values form contiguous runs. [Concept](../concepts/01_operations_dummy_and_reversal.ipynb).
 
-## Stage C — 4 prerequisite-based applications
+## Advanced / prerequisites
 
 ### Advanced design and restoration
 

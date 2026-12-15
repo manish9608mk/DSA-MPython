@@ -2,7 +2,7 @@
 
 [Concept roadmap](../README.md) · [Repository study standard](../../../00_guide/dsa_study_format.md)
 
-## Stage A — 22 must-do questions
+## Must-do
 
 ### Membership and frequency
 
@@ -41,7 +41,7 @@
 - [Q24 — Subarray Sums Divisible by K (LC 974)](06_prefix_sum_fundamentals.ipynb) — Count equal prefix remainders.
 - [Q25 — Continuous Subarray Sum (LC 523)](07_prefix_transformations_and_windows.ipynb) — Use earliest remainder and minimum distance.
 
-## Stage B — 7 strengthening / revision questions
+## Strengthening
 
 Some questions deliberately revisit earlier chapters from a hashing perspective. If you can independently solve and explain those already, check them off rather than memorizing the same code again.
 
@@ -61,7 +61,7 @@ Some questions deliberately revisit earlier chapters from a hashing perspective.
 - [Q32 — Design HashSet (LC 705)](08_frequency_ranking_and_design.ipynb) — Implement set collisions and resize.
 - [Q33 — Design HashMap (LC 706)](09_hash_tables_and_advanced_keys.ipynb) — Implement map updates and collisions.
 
-## Stage C — 7 cross-topic questions
+## Advanced / prerequisites
 
 Learn or revisit the named prerequisite before attempting these.
 

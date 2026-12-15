@@ -2,9 +2,9 @@
 
 [Concept roadmap](../README.md) · [Revision](../concepts/06_detailed_revision_cheatsheet.ipynb)
 
-Read the indicated concept, attempt independently, then compare approaches and run tests. Stage C includes prefix sums and deque prerequisites.
+Read the indicated concept, attempt independently, then compare approaches and run tests. Advanced / prerequisites includes prefix sums and deque prerequisites.
 
-## Stage A — 11 must-do questions
+## Must-do
 
 ### Fixed-length numerical windows
 
@@ -42,7 +42,7 @@ Read [concept 04](../concepts/04_counting_windows_and_exactly_k.ipynb) first.
 
 - [Q14 — Subarray Product Less Than K (LC 713)](06_counting_subarrays.ipynb) — **Medium**. Maintain exact product, shrink while >=k. All suffixes ending at r within window are valid, so add r-l+1.
 
-## Stage B — 3 strengthening questions
+## Strengthening
 
 ### Shortest valid and replacement-budget windows
 
@@ -62,7 +62,7 @@ Read [concept 04](../concepts/04_counting_windows_and_exactly_k.ipynb) first.
 
 - [Q15 — Count Number of Nice Subarrays (LC 1248)](06_counting_subarrays.ipynb) — **Medium**. Exactly k = atMost(k)-atMost(k-1). Count each valid suffix ending at r in the at-most scan.
 
-## Stage C — 5 prerequisite-based applications
+## Advanced / prerequisites
 
 ### Permutation and minimum multiset cover
 

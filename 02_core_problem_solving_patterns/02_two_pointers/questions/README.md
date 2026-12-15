@@ -2,11 +2,11 @@
 
 [Concept roadmap](../README.md) · [Revision cheatsheet](../concepts/10_detailed_revision_cheatsheet.ipynb)
 
-**24 selected questions in 8 practice notebooks.** Start with Stage A, use Stage B to test transfer, and attempt Stage C after the indicated prerequisites. The Q numbers identify the existing notebook entries; the recommended learning order below intentionally differs from numerical order.
+**24 selected questions in 8 practice notebooks.** Start with Must-do, use Strengthening to test transfer, and attempt Advanced / prerequisites after the indicated prerequisites. The Q numbers identify the existing notebook entries; the recommended learning order below intentionally differs from numerical order.
 
 Each question contains the problem and clarifying questions, brute force, a meaningful improvement where applicable, the recommended approach with dry run and complexity, Python implementations with tests, and an interview pitch.
 
-## Stage A — 15 must-do questions
+## Must-do
 
 ### Opposite ends and safe elimination
 
@@ -53,7 +53,7 @@ Read [concept 07](../concepts/07_k_sum_duplicates_and_bulk_counting.ipynb) first
 - [Q16 — 3Sum Closest (LC 16)](06_k_sum_and_counting.ipynb) — **Medium**. Fix one value and record the best distance before moving. [Problem](https://leetcode.com/problems/3sum-closest/).
 - [Q17 — Valid Triangle Number (LC 611)](06_k_sum_and_counting.ipynb) — **Medium**. Fix the largest side and count valid index triples in bulk. [Problem](https://leetcode.com/problems/valid-triangle-number/).
 
-## Stage B — 5 strengthening questions
+## Strengthening
 
 ### Matching and repeated runs
 
@@ -75,7 +75,7 @@ Read [concept 08](../concepts/08_running_bounds_mountains_and_rainwater.ipynb) f
 
 - [Q19 — Longest Mountain in Array (LC 845)](07_boundaries_and_water.ipynb) — **Medium**. Scan strict increasing and decreasing runs without restarting work. [Problem](https://leetcode.com/problems/longest-mountain-in-array/).
 
-## Stage C — 4 prerequisite-based applications
+## Advanced / prerequisites
 
 ### Running extrema and monotonic stack connections
 

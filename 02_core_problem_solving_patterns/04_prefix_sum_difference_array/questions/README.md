@@ -4,7 +4,7 @@
 
 Attempt independently, trace the prefix or event invariant and run the shared tests.
 
-## Stage A — 10 must-do questions
+## Must-do
 
 ### Running totals and immutable range queries
 
@@ -46,7 +46,7 @@ Read [concept 05](../concepts/05_two_dimensional_prefix_and_difference.ipynb) fi
 
 - [Q16 — Range Sum Query 2D — Immutable (LC 304)](06_xor_and_rectangle_queries.ipynb) — **Medium**. 2D inclusion-exclusion: subtract top/left, add overlap back.
 
-## Stage B — 5 strengthening questions
+## Strengthening
 
 ### Prefix/suffix summaries
 
@@ -78,7 +78,7 @@ Read [concept 03](../concepts/03_modulo_xor_and_state_transforms.ipynb) first. A
 
 - [Q14 — XOR Queries of a Subarray (LC 1310)](06_xor_and_rectangle_queries.ipynb) — **Medium**. Prefix XOR cancels common prefixes because x^x=0.
 
-## Stage C — 3 prerequisite-based applications
+## Advanced / prerequisites
 
 ### Modulo prefix states
 
