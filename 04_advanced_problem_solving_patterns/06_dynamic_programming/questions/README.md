@@ -2,7 +2,7 @@
 
 [Concept roadmap](../README.md) · [Revision](../concepts/10_detailed_revision_cheatsheet.ipynb)
 
-## Stage A — 8 must-do questions
+## Must-do
 
 - [Q01 — Climbing Stairs (LC 70)](01_linear_dp.ipynb) — **Easy**. Last move is uniquely 1 or 2 steps, so ways[i]=ways[i-1]+ways[i-2]; keep two preceding values. [Concept](../concepts/01_dp_fundamentals.ipynb).
 - [Q02 — House Robber (LC 198)](01_linear_dp.ipynb) — **Medium**. For each house either skip it or take it and skip its neighbor; maintain best prefixes of lengths i-1 and i-2. [Concept](../concepts/02_1d_dp_problems.ipynb).
@@ -13,7 +13,7 @@
 - [Q12 — Unique Paths (LC 62)](04_grid_dp.ipynb) — **Medium**. Each path enters cell from above or left; one-dimensional array retains above before adding left. [Concept](../concepts/05_grid_dp.ipynb).
 - [Q13 — Minimum Path Sum (LC 64)](04_grid_dp.ipynb) — **Medium**. dp[j] stores prior row cost until overwritten; min(above,left)+cell is current optimal. [Concept](../concepts/05_grid_dp.ipynb).
 
-## Stage B — 12 strengthening questions
+## Strengthening
 
 - [Q04 — Longest Increasing Subsequence (LC 300)](01_linear_dp.ipynb) — **Medium**. tails[l-1] is smallest possible last value of an increasing subsequence of length l. Replace first tail >=x using lower bound; append if none. [Concept](../concepts/02_1d_dp_problems.ipynb).
 - [Q07 — Coin Change II (LC 518)](02_knapsack_and_counts.ipynb) — **Medium**. Process coins outside and ascending amounts inside. After processing coin c, dp[x] counts combinations using only processed denominations. [Concept](../concepts/03_knapsack_family.ipynb).
@@ -30,7 +30,7 @@
 
 - [Q30 — Best Time to Buy and Sell Stock with Transaction Fee (LC 714)](10_stock_state_machine_extensions.ipynb) — **Medium**. Maintain cash and hold: cash=max(oldCash,oldHold+price-fee); hold=max(oldHold,oldCash-price). [Concept](../concepts/07_state_machine_dp_stocks.ipynb).
 
-## Stage C — 12 prerequisite-based applications
+## Advanced / prerequisites
 
 - [Q11 — Distinct Subsequences (LC 115)](03_string_dp.ipynb) — **Hard**. dp[j] counts ways to form first j target characters. On matching new source character update j descending, preventing reuse of that source position. [Concept](../concepts/04_string_dp.ipynb).
 - [Q15 — Burst Balloons (LC 312)](05_interval_and_state_machine.ipynb) — **Hard**. Choose last removed balloon in interval (l,r); boundaries remain present, making left and right subproblems independent. [Concept](../concepts/06_interval_dp_and_partitions.ipynb).

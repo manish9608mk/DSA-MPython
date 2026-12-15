@@ -4,7 +4,7 @@
 
 Attempt independently, draw references and call returns, then run tests.
 
-## Stage A — 13 must-do questions
+## Must-do
 
 ### DFS traversal and basic properties
 
@@ -42,7 +42,7 @@ Read [concept 4](../concepts/04_bst_invariants_search_insert_delete.ipynb).
 - [Q19 — Invert Binary Tree (LC 226)](06_tree_transformations_and_matching.ipynb) — **Easy**. Iterative DFS or BFS with an explicit frontier. [Concept](../concepts/01_dfs_traversals_and_recursion.ipynb).
 - [Q20 — Same Tree (LC 100)](06_tree_transformations_and_matching.ipynb) — **Easy**. Iterative paired DFS maintains the same contract: two missing nodes match; exactly one missing or unequal values fails; otherwise compare both matching child pairs. [Concept](../concepts/01_dfs_traversals_and_recursion.ipynb).
 
-## Stage B — 9 strengthening questions
+## Strengthening
 
 ### Level order and tree views
 
@@ -71,7 +71,7 @@ Read [concept 5](../concepts/05_lca_construction_and_serialization.ipynb).
 - [Q26 — Binary Tree Zigzag Level Order Traversal (LC 103)](08_tree_views_and_distance.ipynb) — **Medium**. Place each dequeued node directly into index i or width-1-i depending on depth parity. [Concept](../concepts/02_bfs_levels_and_views.ipynb).
 - [Q29 — Lowest Common Ancestor of a Binary Search Tree (LC 235)](09_bst_lca.ipynb) — **Medium**. Use BST ordering: if both targets smaller, descend left; if both larger, descend right; otherwise current splits them or equals one target, making it their deepest common ancestor. [Concept](../concepts/04_bst_invariants_search_insert_delete.ipynb).
 
-## Stage C — 7 prerequisite-based applications
+## Advanced / prerequisites
 
 ### Subtree summaries and path reasoning
 

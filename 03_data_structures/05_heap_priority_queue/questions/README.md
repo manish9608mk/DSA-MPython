@@ -2,7 +2,7 @@
 
 [Concept roadmap](../README.md) · [Revision](../concepts/05_detailed_revision_cheatsheet.ipynb)
 
-## Stage A — 5 must-do questions
+## Must-do
 
 ### Top-k selection and bounded heaps
 
@@ -19,7 +19,7 @@ Read [concept 3](../concepts/03_k_way_merge_and_greedy.ipynb).
 - [Q05 — Last Stone Weight (LC 1046)](02_merge_and_priority_simulation.ipynb) — **Easy**. Negate keys, pop twice, push positive difference as negative.
 - [Q08 — Kth Smallest Element in a Sorted Matrix (LC 378)](02_merge_and_priority_simulation.ipynb) — **Medium**. Merge sorted rows with min-heap; stop at kth pop.
 
-## Stage B — 5 strengthening questions
+## Strengthening
 
 ### Top-k selection and bounded heaps
 
@@ -44,7 +44,7 @@ Read [concept 4](../concepts/04_two_heaps_and_lazy_deletion.ipynb).
 
 - [Q15 — Reorganize String (LC 767)](04_advanced_heap_applications.ipynb) — **Medium**. Max heap of counts: pop largest remaining character, hold previous character out for one step, then reinsert it if copies remain. [Concept](../concepts/04_two_heaps_and_lazy_deletion.ipynb).
 
-## Stage C — 6 prerequisite-based applications
+## Advanced / prerequisites
 
 ### Two heaps and advanced candidate search
 
