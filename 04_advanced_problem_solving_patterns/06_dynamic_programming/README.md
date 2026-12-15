@@ -1,6 +1,6 @@
 # Dynamic Programming in Python — DSA learning roadmap
 
-**11 concept/revision notebooks · 9 practice notebooks · 27 question entries.**
+**11 concept/revision notebooks · 11 practice notebooks · 32 question entries.**
 
 Prerequisites: Recursion, Arrays, Hashing, Backtracking, Binary Search and Bit Manipulation. Study state definition, recurrence, memoization, tabulation and safe compression.
 
@@ -29,7 +29,7 @@ Prerequisites: Recursion, Arrays, Hashing, Backtracking, Binary Search and Bit M
 - [Q12 — Unique Paths (LC 62)](questions/04_grid_dp.ipynb) — **Medium**. Each path enters cell from above or left; one-dimensional array retains above before adding left.
 - [Q13 — Minimum Path Sum (LC 64)](questions/04_grid_dp.ipynb) — **Medium**. dp[j] stores prior row cost until overwritten; min(above,left)+cell is current optimal.
 
-## 3. Strengthening questions — 11
+## 3. Strengthening questions — 12
 
 - [Q04 — Longest Increasing Subsequence (LC 300)](questions/01_linear_dp.ipynb) — **Medium**. tails[l-1] is smallest possible last value of an increasing subsequence of length l. Replace first tail >=x using lower bound; append if none.
 - [Q07 — Coin Change II (LC 518)](questions/02_knapsack_and_counts.ipynb) — **Medium**. Process coins outside and ascending amounts inside. After processing coin c, dp[x] counts combinations using only processed denominations.
@@ -44,7 +44,9 @@ Prerequisites: Recursion, Arrays, Hashing, Backtracking, Binary Search and Bit M
 - [Q25 — Interleaving String (LC 97)](questions/09_string_dp_extensions.ipynb) — **Medium**. Prefix DP: d[i][j] true iff a matching last char can be taken from a reachable predecessor (i-1,j) or (i,j-1).
 - [Q27 — Longest Palindromic Subsequence (LC 516)](questions/09_string_dp_extensions.ipynb) — **Medium**. Compress interval DP to one row: scan l descending and r ascending.
 
-## 8. Prerequisite-based applications — 4
+- [Q30 — Best Time to Buy and Sell Stock with Transaction Fee (LC 714)](questions/10_stock_state_machine_extensions.ipynb) — **Medium**. Maintain cash and hold: cash=max(oldCash,oldHold+price-fee); hold=max(oldHold,oldCash-price).
+
+## 4. Prerequisite-based applications — 8
 
 - [Q11 — Distinct Subsequences (LC 115)](questions/03_string_dp.ipynb) — **Hard**. dp[j] counts ways to form first j target characters. On matching new source character update j descending, preventing reuse of that source position.
 - [Q15 — Burst Balloons (LC 312)](questions/05_interval_and_state_machine.ipynb) — **Hard**. Choose last removed balloon in interval (l,r); boundaries remain present, making left and right subproblems independent.
@@ -55,6 +57,11 @@ Prerequisites: Recursion, Arrays, Hashing, Backtracking, Binary Search and Bit M
 - [Q23 — Longest Increasing Path in a Matrix (LC 329)](questions/08_grid_and_dag_dp.ipynb) — **Hard**. Topological layers: orient edges from smaller to larger values.
 - [Q24 — Dungeon Game (LC 174)](questions/08_grid_and_dag_dp.ipynb) — **Hard**. Keep one row, scan bottom-up and right-to-left.
 - [Q26 — Regular Expression Matching (LC 10)](questions/09_string_dp_extensions.ipynb) — **Hard**. Bottom-up prefix table: for '*', use d[i][j-2] (zero occurrences) or matching atom and d[i-1][j] (one more).
+
+- [Q28 — Best Time to Buy and Sell Stock III (LC 123)](questions/10_stock_state_machine_extensions.ipynb) — **Hard**. Four states b1,s1,b2,s2 track maximum net value after at most the corresponding actions.
+- [Q29 — Best Time to Buy and Sell Stock IV (LC 188)](questions/10_stock_state_machine_extensions.ipynb) — **Hard**. Rolling cash[t], hold[t] use previous-day values; buy from cash[t-1], sell from hold[t].
+- [Q31 — Maximum Profit in Job Scheduling (LC 1235)](questions/11_scheduling_and_bitmask_search.ipynb) — **Hard**. Binary search last compatible finish.
+- [Q32 — Shortest Path Visiting All Nodes (LC 847)](questions/11_scheduling_and_bitmask_search.ipynb) — **Hard**. Multi-source BFS starts every singleton state at distance0.
 
 ## 5. Mastery checklist
 

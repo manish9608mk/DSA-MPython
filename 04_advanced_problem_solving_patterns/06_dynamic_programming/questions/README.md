@@ -13,7 +13,7 @@
 - [Q12 — Unique Paths (LC 62)](04_grid_dp.ipynb) — **Medium**. Each path enters cell from above or left; one-dimensional array retains above before adding left. [Concept](../concepts/05_grid_dp.ipynb).
 - [Q13 — Minimum Path Sum (LC 64)](04_grid_dp.ipynb) — **Medium**. dp[j] stores prior row cost until overwritten; min(above,left)+cell is current optimal. [Concept](../concepts/05_grid_dp.ipynb).
 
-## Stage B — 11 strengthening questions
+## Stage B — 12 strengthening questions
 
 - [Q04 — Longest Increasing Subsequence (LC 300)](01_linear_dp.ipynb) — **Medium**. tails[l-1] is smallest possible last value of an increasing subsequence of length l. Replace first tail >=x using lower bound; append if none. [Concept](../concepts/02_1d_dp_problems.ipynb).
 - [Q07 — Coin Change II (LC 518)](02_knapsack_and_counts.ipynb) — **Medium**. Process coins outside and ascending amounts inside. After processing coin c, dp[x] counts combinations using only processed denominations. [Concept](../concepts/03_knapsack_family.ipynb).
@@ -28,7 +28,9 @@
 - [Q25 — Interleaving String (LC 97)](09_string_dp_extensions.ipynb) — **Medium**. Prefix DP: d[i][j] true iff a matching last char can be taken from a reachable predecessor (i-1,j) or (i,j-1). [Concept](../concepts/04_string_dp.ipynb).
 - [Q27 — Longest Palindromic Subsequence (LC 516)](09_string_dp_extensions.ipynb) — **Medium**. Compress interval DP to one row: scan l descending and r ascending. [Concept](../concepts/04_string_dp.ipynb).
 
-## Stage C — 8 prerequisite-based applications
+- [Q30 — Best Time to Buy and Sell Stock with Transaction Fee (LC 714)](10_stock_state_machine_extensions.ipynb) — **Medium**. Maintain cash and hold: cash=max(oldCash,oldHold+price-fee); hold=max(oldHold,oldCash-price). [Concept](../concepts/07_state_machine_dp_stocks.ipynb).
+
+## Stage C — 12 prerequisite-based applications
 
 - [Q11 — Distinct Subsequences (LC 115)](03_string_dp.ipynb) — **Hard**. dp[j] counts ways to form first j target characters. On matching new source character update j descending, preventing reuse of that source position. [Concept](../concepts/04_string_dp.ipynb).
 - [Q15 — Burst Balloons (LC 312)](05_interval_and_state_machine.ipynb) — **Hard**. Choose last removed balloon in interval (l,r); boundaries remain present, making left and right subproblems independent. [Concept](../concepts/06_interval_dp_and_partitions.ipynb).
@@ -39,5 +41,10 @@
 - [Q23 — Longest Increasing Path in a Matrix (LC 329)](08_grid_and_dag_dp.ipynb) — **Hard**. Topological layers: orient edges from smaller to larger values. [Concept](../concepts/05_grid_dp.ipynb).
 - [Q24 — Dungeon Game (LC 174)](08_grid_and_dag_dp.ipynb) — **Hard**. Keep one row, scan bottom-up and right-to-left. [Concept](../concepts/05_grid_dp.ipynb).
 - [Q26 — Regular Expression Matching (LC 10)](09_string_dp_extensions.ipynb) — **Hard**. Bottom-up prefix table: for '*', use d[i][j-2] (zero occurrences) or matching atom and d[i-1][j] (one more). [Concept](../concepts/04_string_dp.ipynb).
+
+- [Q28 — Best Time to Buy and Sell Stock III (LC 123)](10_stock_state_machine_extensions.ipynb) — **Hard**. Four states b1,s1,b2,s2 track maximum net value after at most the corresponding actions. [Concept](../concepts/07_state_machine_dp_stocks.ipynb).
+- [Q29 — Best Time to Buy and Sell Stock IV (LC 188)](10_stock_state_machine_extensions.ipynb) — **Hard**. Rolling cash[t], hold[t] use previous-day values; buy from cash[t-1], sell from hold[t]. [Concept](../concepts/07_state_machine_dp_stocks.ipynb).
+- [Q31 — Maximum Profit in Job Scheduling (LC 1235)](11_scheduling_and_bitmask_search.ipynb) — **Hard**. Binary search last compatible finish. [Concept](../concepts/06_interval_dp_and_partitions.ipynb).
+- [Q32 — Shortest Path Visiting All Nodes (LC 847)](11_scheduling_and_bitmask_search.ipynb) — **Hard**. Multi-source BFS starts every singleton state at distance0. [Concept](../concepts/08_bitmask_digit_dp_and_optimization.ipynb).
 
 [Study format](../../../00_guide/dsa_study_format.md) · [Back to chapter](../README.md)
