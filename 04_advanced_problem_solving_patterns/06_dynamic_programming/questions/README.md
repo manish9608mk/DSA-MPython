@@ -1,6 +1,6 @@
 # Dynamic Programming — practice
 
-[Concept roadmap](../README.md) · [Revision](../concepts/99_detailed_revision_cheatsheet.ipynb)
+[Concept roadmap](../README.md) · [Revision](../concepts/10_detailed_revision_cheatsheet.ipynb)
 
 ## Stage A — 8 must-do questions
 
@@ -13,7 +13,7 @@
 - [Q12 — Unique Paths (LC 62)](04_grid_dp.ipynb) — **Medium**. Each path enters cell from above or left; one-dimensional array retains above before adding left. [Concept](../concepts/05_grid_dp.ipynb).
 - [Q13 — Minimum Path Sum (LC 64)](04_grid_dp.ipynb) — **Medium**. dp[j] stores prior row cost until overwritten; min(above,left)+cell is current optimal. [Concept](../concepts/05_grid_dp.ipynb).
 
-## Stage B — 6 strengthening questions
+## Stage B — 11 strengthening questions
 
 - [Q04 — Longest Increasing Subsequence (LC 300)](01_linear_dp.ipynb) — **Medium**. tails[l-1] is smallest possible last value of an increasing subsequence of length l. Replace first tail >=x using lower bound; append if none. [Concept](../concepts/02_1d_dp_problems.ipynb).
 - [Q07 — Coin Change II (LC 518)](02_knapsack_and_counts.ipynb) — **Medium**. Process coins outside and ascending amounts inside. After processing coin c, dp[x] counts combinations using only processed denominations. [Concept](../concepts/03_knapsack_family.ipynb).
@@ -22,11 +22,22 @@
 - [Q14 — Maximal Square (LC 221)](04_grid_dp.ipynb) — **Medium**. Largest square ending at (i,j) has side 1+min(top,left,diagonal) if cell is1; otherwise zero. [Concept](../concepts/05_grid_dp.ipynb).
 - [Q16 — Best Time to Buy and Sell Stock with Cooldown (LC 309)](05_interval_and_state_machine.ipynb) — **Medium**. Maintain hold, sold today, and rest states. Compute all next states from old values; buying only from rest enforces cooldown. [Concept](../concepts/07_state_machine_dp_stocks.ipynb).
 
-## Stage C — 4 prerequisite-based applications
+- [Q19 — Word Break (LC 139)](07_partition_and_circular_dp.ipynb) — **Medium**. Bottom-up reachability: reachable[0]=True, and reachable[j] is true iff a reachable prefix ends at i and a word matches s[i:j]. [Concept](../concepts/02_1d_dp_problems.ipynb).
+- [Q20 — House Robber II (LC 213)](07_partition_and_circular_dp.ipynb) — **Medium**. Every legal selection excludes at least one endpoint. [Concept](../concepts/02_1d_dp_problems.ipynb).
+- [Q22 — Unique Paths II (LC 63)](08_grid_and_dag_dp.ipynb) — **Medium**. Compress to one row: before update d[j] is above, d[j-1] is current left. [Concept](../concepts/05_grid_dp.ipynb).
+- [Q25 — Interleaving String (LC 97)](09_string_dp_extensions.ipynb) — **Medium**. Prefix DP: d[i][j] true iff a matching last char can be taken from a reachable predecessor (i-1,j) or (i,j-1). [Concept](../concepts/04_string_dp.ipynb).
+- [Q27 — Longest Palindromic Subsequence (LC 516)](09_string_dp_extensions.ipynb) — **Medium**. Compress interval DP to one row: scan l descending and r ascending. [Concept](../concepts/04_string_dp.ipynb).
+
+## Stage C — 8 prerequisite-based applications
 
 - [Q11 — Distinct Subsequences (LC 115)](03_string_dp.ipynb) — **Hard**. dp[j] counts ways to form first j target characters. On matching new source character update j descending, preventing reuse of that source position. [Concept](../concepts/04_string_dp.ipynb).
 - [Q15 — Burst Balloons (LC 312)](05_interval_and_state_machine.ipynb) — **Hard**. Choose last removed balloon in interval (l,r); boundaries remain present, making left and right subproblems independent. [Concept](../concepts/06_interval_dp_and_partitions.ipynb).
 - [Q17 — Partition to K Equal Sum Subsets (LC 698)](06_bitmask_and_digit_dp.ipynb) — **Medium**. For each used-index mask keep current bucket sum modulo target, or -1 if unreachable. Total sum of selected items fixes the remainder, so one remainder per mask suffices. [Concept](../concepts/08_bitmask_digit_dp_and_optimization.ipynb).
 - [Q18 — Numbers At Most N Given Digit Set (LC 902)](06_bitmask_and_digit_dp.ipynb) — **Hard**. For equal length, walk N left to right. Count allowed digits smaller than current times all suffix possibilities; continue only if equal digit allowed. [Concept](../concepts/08_bitmask_digit_dp_and_optimization.ipynb).
+
+- [Q21 — Palindrome Partitioning II (LC 132)](07_partition_and_circular_dp.ipynb) — **Hard**. Expand around every center in increasing center order, updating cuts[r+1] from cuts[l]+1 whenever s[l:r+1] is palindrome. [Concept](../concepts/02_1d_dp_problems.ipynb).
+- [Q23 — Longest Increasing Path in a Matrix (LC 329)](08_grid_and_dag_dp.ipynb) — **Hard**. Topological layers: orient edges from smaller to larger values. [Concept](../concepts/05_grid_dp.ipynb).
+- [Q24 — Dungeon Game (LC 174)](08_grid_and_dag_dp.ipynb) — **Hard**. Keep one row, scan bottom-up and right-to-left. [Concept](../concepts/05_grid_dp.ipynb).
+- [Q26 — Regular Expression Matching (LC 10)](09_string_dp_extensions.ipynb) — **Hard**. Bottom-up prefix table: for '*', use d[i][j-2] (zero occurrences) or matching atom and d[i-1][j] (one more). [Concept](../concepts/04_string_dp.ipynb).
 
 [Study format](../../../00_guide/dsa_study_format.md) · [Back to chapter](../README.md)

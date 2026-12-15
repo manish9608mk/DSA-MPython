@@ -1,6 +1,6 @@
 # Dynamic Programming in Python — DSA learning roadmap
 
-**11 concept/revision notebooks · 6 practice notebooks · 18 question entries.**
+**11 concept/revision notebooks · 9 practice notebooks · 27 question entries.**
 
 Prerequisites: Recursion, Arrays, Hashing, Backtracking, Binary Search and Bit Manipulation. Study state definition, recurrence, memoization, tabulation and safe compression.
 
@@ -16,7 +16,7 @@ Prerequisites: Recursion, Arrays, Hashing, Backtracking, Binary Search and Bit M
 - [07 state machine dp stocks](concepts/07_state_machine_dp_stocks.ipynb)
 - [08 bitmask digit dp and optimization](concepts/08_bitmask_digit_dp_and_optimization.ipynb)
 - [09 dp patterns](concepts/09_dp_patterns.ipynb)
-- [99 detailed revision cheatsheet](concepts/99_detailed_revision_cheatsheet.ipynb)
+- [99 detailed revision cheatsheet](concepts/10_detailed_revision_cheatsheet.ipynb)
 
 ## 2. Must-do questions — 8
 
@@ -29,7 +29,7 @@ Prerequisites: Recursion, Arrays, Hashing, Backtracking, Binary Search and Bit M
 - [Q12 — Unique Paths (LC 62)](questions/04_grid_dp.ipynb) — **Medium**. Each path enters cell from above or left; one-dimensional array retains above before adding left.
 - [Q13 — Minimum Path Sum (LC 64)](questions/04_grid_dp.ipynb) — **Medium**. dp[j] stores prior row cost until overwritten; min(above,left)+cell is current optimal.
 
-## 3. Strengthening questions — 6
+## 3. Strengthening questions — 11
 
 - [Q04 — Longest Increasing Subsequence (LC 300)](questions/01_linear_dp.ipynb) — **Medium**. tails[l-1] is smallest possible last value of an increasing subsequence of length l. Replace first tail >=x using lower bound; append if none.
 - [Q07 — Coin Change II (LC 518)](questions/02_knapsack_and_counts.ipynb) — **Medium**. Process coins outside and ascending amounts inside. After processing coin c, dp[x] counts combinations using only processed denominations.
@@ -38,15 +38,26 @@ Prerequisites: Recursion, Arrays, Hashing, Backtracking, Binary Search and Bit M
 - [Q14 — Maximal Square (LC 221)](questions/04_grid_dp.ipynb) — **Medium**. Largest square ending at (i,j) has side 1+min(top,left,diagonal) if cell is1; otherwise zero.
 - [Q16 — Best Time to Buy and Sell Stock with Cooldown (LC 309)](questions/05_interval_and_state_machine.ipynb) — **Medium**. Maintain hold, sold today, and rest states. Compute all next states from old values; buying only from rest enforces cooldown.
 
-## 4. Prerequisite-based applications — 4
+- [Q19 — Word Break (LC 139)](questions/07_partition_and_circular_dp.ipynb) — **Medium**. Bottom-up reachability: reachable[0]=True, and reachable[j] is true iff a reachable prefix ends at i and a word matches s[i:j].
+- [Q20 — House Robber II (LC 213)](questions/07_partition_and_circular_dp.ipynb) — **Medium**. Every legal selection excludes at least one endpoint.
+- [Q22 — Unique Paths II (LC 63)](questions/08_grid_and_dag_dp.ipynb) — **Medium**. Compress to one row: before update d[j] is above, d[j-1] is current left.
+- [Q25 — Interleaving String (LC 97)](questions/09_string_dp_extensions.ipynb) — **Medium**. Prefix DP: d[i][j] true iff a matching last char can be taken from a reachable predecessor (i-1,j) or (i,j-1).
+- [Q27 — Longest Palindromic Subsequence (LC 516)](questions/09_string_dp_extensions.ipynb) — **Medium**. Compress interval DP to one row: scan l descending and r ascending.
+
+## 8. Prerequisite-based applications — 4
 
 - [Q11 — Distinct Subsequences (LC 115)](questions/03_string_dp.ipynb) — **Hard**. dp[j] counts ways to form first j target characters. On matching new source character update j descending, preventing reuse of that source position.
 - [Q15 — Burst Balloons (LC 312)](questions/05_interval_and_state_machine.ipynb) — **Hard**. Choose last removed balloon in interval (l,r); boundaries remain present, making left and right subproblems independent.
 - [Q17 — Partition to K Equal Sum Subsets (LC 698)](questions/06_bitmask_and_digit_dp.ipynb) — **Medium**. For each used-index mask keep current bucket sum modulo target, or -1 if unreachable. Total sum of selected items fixes the remainder, so one remainder per mask suffices.
 - [Q18 — Numbers At Most N Given Digit Set (LC 902)](questions/06_bitmask_and_digit_dp.ipynb) — **Hard**. For equal length, walk N left to right. Count allowed digits smaller than current times all suffix possibilities; continue only if equal digit allowed.
 
+- [Q21 — Palindrome Partitioning II (LC 132)](questions/07_partition_and_circular_dp.ipynb) — **Hard**. Expand around every center in increasing center order, updating cuts[r+1] from cuts[l]+1 whenever s[l:r+1] is palindrome.
+- [Q23 — Longest Increasing Path in a Matrix (LC 329)](questions/08_grid_and_dag_dp.ipynb) — **Hard**. Topological layers: orient edges from smaller to larger values.
+- [Q24 — Dungeon Game (LC 174)](questions/08_grid_and_dag_dp.ipynb) — **Hard**. Keep one row, scan bottom-up and right-to-left.
+- [Q26 — Regular Expression Matching (LC 10)](questions/09_string_dp_extensions.ipynb) — **Hard**. Bottom-up prefix table: for '*', use d[i][j-2] (zero occurrences) or matching atom and d[i-1][j] (one more).
+
 ## 5. Mastery checklist
 
 Explain state, recurrence, base cases, evaluation order and complexity. Derive 0/1 versus unbounded loop order, exact counting, string prefix states, grid dependencies, interval split order, stock transitions and bitmask sufficiency.
 
-[Practice roadmap](questions/README.md) · [Revision](concepts/99_detailed_revision_cheatsheet.ipynb) · [Study format](../../00_guide/dsa_study_format.md) · [Phase 04](../README.md)
+[Practice roadmap](questions/README.md) · [Revision](concepts/10_detailed_revision_cheatsheet.ipynb) · [Study format](../../00_guide/dsa_study_format.md) · [Phase 04](../README.md)
