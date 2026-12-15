@@ -1,16 +1,38 @@
-# Bit Manipulation
+# Bit Manipulation in Python — DSA learning roadmap
 
-## Concepts
+**6 concept/revision notebooks · 3 practice notebooks · 9 question entries.**
 
-- [Beginner Foundations](concepts/00_beginner_foundations.ipynb)
-- [Bit Basics](concepts/01_bit_basics.ipynb)
-- [XOR And Single Number](concepts/02_xor_and_single_number.ipynb)
-- [Counting Bits And Bitmasks](concepts/03_counting_bits_and_bitmasks.ipynb)
-- [Bit Patterns](concepts/04_bit_patterns.ipynb)
-- [Detailed Revision Cheatsheet](concepts/05_detailed_revision_cheatsheet.ipynb)
+An access-permission integer can store independent yes/no flags. Bit i has value 2^i; use OR to set, AND with complement to clear, XOR to toggle, and shift/AND to read. Python integers have arbitrary precision and negative integers behave as if sign-extended indefinitely. Fixed-width tasks require an explicit mask. Complexity depends on bit length: treating an integer operation as constant is a bounded-word assumption.
 
-## Practice
+## 1. Concept study order
 
-[Question checklist](questions/README.md)
+- [00 beginner foundations](concepts/00_beginner_foundations.ipynb)
+- [01 bit basics](concepts/01_bit_basics.ipynb)
+- [02 xor and single number](concepts/02_xor_and_single_number.ipynb)
+- [03 counting bits and bitmasks](concepts/03_counting_bits_and_bitmasks.ipynb)
+- [04 bit patterns](concepts/04_bit_patterns.ipynb)
+- [99 detailed revision cheatsheet](concepts/99_detailed_revision_cheatsheet.ipynb)
 
-[Back to Advanced Problem-Solving Patterns](../README.md)
+## 2. Must-do questions — 5
+
+- [Q01 — Single Number (LC 136)](questions/01_xor_and_single_numbers.ipynb) — **Easy**. XOR every value; equal pairs cancel, leaving singleton.
+- [Q02 — Missing Number (LC 268)](questions/01_xor_and_single_numbers.ipynb) — **Easy**. XOR all indices 0..n and all values; common terms cancel.
+- [Q04 — Number of 1 Bits (LC 191)](questions/02_counting_and_masks.ipynb) — **Easy**. Repeatedly clear the lowest set bit until zero.
+- [Q05 — Counting Bits (LC 338)](questions/02_counting_and_masks.ipynb) — **Easy**. dp[i]=dp[i>>1]+(i&1). Shift removes final binary digit.
+- [Q08 — Power of Two (LC 231)](questions/03_fixed_width_and_flags.ipynb) — **Easy**. Positive n has one set bit iff n&(n-1)==0.
+
+## 3. Strengthening questions — 3
+
+- [Q03 — Single Number III (LC 260)](questions/01_xor_and_single_numbers.ipynb) — **Medium**. Isolate a differing bit with x&-x, partition values, XOR each partition.
+- [Q06 — Maximum Product of Word Lengths (LC 318)](questions/02_counting_and_masks.ipynb) — **Medium**. Encode each alphabet as a 26-bit mask. Disjoint iff AND=0.
+- [Q09 — Reverse Bits (LC 190)](questions/03_fixed_width_and_flags.ipynb) — **Easy**. Read low bit, shift answer left, append bit; repeat 32 times.
+
+## 4. Prerequisite-based applications — 1
+
+- [Q07 — Gray Code (LC 89)](questions/02_counting_and_masks.ipynb) — **Medium**. Generate g(i)=i^(i>>1); adjacent binary counters change a suffix, XOR transform makes only one Gray bit change.
+
+## 5. Mastery checklist
+
+XOR cancels pairs; x & (x-1) clears lowest set bit for nonnegative x; x & -x isolates it. Power of two requires x>0. Mask operations use O(B) bit work for B-bit integers; fixed 32-bit tasks are constant bounded work. Mask subsets encode chosen indices, not values. Mask negative values before fixed-width popcount or shifts.
+
+[Practice roadmap](questions/README.md) · [Revision](concepts/99_detailed_revision_cheatsheet.ipynb) · [Phase 04](../README.md) · [Study format](../../00_guide/dsa_study_format.md)

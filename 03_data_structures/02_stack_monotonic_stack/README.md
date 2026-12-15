@@ -1,16 +1,49 @@
-# Stack & Monotonic Stack
+# Stack & Monotonic Stack in Python — DSA learning roadmap
 
-## Concepts
+**6 concept/revision notebooks · 4 practice notebooks · 14 question entries.**
 
-- [Stack And Python Basics](concepts/00_stack_and_python_basics.ipynb)
-- [Matching And Expression Stacks](concepts/01_matching_and_expression_stacks.ipynb)
-- [Monotonic Stack And Next Greater](concepts/02_monotonic_stack_and_next_greater.ipynb)
-- [Histogram Contributions And Boundaries](concepts/03_histogram_contributions_and_boundaries.ipynb)
-- [Stack Design And Simulation](concepts/04_stack_design_and_simulation.ipynb)
-- [Detailed Revision Cheatsheet](concepts/05_detailed_revision_cheatsheet.ipynb)
+Learn LIFO, nested state, unresolved candidates, aggregate complexity, boundary counting and stack design.
 
-## Practice
+## 1. Concept study order
 
-[Question checklist](questions/README.md)
+| Order | Notebook |
+|---|---|
+| 0 | [Stacks — LIFO, operations and Python memory](concepts/00_stack_and_python_basics.ipynb) |
+| 1 | [Matching, cancellation and expression evaluation](concepts/01_matching_and_expression_stacks.ipynb) |
+| 2 | [Monotonic stacks — unresolved candidates](concepts/02_monotonic_stack_and_next_greater.ipynb) |
+| 3 | [Histogram boundaries, contribution counting and greedy stacks](concepts/03_histogram_contributions_and_boundaries.ipynb) |
+| 4 | [Stack design and state simulation](concepts/04_stack_design_and_simulation.ipynb) |
+| 5 | [Stack & Monotonic Stack — detailed revision](concepts/05_detailed_revision_cheatsheet.ipynb) |
 
-[Back to Data Structures](../README.md)
+## 2. Must-do questions — 7
+
+- [Q01 — Valid Parentheses (LC 20)](questions/01_matching_and_expression.ipynb) — **Easy**. Stack of unmatched openings; closing must match top.
+- [Q02 — Remove All Adjacent Duplicates in String (LC 1047)](questions/01_matching_and_expression.ipynb) — **Easy**. Maintain fully reduced processed prefix on stack.
+- [Q03 — Evaluate Reverse Polish Notation (LC 150)](questions/01_matching_and_expression.ipynb) — **Medium**. Push operands, pop right then left on operator, push result.
+- [Q04 — Simplify Path (LC 71)](questions/01_matching_and_expression.ipynb) — **Medium**. Stack of canonical path components; '..' pops if possible.
+
+- [Q05 — Daily Temperatures (LC 739)](questions/02_next_greater_and_span.ipynb) — **Medium**. Pop smaller temperatures on incoming warmer day and record index gap.
+- [Q06 — Next Greater Element I (LC 496)](questions/02_next_greater_and_span.ipynb) — **Easy**. Pop unresolved smaller values, record their answer in map; query map.
+
+- [Q12 — Min Stack (LC 155)](questions/04_design_and_simulation.ipynb) — **Medium**. Store minimum-so-far with each element.
+
+## 3. Strengthening questions — 3
+
+- [Q07 — Next Greater Element II (LC 503)](questions/02_next_greater_and_span.ipynb) — **Medium**. Scan 2n positions; push indices only first pass.
+- [Q08 — Online Stock Span (LC 901)](questions/02_next_greater_and_span.ipynb) — **Medium**. Pop price/span pairs <=new price; accumulate their spans.
+
+- [Q13 — Asteroid Collision (LC 735)](questions/04_design_and_simulation.ipynb) — **Medium**. Resolve incoming negative against positive top until no collision possible.
+
+## 4. Prerequisite-based applications — 4
+
+- [Q09 — Largest Rectangle in Histogram (LC 84)](questions/03_boundaries_and_greedy.ipynb) — **Hard**. Pop when shorter bar fixes right boundary, calculate full width.
+- [Q10 — Sum of Subarray Minimums (LC 907)](questions/03_boundaries_and_greedy.ipynb) — **Medium**. Pop on >= to assign ties to rightmost equal minimum; multiply left/right choices.
+- [Q11 — Remove K Digits (LC 402)](questions/03_boundaries_and_greedy.ipynb) — **Medium**. While budget and top>incoming, pop; remove remaining budget from tail.
+
+- [Q14 — Decode String (LC 394)](questions/04_design_and_simulation.ipynb) — **Medium**. Push outer prefix and count at '['; on ']' repeat inner text and concatenate.
+
+## 5. Mastery checklist
+
+Distinguish ordinary and monotonic stacks. Explain amortized pops, equality handling, contribution ownership, expression operand order and output-sensitive expansion. Test increasing, decreasing, repeated and empty inputs. Connect to [Recursion](../../01_foundations/05_recursion/README.md) and [Two Pointers](../../02_core_problem_solving_patterns/02_two_pointers/README.md).
+
+[Practice roadmap](questions/README.md) · [Revision](concepts/05_detailed_revision_cheatsheet.ipynb) · [Phase 03](../README.md)

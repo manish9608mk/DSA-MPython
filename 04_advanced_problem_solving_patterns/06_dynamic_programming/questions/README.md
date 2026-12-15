@@ -1,32 +1,32 @@
-# Dynamic Programming — Questions
+# Dynamic Programming — practice
 
-Attempt each question before reading the solution.
+[Concept roadmap](../README.md) · [Revision](../concepts/99_detailed_revision_cheatsheet.ipynb)
 
-## Stage A — Must-do
+## Stage A — 8 must-do questions
 
-- [Q01 — Climbing Stairs (LC 70)](01_linear_dp.ipynb)
-- [Q02 — House Robber (LC 198)](01_linear_dp.ipynb)
-- [Q03 — Decode Ways (LC 91)](01_linear_dp.ipynb)
-- [Q05 — Partition Equal Subset Sum (LC 416)](02_knapsack_and_counts.ipynb)
-- [Q06 — Coin Change (LC 322)](02_knapsack_and_counts.ipynb)
-- [Q09 — Longest Common Subsequence (LC 1143)](03_string_dp.ipynb)
-- [Q12 — Unique Paths (LC 62)](04_grid_dp.ipynb)
-- [Q13 — Minimum Path Sum (LC 64)](04_grid_dp.ipynb)
+- [Q01 — Climbing Stairs (LC 70)](01_linear_dp.ipynb) — **Easy**. Last move is uniquely 1 or 2 steps, so ways[i]=ways[i-1]+ways[i-2]; keep two preceding values. [Concept](../concepts/01_dp_fundamentals.ipynb).
+- [Q02 — House Robber (LC 198)](01_linear_dp.ipynb) — **Medium**. For each house either skip it or take it and skip its neighbor; maintain best prefixes of lengths i-1 and i-2. [Concept](../concepts/02_1d_dp_problems.ipynb).
+- [Q03 — Decode Ways (LC 91)](01_linear_dp.ipynb) — **Medium**. Count valid last one-digit and two-digit tokens separately; these cases are disjoint. [Concept](../concepts/02_1d_dp_problems.ipynb).
+- [Q05 — Partition Equal Subset Sum (LC 416)](02_knapsack_and_counts.ipynb) — **Medium**. If sum even, target half. Descending capacity updates ensure each item is used at most once. [Concept](../concepts/03_knapsack_family.ipynb).
+- [Q06 — Coin Change (LC 322)](02_knapsack_and_counts.ipynb) — **Medium**. For every amount x, choose the final coin c and use optimal answer for x-c. Initialize unreachable to infinity. [Concept](../concepts/03_knapsack_family.ipynb).
+- [Q09 — Longest Common Subsequence (LC 1143)](03_string_dp.ipynb) — **Medium**. If final characters match, extend optimal shorter prefixes; otherwise discard one final character. Keep previous and current rows. [Concept](../concepts/04_string_dp.ipynb).
+- [Q12 — Unique Paths (LC 62)](04_grid_dp.ipynb) — **Medium**. Each path enters cell from above or left; one-dimensional array retains above before adding left. [Concept](../concepts/05_grid_dp.ipynb).
+- [Q13 — Minimum Path Sum (LC 64)](04_grid_dp.ipynb) — **Medium**. dp[j] stores prior row cost until overwritten; min(above,left)+cell is current optimal. [Concept](../concepts/05_grid_dp.ipynb).
 
-## Stage B — Strengthening
+## Stage B — 6 strengthening questions
 
-- [Q04 — Longest Increasing Subsequence (LC 300)](01_linear_dp.ipynb)
-- [Q07 — Coin Change II (LC 518)](02_knapsack_and_counts.ipynb)
-- [Q08 — Target Sum (LC 494)](02_knapsack_and_counts.ipynb)
-- [Q10 — Edit Distance (LC 72)](03_string_dp.ipynb)
-- [Q14 — Maximal Square (LC 221)](04_grid_dp.ipynb)
-- [Q16 — Best Time to Buy and Sell Stock with Cooldown (LC 309)](05_interval_and_state_machine.ipynb)
+- [Q04 — Longest Increasing Subsequence (LC 300)](01_linear_dp.ipynb) — **Medium**. tails[l-1] is smallest possible last value of an increasing subsequence of length l. Replace first tail >=x using lower bound; append if none. [Concept](../concepts/02_1d_dp_problems.ipynb).
+- [Q07 — Coin Change II (LC 518)](02_knapsack_and_counts.ipynb) — **Medium**. Process coins outside and ascending amounts inside. After processing coin c, dp[x] counts combinations using only processed denominations. [Concept](../concepts/03_knapsack_family.ipynb).
+- [Q08 — Target Sum (LC 494)](02_knapsack_and_counts.ipynb) — **Medium**. Track counts of reachable totals in a fresh dictionary each round; equal totals aggregate and zero creates two choices. [Concept](../concepts/03_knapsack_family.ipynb).
+- [Q10 — Edit Distance (LC 72)](03_string_dp.ipynb) — **Medium**. At mismatching ends choose min of delete, insert, replace plus one; matching ends carry diagonal answer. Base empty-prefix distance is other prefix length. [Concept](../concepts/04_string_dp.ipynb).
+- [Q14 — Maximal Square (LC 221)](04_grid_dp.ipynb) — **Medium**. Largest square ending at (i,j) has side 1+min(top,left,diagonal) if cell is1; otherwise zero. [Concept](../concepts/05_grid_dp.ipynb).
+- [Q16 — Best Time to Buy and Sell Stock with Cooldown (LC 309)](05_interval_and_state_machine.ipynb) — **Medium**. Maintain hold, sold today, and rest states. Compute all next states from old values; buying only from rest enforces cooldown. [Concept](../concepts/07_state_machine_dp_stocks.ipynb).
 
-## Stage C — Advanced / prerequisites
+## Stage C — 4 prerequisite-based applications
 
-- [Q11 — Distinct Subsequences (LC 115)](03_string_dp.ipynb)
-- [Q15 — Burst Balloons (LC 312)](05_interval_and_state_machine.ipynb)
-- [Q17 — Partition to K Equal Sum Subsets (LC 698)](06_bitmask_and_digit_dp.ipynb)
-- [Q18 — Numbers At Most N Given Digit Set (LC 902)](06_bitmask_and_digit_dp.ipynb)
+- [Q11 — Distinct Subsequences (LC 115)](03_string_dp.ipynb) — **Hard**. dp[j] counts ways to form first j target characters. On matching new source character update j descending, preventing reuse of that source position. [Concept](../concepts/04_string_dp.ipynb).
+- [Q15 — Burst Balloons (LC 312)](05_interval_and_state_machine.ipynb) — **Hard**. Choose last removed balloon in interval (l,r); boundaries remain present, making left and right subproblems independent. [Concept](../concepts/06_interval_dp_and_partitions.ipynb).
+- [Q17 — Partition to K Equal Sum Subsets (LC 698)](06_bitmask_and_digit_dp.ipynb) — **Medium**. For each used-index mask keep current bucket sum modulo target, or -1 if unreachable. Total sum of selected items fixes the remainder, so one remainder per mask suffices. [Concept](../concepts/08_bitmask_digit_dp_and_optimization.ipynb).
+- [Q18 — Numbers At Most N Given Digit Set (LC 902)](06_bitmask_and_digit_dp.ipynb) — **Hard**. For equal length, walk N left to right. Count allowed digits smaller than current times all suffix possibilities; continue only if equal digit allowed. [Concept](../concepts/08_bitmask_digit_dp_and_optimization.ipynb).
 
-[Concepts](../README.md)
+[Study format](../../../00_guide/dsa_study_format.md) · [Back to chapter](../README.md)

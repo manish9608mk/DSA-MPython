@@ -1,20 +1,48 @@
-# Graphs
+# Graphs in Python — DSA learning roadmap
 
-## Concepts
+**10 concept/revision notebooks · 6 practice notebooks · 15 question entries.**
 
-- [Beginner Foundations](concepts/00_beginner_foundations.ipynb)
-- [Graph Fundamentals](concepts/01_graph_fundamentals.ipynb)
-- [BFS DFS Traversal](concepts/02_bfs_dfs_traversal.ipynb)
-- [Grid Graph Problems](concepts/03_grid_graph_problems.ipynb)
-- [Cycle Detection And Topological Sort](concepts/04_cycle_detection_and_topological_sort.ipynb)
-- [Union Find](concepts/05_union_find.ipynb)
-- [Shortest Paths](concepts/06_shortest_paths.ipynb)
-- [MST And Bipartite](concepts/07_mst_and_bipartite.ipynb)
-- [Graph Patterns](concepts/08_graph_patterns.ipynb)
-- [Detailed Revision Cheatsheet](concepts/09_detailed_revision_cheatsheet.ipynb)
+Prerequisites: Arrays, Hashing, Stack, Queue, Heap and Binary Search. Learn representation, traversal, ordering, connectivity, weighted paths and spanning trees.
 
-## Practice
+## 1. Concept study order
 
-[Question checklist](questions/README.md)
+- [00 beginner foundations](concepts/00_beginner_foundations.ipynb)
+- [01 graph fundamentals](concepts/01_graph_fundamentals.ipynb)
+- [02 bfs dfs traversal](concepts/02_bfs_dfs_traversal.ipynb)
+- [03 grid graph problems](concepts/03_grid_graph_problems.ipynb)
+- [04 cycle detection and topological sort](concepts/04_cycle_detection_and_topological_sort.ipynb)
+- [05 union find](concepts/05_union_find.ipynb)
+- [06 shortest paths](concepts/06_shortest_paths.ipynb)
+- [07 mst and bipartite](concepts/07_mst_and_bipartite.ipynb)
+- [08 graph patterns](concepts/08_graph_patterns.ipynb)
+- [99 detailed revision cheatsheet](concepts/99_detailed_revision_cheatsheet.ipynb)
 
-[Back to Advanced Problem-Solving Patterns](../README.md)
+## 2. Must-do questions — 8
+
+- [Q01 — Find if Path Exists in Graph (LC 1971)](questions/01_traversal_and_components.ipynb) — **Easy**. BFS marks on enqueue, explores each reachable vertex once, stops on target. Every discovered node has a path from s.
+- [Q02 — Number of Provinces (LC 547)](questions/01_traversal_and_components.ipynb) — **Medium**. Each new traversal starts exactly one previously unseen component; scan matrix rows directly.
+- [Q04 — Number of Islands (LC 200)](questions/02_grid_and_multisource.ipynb) — **Medium**. Start flood traversal for each unvisited land cell. Mark at insertion, so each land cell belongs to exactly one counted component.
+- [Q06 — Rotting Oranges (LC 994)](questions/02_grid_and_multisource.ipynb) — **Medium**. All rotten cells start at time zero; enqueue each newly reached fresh cell once. The last discovery time is the answer unless fresh remain.
+- [Q07 — Course Schedule (LC 207)](questions/03_topological_order.ipynb) — **Medium**. Kahn queue starts with indegree zero. Removing a completed course reduces dependents' indegrees. A residual graph with no zero-indegree node contains a cycle.
+- [Q09 — Redundant Connection (LC 684)](questions/04_union_find.ipynb) — **Medium**. DSU union succeeds only across distinct components. The edge closing the unique cycle is last cycle edge in input.
+- [Q11 — Network Delay Time (LC 743)](questions/05_shortest_paths.ipynb) — **Medium**. Dijkstra pops the smallest tentative distance; nonnegative weights guarantee that a current minimum cannot be improved through a later vertex. Skip stale entries.
+- [Q14 — Is Graph Bipartite? (LC 785)](questions/06_mst_and_coloring.ipynb) — **Medium**. For every component, color an unseen root 0, assign neighbors opposite; same-color edge proves no valid assignment.
+
+## 3. Strengthening questions — 4
+
+- [Q03 — Clone Graph (LC 133)](questions/01_traversal_and_components.ipynb) — **Medium**. Create a clone at first discovery; populate cloned neighbors using mapped identities. Never connect a clone to an original.
+- [Q05 — Surrounded Regions (LC 130)](questions/02_grid_and_multisource.ipynb) — **Medium**. Multi-source traversal from boundary O cells marks precisely those that must remain; flip remaining O.
+- [Q08 — Course Schedule II (LC 210)](questions/03_topological_order.ipynb) — **Medium**. Kahn emits only vertices whose prerequisites have already been emitted; reject incomplete output.
+- [Q10 — Satisfiability of Equality Equations (LC 990)](questions/04_union_find.ipynb) — **Medium**. Union all equalities first; then any inequality within one component is impossible.
+
+## 4. Prerequisite-based applications — 3
+
+- [Q12 — Cheapest Flights Within K Stops (LC 787)](questions/05_shortest_paths.ipynb) — **Medium**. Use a copy of previous distances in each relaxation round so a round adds at most one edge. Keep best cost over up to that many edges.
+- [Q13 — Path With Minimum Effort (LC 1631)](questions/05_shortest_paths.ipynb) — **Medium**. Dijkstra with minimax relaxation: candidate=max(current effort, edge difference). Extending a path never decreases effort, so a minimum popped state is final.
+- [Q15 — Min Cost to Connect All Points (LC 1584)](questions/06_mst_and_coloring.ipynb) — **Medium**. Dense Prim maintains each unchosen vertex's cheapest edge to chosen set; select minimum by scan. Cut property proves safe.
+
+## 5. Mastery checklist
+
+Explain representation costs, traversal invariants, graph direction, cycle tests, DSU, shortest path restrictions and MST cut property. Compare against a tiny oracle and trace a disconnected example.
+
+[Practice roadmap](questions/README.md) · [Revision](concepts/99_detailed_revision_cheatsheet.ipynb) · [Study format](../../00_guide/dsa_study_format.md) · [Phase 04](../README.md)
