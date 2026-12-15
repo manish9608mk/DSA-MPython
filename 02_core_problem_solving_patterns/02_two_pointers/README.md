@@ -71,8 +71,6 @@ The recommended pointer solutions for Q20–Q23 can be studied now; other approa
 - Can you handle duplicates, strict comparisons, empty inputs, and mutation?
 - Can you solve unfamiliar variants without remembering exact code?
 
-All practice notebooks use the [agreed study format](../../00_guide/dsa_study_format.md): problem understanding, baseline, meaningful improvement, recommended approach, dry run, complexity, Python implementations with shared tests, and an interview paragraph. Slow baselines are intended only for tiny input tests. Python 3.10+; standard library only.
-
 **[Full practice checklist](questions/README.md)** · [Back to Phase 02](../README.md)
 
 Next: [Sliding Window](../03_sliding_window/).
