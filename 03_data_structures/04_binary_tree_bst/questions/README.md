@@ -4,7 +4,7 @@
 
 Attempt independently, draw references and call returns, then run tests.
 
-## Stage A — 11 must-do questions
+## Stage A — 13 must-do questions
 
 ### DFS traversal and basic properties
 
@@ -37,7 +37,12 @@ Read [concept 4](../concepts/04_bst_invariants_search_insert_delete.ipynb).
 - [Q12 — Validate Binary Search Tree (LC 98)](04_bst_search_and_updates.ipynb) — **Medium**. Propagate exclusive ancestor bounds to children.
 - [Q13 — Insert into a Binary Search Tree (LC 701)](04_bst_search_and_updates.ipynb) — **Medium**. Iteratively follow comparisons until missing child, attach new node.
 
-## Stage B — 4 strengthening questions
+### Additional practice
+
+- [Q19 — Invert Binary Tree (LC 226)](06_tree_transformations_and_matching.ipynb) — **Easy**. Iterative DFS or BFS with an explicit frontier. [Concept](../concepts/01_dfs_traversals_and_recursion.ipynb).
+- [Q20 — Same Tree (LC 100)](06_tree_transformations_and_matching.ipynb) — **Easy**. Iterative paired DFS maintains the same contract: two missing nodes match; exactly one missing or unequal values fails; otherwise compare both matching child pairs. [Concept](../concepts/01_dfs_traversals_and_recursion.ipynb).
+
+## Stage B — 9 strengthening questions
 
 ### Level order and tree views
 
@@ -58,7 +63,15 @@ Read [concept 5](../concepts/05_lca_construction_and_serialization.ipynb).
 
 - [Q16 — Lowest Common Ancestor of a Binary Tree (LC 236)](05_lca_construction_and_design.ipynb) — **Medium**. Return target/current split or nonempty child result.
 
-## Stage C — 3 prerequisite-based applications
+### Additional practice
+
+- [Q21 — Subtree of Another Tree (LC 572)](06_tree_transformations_and_matching.ipynb) — **Easy**. Use KMP on preorder tokens including null markers. [Concept](../concepts/01_dfs_traversals_and_recursion.ipynb).
+- [Q22 — Flatten Binary Tree to Linked List (LC 114)](06_tree_transformations_and_matching.ipynb) — **Medium**. Constant-space predecessor rewiring: when current has a left subtree, find its rightmost node, attach current.right there, move current.left to current.right, clear left. [Concept](../concepts/01_dfs_traversals_and_recursion.ipynb).
+- [Q23 — Count Good Nodes in Binary Tree (LC 1448)](07_tree_path_state_and_dp.ipynb) — **Medium**. Use DFS stack of (node, ancestor maximum). [Concept](../concepts/03_subtree_information_and_tree_dp.ipynb).
+- [Q26 — Binary Tree Zigzag Level Order Traversal (LC 103)](08_tree_views_and_distance.ipynb) — **Medium**. Place each dequeued node directly into index i or width-1-i depending on depth parity. [Concept](../concepts/02_bfs_levels_and_views.ipynb).
+- [Q29 — Lowest Common Ancestor of a Binary Search Tree (LC 235)](09_bst_lca.ipynb) — **Medium**. Use BST ordering: if both targets smaller, descend left; if both larger, descend right; otherwise current splits them or equals one target, making it their deepest common ancestor. [Concept](../concepts/04_bst_invariants_search_insert_delete.ipynb).
+
+## Stage C — 7 prerequisite-based applications
 
 ### Subtree summaries and path reasoning
 
@@ -72,5 +85,12 @@ Read [concept 5](../concepts/05_lca_construction_and_serialization.ipynb).
 
 - [Q17 — Construct Binary Tree from Preorder and Inorder Traversal (LC 105)](05_lca_construction_and_design.ipynb) — **Medium**. Moving preorder cursor and half-open inorder interval partition.
 - [Q18 — Serialize and Deserialize Binary Tree (LC 297)](05_lca_construction_and_design.ipynb) — **Hard**. Preorder with null tokens; decoder recursively consumes exactly one subtree.
+
+### Additional practice
+
+- [Q24 — Path Sum III (LC 437)](07_tree_path_state_and_dp.ipynb) — **Medium**. Maintain frequency of ancestor prefix sums, initially {0:1}. [Concept](../concepts/03_subtree_information_and_tree_dp.ipynb).
+- [Q25 — House Robber III (LC 337)](07_tree_path_state_and_dp.ipynb) — **Medium**. Postorder returns (skip,take). [Concept](../concepts/03_subtree_information_and_tree_dp.ipynb).
+- [Q27 — Vertical Order Traversal of a Binary Tree (LC 987)](08_tree_views_and_distance.ipynb) — **Hard**. Alternatively BFS into column buckets of (row,value), sort column keys and each bucket. [Concept](../concepts/02_bfs_levels_and_views.ipynb).
+- [Q28 — All Nodes Distance K in Binary Tree (LC 863)](08_tree_views_and_distance.ipynb) — **Medium**. Alternative recursive distance propagation: search target, collect descendants at remaining distance; on unwinding, visit opposite subtree only at required depth. [Concept](../concepts/02_bfs_levels_and_views.ipynb).
 
 [Study format](../../../00_guide/dsa_study_format.md) · [Back to chapter](../README.md)
