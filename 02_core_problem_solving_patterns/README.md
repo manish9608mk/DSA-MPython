@@ -2,7 +2,7 @@
 
 Build on the Python foundations by learning five reusable problem-solving patterns. Derive the invariant, identify what repeated work can be eliminated, prove why the optimization works, and test it independently.
 
-**5 chapters · 44 concept/revision notebooks · 37 practice notebooks · 112 question entries**
+**5 chapters · 44 concept/revision notebooks · 39 practice notebooks · 116 question entries**
 
 [Full DSA roadmap](../README.md) | [Previous phase](../01_foundations/README.md) | [Study format](../00_guide/dsa_study_format.md)
 
@@ -12,10 +12,10 @@ Build on the Python foundations by learning five reusable problem-solving patter
 |---:|---|---:|---:|---:|
 | 01 | [Sorting](01_sorting/README.md) | 11 | 9 | 34 |
 | 02 | [Two Pointers](02_two_pointers/README.md) | 11 | 8 | 24 |
-| 03 | [Sliding Window](03_sliding_window/README.md) | 7 | 7 | 18 |
+| 03 | [Sliding Window](03_sliding_window/README.md) | 7 | 8 | 19 |
 | 04 | [Prefix Sum & Difference Array](04_prefix_sum_difference_array/README.md) | 7 | 7 | 18 |
-| 05 | [Binary Search](05_binary_search/README.md) | 8 | 6 | 18 |
-| **Total** | | **44** | **37** | **112** |
+| 05 | [Binary Search](05_binary_search/README.md) | 8 | 7 | 21 |
+| **Total** | | **44** | **39** | **116** |
 
 Each chapter links concept notebooks to graded practice. Counts refer to question entries; an earlier question may be revisited to teach a different invariant.
 
@@ -31,18 +31,18 @@ Each chapter links concept notebooks to graded practice. Counts refer to questio
 
 ## 3. Practice priorities
 
-| Chapter | First pass | Strengthening | Later applications | Practice roadmap |
+| Chapter | Must-do | Strengthening | Advanced / prerequisites | Practice roadmap |
 |---|---:|---:|---:|---|
 | Sorting | 18 | 6 | 10 | [Question-wise roadmap](01_sorting/questions/README.md) |
 | Two Pointers | 15 | 5 | 4 | [Question-wise roadmap](02_two_pointers/questions/README.md) |
-| Sliding Window | 11 | 3 | 4 | [Question-wise roadmap](03_sliding_window/questions/README.md) |
+| Sliding Window | 11 | 3 | 5 | [Question-wise roadmap](03_sliding_window/questions/README.md) |
 | Prefix Sum & Difference Array | 10 | 5 | 3 | [Question-wise roadmap](04_prefix_sum_difference_array/questions/README.md) |
-| Binary Search | 12 | 3 | 3 | [Question-wise roadmap](05_binary_search/questions/README.md) |
-| **Total** | **66** | **22** | **24** | **112 entries** |
+| Binary Search | 12 | 4 | 5 | [Question-wise roadmap](05_binary_search/questions/README.md) |
+| **Total** | **66** | **23** | **27** | **116 entries** |
 
-- **Stage A:** Study essential concepts and derive the first-pass solutions.
-- **Stage B:** Strengthen weak patterns and compare trade-offs.
-- **Stage C:** Revisit prerequisite-based extensions after learning their supporting techniques.
+- **Must-do:** Study essential concepts and derive the first-pass solutions.
+- **Strengthening:** Strengthen weak patterns and compare trade-offs.
+- **Advanced / prerequisites:** Revisit prerequisite-based extensions after learning their supporting techniques.
 
 ## 4. Study workflow for every chapter
 

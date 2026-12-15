@@ -6,6 +6,10 @@ A structured, concept-first learning repository focused on understanding algorit
 
 **5 learning phases · 24 chapters · Python 3.10+ recommended**
 
+**599 practice entries** (519 coding entries, 80 complexity exercises) · **344 notebooks** (183 concept/revision, 160 coding practice, 1 complexity practice).
+
+**Runtime verification:** 344/344 notebooks passed locally at commit `5961593`, with zero failures. Subsequent documentation-only updates do not change the notebook code. Passing the supplied tests is not proof of correctness for every input.
+
 ## Start Here
 
 | Resource | Purpose |
@@ -76,13 +80,13 @@ Follow this approach for each chapter:
 4. **Verify** — Explain correctness, dry-run examples, test edge cases, and analyze time and auxiliary space.
 5. **Revise** — Review mistakes, use the revision notes, and revisit problems through mixed, timed practice.
 
-## Practice Stages
+## Practice Categories
 
-| Stage | Focus |
+| Category | Focus |
 | --- | --- |
-| A — Must-do | Essential patterns and foundational questions. |
-| B — Strengthening | Variations that develop independent problem-solving skills. |
-| C — Advanced / prerequisites | Challenging applications and combinations of concepts. |
+| Must-do | Essential patterns and foundational questions. |
+| Strengthening | Variations that develop independent problem-solving skills. |
+| Advanced / prerequisites | Challenging applications and combinations of concepts. |
 
 ## Repository Structure
 

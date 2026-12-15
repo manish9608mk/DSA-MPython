@@ -2,7 +2,7 @@
 
 Build the foundations of data structures and algorithms in Python before moving to specialized problem-solving patterns. Learn to derive a solution, prove why it works, implement it independently, and analyze its cost.
 
-**5 chapters · 41 concept/revision notebooks · 43 practice notebooks · 238 question entries**
+**5 chapters · 41 concept/revision notebooks · 44 practice notebooks · 240 question entries**
 
 [Full DSA roadmap](../README.md) | [Study format](../00_guide/dsa_study_format.md) | [Next phase](../02_core_problem_solving_patterns/README.md)
 
@@ -12,10 +12,10 @@ Build the foundations of data structures and algorithms in Python before moving 
 |---:|---|---:|---:|---:|
 | 01 | [Time & Space Complexity](01_time_and_space_complexity/00_intro.ipynb) | 8 | 1 | 80 |
 | 02 | [Arrays](02_arrays/README.md) | 7 | 16 | 56 |
-| 03 | [Strings](03_strings/README.md) | 9 | 10 | 38 |
+| 03 | [Strings](03_strings/README.md) | 9 | 11 | 40 |
 | 04 | [Hashing](04_hashing/README.md) | 9 | 9 | 36 |
 | 05 | [Recursion](05_recursion/README.md) | 8 | 7 | 28 |
-| **Total** | | **41** | **43** | **238** |
+| **Total** | | **41** | **44** | **240** |
 
 Start with complexity analysis and then work through the chapters in order. Each chapter's roadmap explains which concepts to read before its practice groups. Some problems appear in more than one chapter to teach different patterns; the counts are question entries, not distinct online-judge problems.
 
@@ -33,22 +33,22 @@ Advanced previews build intuition for later chapters; do not treat them as requi
 
 ## 3. Practice priorities
 
-| Chapter | First pass | Strengthening | Later applications | Practice roadmap |
+| Chapter | Must-do | Strengthening | Advanced / prerequisites | Practice roadmap |
 |---|---:|---:|---:|---|
 | Complexity | 80* | — | — | [80 analysis exercises](01_time_and_space_complexity/07_practice_questions_with_solutions.ipynb) |
 | Arrays | 27 | 8 | 21 | [Question-wise roadmap](02_arrays/questions/README.md) |
-| Strings | 23 | 9 | 6 | [Question-wise roadmap](03_strings/questions/README.md) |
+| Strings | 23 | 10 | 7 | [Question-wise roadmap](03_strings/questions/README.md) |
 | Hashing | 22 | 7 | 7 | [Question-wise roadmap](04_hashing/questions/README.md) |
 | Recursion | 19 | 5 | 4 | [Question-wise roadmap](05_recursion/questions/README.md) |
-| **Total** | **171** | **29** | **38** | **238 entries** |
+| **Total** | **171** | **30** | **39** | **240 entries** |
 
-*Complexity has 80 analysis exercises arranged in six levels rather than the three coding-practice stages. Work through the basic levels first and revisit advanced exercises alongside their prerequisites.*
+*Complexity has 80 analysis exercises arranged in six levels rather than the three coding-practice categories. Work through the basic levels first and revisit advanced exercises alongside their prerequisites.*
 
-- **Stage A:** Learn each chapter's essential patterns and solve its must-do questions.
-- **Stage B:** Strengthen weak patterns, compare alternative solutions and revisit mistakes.
-- **Stage C:** Return to cross-topic questions after learning their prerequisites in later phases.
+- **Must-do:** Learn each chapter's essential patterns and solve its must-do questions.
+- **Strengthening:** Strengthen weak patterns, compare alternative solutions and revisit mistakes.
+- **Advanced / prerequisites:** Return to cross-topic questions after learning their prerequisites in later phases.
 
-The first two stages plus the complexity exercises account for 200 question entries. Use this as a roadmap, not a rigid completion deadline. Repeated questions can be checked off once you can independently explain the new pattern.
+The Must-do and Strengthening categories, including the complexity exercises, account for 201 question entries. Use this as a roadmap, not a rigid completion deadline. Repeated questions can be checked off once you can independently explain the new pattern.
 
 ## 4. Study workflow for every chapter
 

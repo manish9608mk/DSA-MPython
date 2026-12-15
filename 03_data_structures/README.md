@@ -2,7 +2,7 @@
 
 Learn how data representation affects algorithm design. Build each structure from its basic operations, trace invariants, compare alternatives, and verify solutions with small test cases.
 
-**5 chapters · 30 concept/revision notebooks · 20 practice notebooks · 69 question entries**
+**5 chapters · 30 concept/revision notebooks · 28 practice notebooks · 94 question entries**
 
 [Full DSA roadmap](../README.md) | [Previous phase](../02_core_problem_solving_patterns/README.md) | [Study format](../00_guide/dsa_study_format.md)
 
@@ -10,12 +10,12 @@ Learn how data representation affects algorithm design. Build each structure fro
 
 | Order | Chapter | Concepts / revision | Practice notebooks | Questions |
 |---:|---|---:|---:|---:|
-| 01 | [Linked List](01_linked_list/README.md) | 6 | 4 | 15 |
-| 02 | [Stack & Monotonic Stack](02_stack_monotonic_stack/README.md) | 6 | 4 | 14 |
-| 03 | [Queue & Deque](03_queue_deque/README.md) | 5 | 4 | 10 |
-| 04 | [Binary Tree & BST](04_binary_tree_bst/README.md) | 7 | 5 | 18 |
-| 05 | [Heap & Priority Queue](05_heap_priority_queue/README.md) | 6 | 3 | 12 |
-| **Total** | | **30** | **20** | **69** |
+| 01 | [Linked List](01_linked_list/README.md) | 6 | 5 | 19 |
+| 02 | [Stack & Monotonic Stack](02_stack_monotonic_stack/README.md) | 6 | 5 | 18 |
+| 03 | [Queue & Deque](03_queue_deque/README.md) | 5 | 5 | 12 |
+| 04 | [Binary Tree & BST](04_binary_tree_bst/README.md) | 7 | 9 | 29 |
+| 05 | [Heap & Priority Queue](05_heap_priority_queue/README.md) | 6 | 4 | 16 |
+| **Total** | | **30** | **28** | **94** |
 
 ## 2. What you will learn
 
@@ -29,16 +29,16 @@ Learn how data representation affects algorithm design. Build each structure fro
 
 ## 3. Practice priorities
 
-| Chapter | First pass | Strengthening | Later applications | Practice roadmap |
+| Chapter | Must-do | Strengthening | Advanced / prerequisites | Practice roadmap |
 |---|---:|---:|---:|---|
-| Linked List | 8 | 4 | 3 | [Question-wise roadmap](01_linked_list/questions/README.md) |
-| Stack & Monotonic Stack | 7 | 3 | 4 | [Question-wise roadmap](02_stack_monotonic_stack/questions/README.md) |
-| Queue & Deque | 6 | 2 | 2 | [Question-wise roadmap](03_queue_deque/questions/README.md) |
-| Binary Tree & BST | 11 | 4 | 3 | [Question-wise roadmap](04_binary_tree_bst/questions/README.md) |
-| Heap & Priority Queue | 5 | 4 | 3 | [Question-wise roadmap](05_heap_priority_queue/questions/README.md) |
-| **Total** | **37** | **17** | **15** | **69 entries** |
+| Linked List | 9 | 6 | 4 | [Question-wise roadmap](01_linked_list/questions/README.md) |
+| Stack & Monotonic Stack | 7 | 4 | 7 | [Question-wise roadmap](02_stack_monotonic_stack/questions/README.md) |
+| Queue & Deque | 6 | 4 | 2 | [Question-wise roadmap](03_queue_deque/questions/README.md) |
+| Binary Tree & BST | 13 | 9 | 7 | [Question-wise roadmap](04_binary_tree_bst/questions/README.md) |
+| Heap & Priority Queue | 5 | 5 | 6 | [Question-wise roadmap](05_heap_priority_queue/questions/README.md) |
+| **Total** | **40** | **28** | **26** | **94 entries** |
 
-Stage A builds core skills; Stage B tests transfer; Stage C includes harder or prerequisite-based applications. Some entries revisit earlier problems from a data-structure perspective.
+Must-do builds core skills; Strengthening tests transfer; Advanced / prerequisites includes harder or prerequisite-based applications. Some entries revisit earlier problems from a data-structure perspective.
 
 ## 4. Study workflow
 

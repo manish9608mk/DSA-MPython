@@ -2,7 +2,7 @@
 
 Build on the preceding phases. Learn to select advanced structures by workload, derive mathematical identities, and design APIs with clear invariants and per-operation costs.
 
-**3 chapters · 19 concept/revision notebooks · 12 practice notebooks · 36 selected question entries**
+**3 chapters · 19 concept/revision notebooks · 14 practice notebooks · 43 question entries**
 
 [Full roadmap](../README.md) | [Previous phase](../04_advanced_problem_solving_patterns/README.md) | [Study standard](../00_guide/dsa_study_format.md)
 
@@ -11,9 +11,9 @@ Build on the preceding phases. Learn to select advanced structures by workload, 
 | Order | Chapter | Concepts / revision | Practice notebooks | Questions |
 |---:|---|---:|---:|---:|
 | 1 | [Advanced DSA](01_advanced_dsa/README.md) | 7 | 4 | 12 |
-| 2 | [Math & Number Theory](02_math_and_number_theory/README.md) | 6 | 4 | 12 |
-| 3 | [Design Problems](03_design_problems/README.md) | 6 | 4 | 12 |
-| **Total** | | **19** | **12** | **36** |
+| 2 | [Math & Number Theory](02_math_and_number_theory/README.md) | 6 | 5 | 15 |
+| 3 | [Design Problems](03_design_problems/README.md) | 6 | 5 | 16 |
+| **Total** | | **19** | **14** | **43** |
 
 ## 2. What you will learn
 
@@ -25,14 +25,14 @@ Build on the preceding phases. Learn to select advanced structures by workload, 
 
 ## 3. Practice priorities
 
-| Chapter | Stage A | Stage B | Stage C | Practice checklist |
+| Chapter | Must-do | Strengthening | Advanced / prerequisites | Practice checklist |
 |---|---:|---:|---:|---|
 | Advanced DSA | 3 | 4 | 5 | [Question-wise roadmap](01_advanced_dsa/questions/README.md) |
-| Math & Number Theory | 6 | 4 | 2 | [Question-wise roadmap](02_math_and_number_theory/questions/README.md) |
-| Design Problems | 7 | 3 | 2 | [Question-wise roadmap](03_design_problems/questions/README.md) |
-| **Total** | **16** | **11** | **9** | **36 entries** |
+| Math & Number Theory | 6 | 6 | 3 | [Question-wise roadmap](02_math_and_number_theory/questions/README.md) |
+| Design Problems | 7 | 5 | 4 | [Question-wise roadmap](03_design_problems/questions/README.md) |
+| **Total** | **16** | **15** | **12** | **43 entries** |
 
-Stage A builds essential skills. Stage B strengthens transfer. Stage C includes advanced or prerequisite-based applications. Some questions revisit earlier patterns with a different technique; guided exercises need no external judge.
+Must-do builds essential skills. Strengthening strengthens transfer. Advanced / prerequisites includes advanced or prerequisite-based applications. Some questions revisit earlier patterns with a different technique; guided exercises need no external judge.
 
 ## 4. Study workflow
 
@@ -67,6 +67,6 @@ Stage A builds essential skills. Stage B strengthens transfer. Stage C includes 
 
 ## 7. Verification and limitations
 
-The dedicated question notebook structure, assertion presence, roadmap counts and phase links have been checked. Assertions are supplied for Python 3.10+ execution; their presence does not establish runtime success. Some alternative algorithms are explained rather than separately implemented. Design exercises are single-process examples, not production distributed systems.
+The dedicated question notebook structure, assertion presence, roadmap counts and phase links have been checked. All 344 notebooks passed the local runtime audit reported for commit `5961593` (zero failures). Passing the supplied assertions does not prove correctness for every possible input. Some alternative algorithms are explained rather than separately implemented. Design exercises are single-process examples, not production distributed systems.
 
 [Return to full roadmap](../README.md)
