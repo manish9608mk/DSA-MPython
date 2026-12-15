@@ -1,6 +1,6 @@
 # Heap & Priority Queue in Python — DSA learning roadmap
 
-**6 concept/revision notebooks · 3 practice notebooks · 12 question entries.**
+**6 concept/revision notebooks · 4 practice notebooks · 16 question entries.**
 
 Study the heap invariant, array representation, sift operations, heapify, selection, merging, median and scheduling. Prerequisites: Arrays, Sorting, Hashing, Queue and Binary Tree.
 
@@ -24,7 +24,7 @@ Study the heap invariant, array representation, sift operations, heapify, select
 - [Q05 — Last Stone Weight (LC 1046)](questions/02_merge_and_priority_simulation.ipynb) — **Easy**. Negate keys, pop twice, push positive difference as negative.
 - [Q08 — Kth Smallest Element in a Sorted Matrix (LC 378)](questions/02_merge_and_priority_simulation.ipynb) — **Medium**. Merge sorted rows with min-heap; stop at kth pop.
 
-## 3. Strengthening questions — 4
+## 3. Strengthening questions — 5
 
 - [Q04 — K Closest Points to Origin (LC 973)](questions/01_top_k_selection.ipynb) — **Medium**. Keep k closest points using negated distance in a min-heap; root represents farthest retained.
 
@@ -33,11 +33,17 @@ Study the heap invariant, array representation, sift operations, heapify, select
 
 - [Q11 — Task Scheduler (LC 621)](questions/03_two_heaps_and_advanced.ipynb) — **Medium**. For length N, maximum frequency f and c labels tied at f, answer max(N,(f-1)*(n+1)+c). The repeated most frequent labels impose f-1 blocks, with c final tasks; other tasks fill gaps.
 
-## 4. Prerequisite-based applications — 3
+- [Q15 — Reorganize String (LC 767)](questions/04_advanced_heap_applications.ipynb) — **Medium**. Max heap of counts: pop largest remaining character, hold previous character out for one step, then reinsert it if copies remain.
+
+## 4. Prerequisite-based applications — 6
 
 - [Q09 — Find Median from Data Stream (LC 295)](questions/03_two_heaps_and_advanced.ipynb) — **Hard**. Balance lower max-heap and upper min-heap; roots give median.
 - [Q10 — Find K Pairs with Smallest Sums (LC 373)](questions/03_two_heaps_and_advanced.ipynb) — **Medium**. Each fixed a[i] defines sorted stream of sums with b[j]. Start first min(k,m) rows and merge heads; ties may be returned in any order.
 - [Q12 — Single-Threaded CPU (LC 1834)](questions/03_two_heaps_and_advanced.ipynb) — **Medium**. Advance time to next arrival if idle, enqueue all arrived tasks, pop (duration,index).
+
+- [Q13 — Sliding Window Median (LC 480)](questions/04_advanced_heap_applications.ipynb) — **Hard**. Maintain sorted list with bisect insertion/deletion: O(nk) time due to shifts, O(k) extra..
+- [Q14 — IPO (LC 502)](questions/04_advanced_heap_applications.ipynb) — **Hard**. At each step scan unused feasible projects for largest profit.
+- [Q16 — Trapping Rain Water II (LC 407)](questions/04_advanced_heap_applications.ipynb) — **Hard**. Compute minimax escape level for every cell via multi-source Dijkstra from boundary.
 
 ## 5. Mastery checklist
 

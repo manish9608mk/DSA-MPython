@@ -11,10 +11,15 @@
 - [Q05 — Time Needed to Buy Tickets (LC 2073)](02_fifo_simulation.ipynb) — Persons i<=k contribute min(tickets[i],tickets[k]); later persons min(tickets[i],tickets[k]-1). [Concept](../concepts/02_fifo_simulation_and_bfs.ipynb).
 - [Q06 — Rotting Oranges (LC 994)](03_bfs_frontiers.ipynb) — Multi-source BFS; enqueue all initial rotten cells, mark fresh when enqueued, track elapsed time. [Concept](../concepts/02_fifo_simulation_and_bfs.ipynb).
 
-## Stage B — 2 strengthening questions
+## Stage B — 4 strengthening questions
 
 - [Q07 — 01 Matrix (LC 542)](03_bfs_frontiers.ipynb) — Multi-source BFS from all zeros assigns nearest distances by first discovery. [Concept](../concepts/02_fifo_simulation_and_bfs.ipynb).
 - [Q08 — Sliding Window Maximum (LC 239)](04_monotonic_deque_applications.ipynb) — Expire front indices, remove dominated back indices, append current. [Concept](../concepts/03_monotonic_deque_and_window_extrema.ipynb).
+
+### Additional practice
+
+- [Q11 — Design Circular Deque (LC 641)](05_circular_deque_and_turn_simulation.ipynb) — **Medium**. Fixed ring array: head is index of first element and size tracks occupied slots. [Concept](../concepts/01_queue_design_and_amortization.ipynb).
+- [Q12 — Dota2 Senate (LC 649)](05_circular_deque_and_turn_simulation.ipynb) — **Medium**. Two queues hold indices of active senators by party. [Concept](../concepts/01_queue_design_and_amortization.ipynb).
 
 ## Stage C — 2 prerequisite-based applications
 

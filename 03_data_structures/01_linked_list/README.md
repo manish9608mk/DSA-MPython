@@ -1,6 +1,6 @@
 # Linked List in Python — DSA learning roadmap
 
-**6 concept/revision notebooks · 4 practice notebooks · 15 question entries.**
+**6 concept/revision notebooks · 5 practice notebooks · 19 question entries.**
 
 Learn object identity, link manipulation, runner patterns, sorting and design. Prerequisites: Arrays, Recursion, Hashing and Two Pointers.
 
@@ -15,7 +15,7 @@ Learn object identity, link manipulation, runner patterns, sorting and design. P
 | 04 | [Doubly linked lists, sentinel design and random links](concepts/04_doubly_linked_lists_and_design.ipynb) |
 | 05 | [Linked List — detailed revision cheatsheet](concepts/05_detailed_revision_cheatsheet.ipynb) |
 
-## 2. Must-do questions — 8
+## 2. Must-do questions — 9
 
 - [Q01 — Reverse Linked List (LC 206)](questions/01_basic_link_operations.ipynb) — Keep prev reversed prefix and cur untouched suffix; save next before redirecting.
 - [Q02 — Remove Linked List Elements (LC 203)](questions/01_basic_link_operations.ipynb) — Dummy predecessor; delete next without advancing predecessor.
@@ -28,7 +28,9 @@ Learn object identity, link manipulation, runner patterns, sorting and design. P
 - [Q09 — Intersection of Two Linked Lists (LC 160)](questions/03_identity_merge_and_partition.ipynb) — Walk each chain then switch to other head; equal total distance aligns cursors.
 - [Q10 — Merge Two Sorted Lists (LC 21)](questions/03_identity_merge_and_partition.ipynb) — Dummy tail; append smaller head, attach remainder.
 
-## 3. Strengthening questions — 4
+- [Q17 — Add Two Numbers (LC 2)](questions/05_reversal_arithmetic_and_duplicates.ipynb) — **Medium**. Simulate school addition from least significant digit with carry.
+
+## 3. Strengthening questions — 6
 
 - [Q04 — Reverse Linked List II (LC 92)](questions/01_basic_link_operations.ipynb) — Dummy predecessor and head-insertion inside region; tail remains fixed.
 
@@ -37,11 +39,16 @@ Learn object identity, link manipulation, runner patterns, sorting and design. P
 - [Q11 — Sort List (LC 148)](questions/03_identity_merge_and_partition.ipynb) — Split at middle and cut; recursively sort and relink merge.
 - [Q12 — Partition List (LC 86)](questions/03_identity_merge_and_partition.ipynb) — Use dummy tails, save next, append; terminate second tail and connect.
 
-## 4. Prerequisite-based applications — 3
+- [Q16 — Reorder List (LC 143)](questions/05_reversal_arithmetic_and_duplicates.ipynb) — **Medium**. Find midpoint with slow/fast pointers, detach second half, reverse it, then weave one node from each half.
+- [Q19 — Remove Duplicates from Sorted List II (LC 82)](questions/05_reversal_arithmetic_and_duplicates.ipynb) — **Medium**. Sorted equal values form contiguous runs.
+
+## 4. Prerequisite-based applications — 4
 
 - [Q13 — Palindrome Linked List (LC 234)](questions/04_advanced_design_and_restoration.ipynb) — Reverse second half, compare, then reverse again and reconnect.
 - [Q14 — Copy List with Random Pointer (LC 138)](questions/04_advanced_design_and_restoration.ipynb) — Two-pass map is practical and nonmutating; interleaving saves auxiliary map but must restore original.
 - [Q15 — LRU Cache (LC 146)](questions/04_advanced_design_and_restoration.ipynb) — Dictionary points to doubly linked nodes; sentinel list MRU→LRU. Move on access and evict tail predecessor.
+
+- [Q18 — Reverse Nodes in k-Group (LC 25)](questions/05_reversal_arithmetic_and_duplicates.ipynb) — **Hard**. Before mutating, find kth node after group predecessor.
 
 ## 5. Connect to previous chapters
 

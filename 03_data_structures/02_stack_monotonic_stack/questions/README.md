@@ -26,7 +26,7 @@ Read [concept 4](../concepts/04_stack_design_and_simulation.ipynb).
 
 - [Q12 — Min Stack (LC 155)](04_design_and_simulation.ipynb) — **Medium**. Store minimum-so-far with each element.
 
-## Stage B — 3 strengthening questions
+## Stage B — 4 strengthening questions
 
 ### Next greater and span
 
@@ -41,7 +41,11 @@ Read [concept 4](../concepts/04_stack_design_and_simulation.ipynb).
 
 - [Q13 — Asteroid Collision (LC 735)](04_design_and_simulation.ipynb) — **Medium**. Resolve incoming negative against positive top until no collision possible.
 
-## Stage C — 4 prerequisite-based applications
+### Additional practice
+
+- [Q15 — Car Fleet (LC 853)](05_stack_boundaries_and_expression_extensions.ipynb) — **Medium**. Scan nearest target first, maintain time of last fleet. [Concept](../concepts/03_histogram_contributions_and_boundaries.ipynb).
+
+## Stage C — 7 prerequisite-based applications
 
 ### Boundary and greedy applications
 
@@ -56,5 +60,11 @@ Read [concept 3](../concepts/03_histogram_contributions_and_boundaries.ipynb).
 Read [concept 4](../concepts/04_stack_design_and_simulation.ipynb).
 
 - [Q14 — Decode String (LC 394)](04_design_and_simulation.ipynb) — **Medium**. Push outer prefix and count at '['; on ']' repeat inner text and concatenate.
+
+### Additional practice
+
+- [Q16 — Basic Calculator (LC 224)](05_stack_boundaries_and_expression_extensions.ipynb) — **Hard**. Iterative stack stores previous subtotal and sign when entering parenthesis. [Concept](../concepts/03_histogram_contributions_and_boundaries.ipynb).
+- [Q17 — Maximal Rectangle (LC 85)](05_stack_boundaries_and_expression_extensions.ipynb) — **Hard**. For each bottom row maintain heights of consecutive ones. [Concept](../concepts/03_histogram_contributions_and_boundaries.ipynb).
+- [Q18 — Sum of Subarray Ranges (LC 2104)](05_stack_boundaries_and_expression_extensions.ipynb) — **Medium**. For each left endpoint extend right and update running min/max; O(n²) time O(1) extra.. [Concept](../concepts/03_histogram_contributions_and_boundaries.ipynb).
 
 [Study format](../../../00_guide/dsa_study_format.md) · [Back to chapter](../README.md)

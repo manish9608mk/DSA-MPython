@@ -1,6 +1,6 @@
 # Queue & Deque in Python — DSA learning roadmap
 
-**5 concept/revision notebooks · 4 practice notebooks · 10 question entries.**
+**5 concept/revision notebooks · 5 practice notebooks · 12 question entries.**
 
 Learn FIFO, circular indexing, amortization, BFS frontiers and monotonic deque dominance. Prerequisites: Arrays, Stack, Two Pointers and Sliding Window.
 
@@ -23,10 +23,13 @@ Learn FIFO, circular indexing, amortization, BFS frontiers and monotonic deque d
 - [Q05 — Time Needed to Buy Tickets (LC 2073)](questions/02_fifo_simulation.ipynb) — Persons i<=k contribute min(tickets[i],tickets[k]); later persons min(tickets[i],tickets[k]-1).
 - [Q06 — Rotting Oranges (LC 994)](questions/03_bfs_frontiers.ipynb) — Multi-source BFS; enqueue all initial rotten cells, mark fresh when enqueued, track elapsed time.
 
-## 3. Strengthening questions — 2
+## 3. Strengthening questions — 4
 
 - [Q07 — 01 Matrix (LC 542)](questions/03_bfs_frontiers.ipynb) — Multi-source BFS from all zeros assigns nearest distances by first discovery.
 - [Q08 — Sliding Window Maximum (LC 239)](questions/04_monotonic_deque_applications.ipynb) — Expire front indices, remove dominated back indices, append current.
+
+- [Q11 — Design Circular Deque (LC 641)](questions/05_circular_deque_and_turn_simulation.ipynb) — **Medium**. Fixed ring array: head is index of first element and size tracks occupied slots.
+- [Q12 — Dota2 Senate (LC 649)](questions/05_circular_deque_and_turn_simulation.ipynb) — **Medium**. Two queues hold indices of active senators by party.
 
 ## 4. Prerequisite-based applications — 2
 

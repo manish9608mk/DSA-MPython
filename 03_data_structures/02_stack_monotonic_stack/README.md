@@ -1,6 +1,6 @@
 # Stack & Monotonic Stack in Python — DSA learning roadmap
 
-**6 concept/revision notebooks · 4 practice notebooks · 14 question entries.**
+**6 concept/revision notebooks · 5 practice notebooks · 18 question entries.**
 
 Learn LIFO, nested state, unresolved candidates, aggregate complexity, boundary counting and stack design.
 
@@ -27,20 +27,26 @@ Learn LIFO, nested state, unresolved candidates, aggregate complexity, boundary 
 
 - [Q12 — Min Stack (LC 155)](questions/04_design_and_simulation.ipynb) — **Medium**. Store minimum-so-far with each element.
 
-## 3. Strengthening questions — 3
+## 3. Strengthening questions — 4
 
 - [Q07 — Next Greater Element II (LC 503)](questions/02_next_greater_and_span.ipynb) — **Medium**. Scan 2n positions; push indices only first pass.
 - [Q08 — Online Stock Span (LC 901)](questions/02_next_greater_and_span.ipynb) — **Medium**. Pop price/span pairs <=new price; accumulate their spans.
 
 - [Q13 — Asteroid Collision (LC 735)](questions/04_design_and_simulation.ipynb) — **Medium**. Resolve incoming negative against positive top until no collision possible.
 
-## 4. Prerequisite-based applications — 4
+- [Q15 — Car Fleet (LC 853)](questions/05_stack_boundaries_and_expression_extensions.ipynb) — **Medium**. Scan nearest target first, maintain time of last fleet.
+
+## 4. Prerequisite-based applications — 7
 
 - [Q09 — Largest Rectangle in Histogram (LC 84)](questions/03_boundaries_and_greedy.ipynb) — **Hard**. Pop when shorter bar fixes right boundary, calculate full width.
 - [Q10 — Sum of Subarray Minimums (LC 907)](questions/03_boundaries_and_greedy.ipynb) — **Medium**. Pop on >= to assign ties to rightmost equal minimum; multiply left/right choices.
 - [Q11 — Remove K Digits (LC 402)](questions/03_boundaries_and_greedy.ipynb) — **Medium**. While budget and top>incoming, pop; remove remaining budget from tail.
 
 - [Q14 — Decode String (LC 394)](questions/04_design_and_simulation.ipynb) — **Medium**. Push outer prefix and count at '['; on ']' repeat inner text and concatenate.
+
+- [Q16 — Basic Calculator (LC 224)](questions/05_stack_boundaries_and_expression_extensions.ipynb) — **Hard**. Iterative stack stores previous subtotal and sign when entering parenthesis.
+- [Q17 — Maximal Rectangle (LC 85)](questions/05_stack_boundaries_and_expression_extensions.ipynb) — **Hard**. For each bottom row maintain heights of consecutive ones.
+- [Q18 — Sum of Subarray Ranges (LC 2104)](questions/05_stack_boundaries_and_expression_extensions.ipynb) — **Medium**. For each left endpoint extend right and update running min/max; O(n²) time O(1) extra..
 
 ## 5. Mastery checklist
 
