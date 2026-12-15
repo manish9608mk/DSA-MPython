@@ -72,18 +72,6 @@ Coding practice follows the [five-section study standard](../00_guide/dsa_study_
 | Hashing | [Hashing and Python basics](04_hashing/concepts/00_hashing_and_python_basics.ipynb) | [Cheat sheet](04_hashing/concepts/08_detailed_revision_cheatsheet.ipynb) |
 | Recursion | [Recursion and Python basics](05_recursion/concepts/00_recursion_and_python_basics.ipynb) | [Cheat sheet](05_recursion/concepts/07_detailed_revision_cheatsheet.ipynb) |
 
-## 6. How to know you are ready
-
-- [ ] Derive complexity for loops, recursive calls, Python operations and output generation.
-- [ ] Implement array scans, stable compaction, subarray algorithms and matrix traversal.
-- [ ] Recognize string frequency, two-pointer, window and palindrome patterns.
-- [ ] Choose a suitable hash key and state, and explain update order and expected costs.
-- [ ] Write a recursive contract, base case, progress condition and combine step.
-- [ ] Solve unfamiliar variations without relying on memorized solutions.
-- [ ] Run the relevant executable examples, verify edge cases and explain your reasoning aloud.
-
-Notebook structure, coverage and links can be checked separately from runtime correctness. The supplied assertions are useful tests, not proof that every possible input is covered. Run the notebooks locally before treating an implementation as verified.
-
 ## 7. Next phase
 
 Once the core patterns are comfortable, move to [Phase 02 — Core Problem-Solving Patterns](../02_core_problem_solving_patterns/README.md), beginning with [Sorting](../02_core_problem_solving_patterns/01_sorting/). Revisit deferred questions as you learn their prerequisites.
