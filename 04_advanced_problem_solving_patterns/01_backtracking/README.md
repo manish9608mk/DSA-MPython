@@ -1,40 +1,18 @@
-# Backtracking in Python — DSA learning roadmap
+# Backtracking
 
-**8 concept/revision notebooks · 3 practice notebooks · 9 question entries.**
+## Concepts
 
-A route planner tries a branch, explores it, then returns to the junction before trying another. Backtracking enumerates decisions while maintaining a valid partial answer. The state includes the current path, next candidates and constraints; undo any mutation before the sibling branch. Python list append/pop at the end is amortized constant time. Copy a path when saving it; storing the same mutable list aliases every answer. Recursion stack uses O(depth), output size is separate.
+- [Beginner Foundations](concepts/00_beginner_foundations.ipynb)
+- [Backtracking Fundamentals](concepts/01_backtracking_fundamentals.ipynb)
+- [Subsets And Combinations](concepts/02_subsets_and_combinations.ipynb)
+- [Permutations](concepts/03_permutations.ipynb)
+- [Constraint Problems](concepts/04_constraint_problems.ipynb)
+- [Pruning And Memoization](concepts/05_pruning_and_memoization.ipynb)
+- [Backtracking Patterns](concepts/06_backtracking_patterns.ipynb)
+- [Detailed Revision Cheatsheet](concepts/07_detailed_revision_cheatsheet.ipynb)
 
-## 1. Concept study order
+## Practice
 
-- [00 beginner foundations](concepts/00_beginner_foundations.ipynb)
-- [01 backtracking fundamentals](concepts/01_backtracking_fundamentals.ipynb)
-- [02 subsets and combinations](concepts/02_subsets_and_combinations.ipynb)
-- [03 permutations](concepts/03_permutations.ipynb)
-- [04 constraint problems](concepts/04_constraint_problems.ipynb)
-- [05 pruning and memoization](concepts/05_pruning_and_memoization.ipynb)
-- [06 backtracking patterns](concepts/06_backtracking_patterns.ipynb)
-- [99 detailed revision cheatsheet](concepts/99_detailed_revision_cheatsheet.ipynb)
+[Question checklist](questions/README.md)
 
-## 2. Must-do questions — 6
-
-- [Q01 — Subsets (LC 78)](questions/01_subsets_and_combinations.ipynb) — **Medium**. At each depth append a snapshot, then choose indices at or after start. Each subset corresponds to its unique increasing index sequence.
-- [Q02 — Subsets II (LC 90)](questions/01_subsets_and_combinations.ipynb) — **Medium**. Skip equal choices only at the same recursion depth; deeper equal values remain selectable.
-- [Q03 — Combinations (LC 77)](questions/01_subsets_and_combinations.ipynb) — **Medium**. At path length d, still need k-d values; restrict next choice to n-(k-d)+1 so enough remain.
-- [Q04 — Combination Sum (LC 39)](questions/01_subsets_and_combinations.ipynb) — **Medium**. Recurse with same index on reuse and increasing indices across choices; remaining decreases strictly.
-- [Q05 — Permutations II (LC 47)](questions/02_permutations_and_balanced_choices.ipynb) — **Medium**. Choose a value with positive remaining frequency, decrement, explore, restore; each value sequence is generated once.
-- [Q06 — Generate Parentheses (LC 22)](questions/02_permutations_and_balanced_choices.ipynb) — **Medium**. Add open if opens<n; add close if closes<opens. All completed paths valid.
-
-## 3. Strengthening questions — 2
-
-- [Q07 — Word Search (LC 79)](questions/03_grid_and_partition_constraints.ipynb) — **Medium**. DFS state includes position, matched prefix and visited path. Mark before recursion, restore even on success.
-- [Q08 — Palindrome Partitioning (LC 131)](questions/03_grid_and_partition_constraints.ipynb) — **Medium**. At each index try only palindromic endings, record complete path.
-
-## 4. Prerequisite-based applications — 1
-
-- [Q09 — N-Queens (LC 51)](questions/03_grid_and_partition_constraints.ipynb) — **Hard**. Maintain sets of columns, r-c and r+c, restore after each branch.
-
-## 5. Mastery checklist
-
-Use start index for unordered choices, used indices for permutations, sorted same-depth skipping for duplicates. For positive candidates, remaining target decreases on reuse; zero or negative candidates invalidate that termination argument. For grids, mark and restore cells, and check bounds before indexing. Pruning removes only branches proved impossible; memoization is valid only when the key captures all relevant state. Enumeration is output-sensitive: subsets require Θ(n·2^n) total element copies in worst case, permutations Θ(n·n!).
-
-[Practice roadmap](questions/README.md) · [Revision](concepts/99_detailed_revision_cheatsheet.ipynb) · [Phase 04](../README.md) · [Study format](../../00_guide/dsa_study_format.md)
+[Back to Advanced Problem-Solving Patterns](../README.md)
