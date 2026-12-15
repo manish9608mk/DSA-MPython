@@ -17,7 +17,7 @@ Prerequisites: Arrays, Hashing, Stack, Queue, Heap and Binary Search. Learn repr
 - [08 graph patterns](concepts/08_graph_patterns.ipynb)
 - [99 detailed revision cheatsheet](concepts/09_detailed_revision_cheatsheet.ipynb)
 
-## 2. Must-do questions — 9
+## 2. Must-do — 9 questions
 
 - [Q01 — Find if Path Exists in Graph (LC 1971)](questions/01_traversal_and_components.ipynb) — **Easy**. BFS marks on enqueue, explores each reachable vertex once, stops on target. Every discovered node has a path from s.
 - [Q02 — Number of Provinces (LC 547)](questions/01_traversal_and_components.ipynb) — **Medium**. Each new traversal starts exactly one previously unseen component; scan matrix rows directly.
@@ -30,7 +30,7 @@ Prerequisites: Arrays, Hashing, Stack, Queue, Heap and Binary Search. Learn repr
 
 - [Q19 — Max Area of Island (LC 695)](questions/08_grid_search_and_reverse_reachability.ipynb) — **Medium**. Iterative flood fill marks cells when pushed, so no duplicate work.
 
-## 3. Strengthening questions — 8
+## 3. Strengthening — 8 questions
 
 - [Q03 — Clone Graph (LC 133)](questions/01_traversal_and_components.ipynb) — **Medium**. Create a clone at first discovery; populate cloned neighbors using mapped identities. Never connect a clone to an original.
 - [Q05 — Surrounded Regions (LC 130)](questions/02_grid_and_multisource.ipynb) — **Medium**. Multi-source traversal from boundary O cells marks precisely those that must remain; flip remaining O.
@@ -42,7 +42,7 @@ Prerequisites: Arrays, Hashing, Stack, Queue, Heap and Binary Search. Learn repr
 - [Q18 — Reorder Routes to Make All Paths Lead to the City Zero (LC 1466)](questions/07_connectivity_and_components.ipynb) — **Medium**. Build adjacency with cost 1 for original direction and 0 for reverse direction.
 - [Q21 — Shortest Path in Binary Matrix (LC 1091)](questions/08_grid_search_and_reverse_reachability.ipynb) — **Medium**. Mark visited on enqueue and return distance of target when popped.
 
-## 4. Prerequisite-based applications — 10
+## 4. Advanced / prerequisites — 10 questions
 
 - [Q12 — Cheapest Flights Within K Stops (LC 787)](questions/05_shortest_paths.ipynb) — **Medium**. Use a copy of previous distances in each relaxation round so a round adds at most one edge. Keep best cost over up to that many edges.
 - [Q13 — Path With Minimum Effort (LC 1631)](questions/05_shortest_paths.ipynb) — **Medium**. Dijkstra with minimax relaxation: candidate=max(current effort, edge difference). Extending a path never decreases effort, so a minimum popped state is final.

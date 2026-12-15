@@ -16,7 +16,7 @@ Study hierarchy, recursive contracts, DFS/BFS, subtree summaries, global BST ord
 | 05 | [LCA, construction and serialization](concepts/05_lca_construction_and_serialization.ipynb) |
 | 06 | [Binary Tree & BST — detailed revision](concepts/06_detailed_revision_cheatsheet.ipynb) |
 
-## 2. Must-do questions — 13
+## 2. Must-do — 13 questions
 
 - [Q01 — Binary Tree Inorder Traversal (LC 94)](questions/01_dfs_and_basic_tree_properties.ipynb) — **Easy**. Push left chain; pop node and visit; then enter right subtree.
 - [Q02 — Binary Tree Preorder Traversal (LC 144)](questions/01_dfs_and_basic_tree_properties.ipynb) — **Easy**. Push right then left so left is popped first.
@@ -36,7 +36,7 @@ Study hierarchy, recursive contracts, DFS/BFS, subtree summaries, global BST ord
 - [Q19 — Invert Binary Tree (LC 226)](questions/06_tree_transformations_and_matching.ipynb) — **Easy**. Iterative DFS or BFS with an explicit frontier.
 - [Q20 — Same Tree (LC 100)](questions/06_tree_transformations_and_matching.ipynb) — **Easy**. Iterative paired DFS maintains the same contract: two missing nodes match; exactly one missing or unequal values fails; otherwise compare both matching child pairs.
 
-## 3. Strengthening questions — 9
+## 3. Strengthening — 9 questions
 
 - [Q06 — Binary Tree Right Side View (LC 199)](questions/02_levels_and_views.ipynb) — **Medium**. BFS left-to-right, retain only final node per level.
 
@@ -51,7 +51,7 @@ Study hierarchy, recursive contracts, DFS/BFS, subtree summaries, global BST ord
 - [Q26 — Binary Tree Zigzag Level Order Traversal (LC 103)](questions/08_tree_views_and_distance.ipynb) — **Medium**. Place each dequeued node directly into index i or width-1-i depending on depth parity.
 - [Q29 — Lowest Common Ancestor of a Binary Search Tree (LC 235)](questions/09_bst_lca.ipynb) — **Medium**. Use BST ordering: if both targets smaller, descend left; if both larger, descend right; otherwise current splits them or equals one target, making it their deepest common ancestor.
 
-## 4. Prerequisite-based applications — 7
+## 4. Advanced / prerequisites — 7 questions
 
 - [Q10 — Binary Tree Maximum Path Sum (LC 124)](questions/03_subtree_summaries.ipynb) — **Hard**. Ignore negative child gains, update answer with both gains + node, return node + larger gain.
 

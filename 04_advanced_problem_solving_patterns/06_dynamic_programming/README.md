@@ -18,7 +18,7 @@ Prerequisites: Recursion, Arrays, Hashing, Backtracking, Binary Search and Bit M
 - [09 dp patterns](concepts/09_dp_patterns.ipynb)
 - [99 detailed revision cheatsheet](concepts/10_detailed_revision_cheatsheet.ipynb)
 
-## 2. Must-do questions — 8
+## 2. Must-do — 8 questions
 
 - [Q01 — Climbing Stairs (LC 70)](questions/01_linear_dp.ipynb) — **Easy**. Last move is uniquely 1 or 2 steps, so ways[i]=ways[i-1]+ways[i-2]; keep two preceding values.
 - [Q02 — House Robber (LC 198)](questions/01_linear_dp.ipynb) — **Medium**. For each house either skip it or take it and skip its neighbor; maintain best prefixes of lengths i-1 and i-2.
@@ -29,7 +29,7 @@ Prerequisites: Recursion, Arrays, Hashing, Backtracking, Binary Search and Bit M
 - [Q12 — Unique Paths (LC 62)](questions/04_grid_dp.ipynb) — **Medium**. Each path enters cell from above or left; one-dimensional array retains above before adding left.
 - [Q13 — Minimum Path Sum (LC 64)](questions/04_grid_dp.ipynb) — **Medium**. dp[j] stores prior row cost until overwritten; min(above,left)+cell is current optimal.
 
-## 3. Strengthening questions — 12
+## 3. Strengthening — 12 questions
 
 - [Q04 — Longest Increasing Subsequence (LC 300)](questions/01_linear_dp.ipynb) — **Medium**. tails[l-1] is smallest possible last value of an increasing subsequence of length l. Replace first tail >=x using lower bound; append if none.
 - [Q07 — Coin Change II (LC 518)](questions/02_knapsack_and_counts.ipynb) — **Medium**. Process coins outside and ascending amounts inside. After processing coin c, dp[x] counts combinations using only processed denominations.
@@ -46,7 +46,7 @@ Prerequisites: Recursion, Arrays, Hashing, Backtracking, Binary Search and Bit M
 
 - [Q30 — Best Time to Buy and Sell Stock with Transaction Fee (LC 714)](questions/10_stock_state_machine_extensions.ipynb) — **Medium**. Maintain cash and hold: cash=max(oldCash,oldHold+price-fee); hold=max(oldHold,oldCash-price).
 
-## 4. Prerequisite-based applications — 8
+## 4. Advanced / prerequisites — 12 questions
 
 - [Q11 — Distinct Subsequences (LC 115)](questions/03_string_dp.ipynb) — **Hard**. dp[j] counts ways to form first j target characters. On matching new source character update j descending, preventing reuse of that source position.
 - [Q15 — Burst Balloons (LC 312)](questions/05_interval_and_state_machine.ipynb) — **Hard**. Choose last removed balloon in interval (l,r); boundaries remain present, making left and right subproblems independent.

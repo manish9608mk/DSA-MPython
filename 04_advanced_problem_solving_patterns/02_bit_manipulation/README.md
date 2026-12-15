@@ -13,7 +13,7 @@ An access-permission integer can store independent yes/no flags. Bit i has value
 - [04 bit patterns](concepts/04_bit_patterns.ipynb)
 - [99 detailed revision cheatsheet](concepts/05_detailed_revision_cheatsheet.ipynb)
 
-## 2. Must-do questions — 5
+## 2. Must-do — 5 questions
 
 - [Q01 — Single Number (LC 136)](questions/01_xor_and_single_numbers.ipynb) — **Easy**. XOR every value; equal pairs cancel, leaving singleton.
 - [Q02 — Missing Number (LC 268)](questions/01_xor_and_single_numbers.ipynb) — **Easy**. XOR all indices 0..n and all values; common terms cancel.
@@ -21,7 +21,7 @@ An access-permission integer can store independent yes/no flags. Bit i has value
 - [Q05 — Counting Bits (LC 338)](questions/02_counting_and_masks.ipynb) — **Easy**. dp[i]=dp[i>>1]+(i&1). Shift removes final binary digit.
 - [Q08 — Power of Two (LC 231)](questions/03_fixed_width_and_flags.ipynb) — **Easy**. Positive n has one set bit iff n&(n-1)==0.
 
-## 3. Strengthening questions — 6
+## 3. Strengthening — 6 questions
 
 - [Q03 — Single Number III (LC 260)](questions/01_xor_and_single_numbers.ipynb) — **Medium**. Isolate a differing bit with x&-x, partition values, XOR each partition.
 - [Q06 — Maximum Product of Word Lengths (LC 318)](questions/02_counting_and_masks.ipynb) — **Medium**. Encode each alphabet as a 26-bit mask. Disjoint iff AND=0.
@@ -31,7 +31,7 @@ An access-permission integer can store independent yes/no flags. Bit i has value
 - [Q11 — Sum of Two Integers (LC 371)](questions/04_fixed_width_arithmetic_and_ranges.ipynb) — **Medium**. XOR computes sum without carry, AND shifted left computes carry.
 - [Q12 — Bitwise AND of Numbers Range (LC 201)](questions/04_fixed_width_arithmetic_and_ranges.ipynb) — **Medium**. Find common binary prefix by shifting both endpoints right until equal, then restore zeros.
 
-## 4. Prerequisite-based applications — 1
+## 4. Advanced / prerequisites — 1 questions
 
 - [Q07 — Gray Code (LC 89)](questions/02_counting_and_masks.ipynb) — **Medium**. Generate g(i)=i^(i>>1); adjacent binary counters change a suffix, XOR transform makes only one Gray bit change.
 

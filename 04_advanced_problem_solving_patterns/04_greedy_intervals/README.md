@@ -15,7 +15,7 @@ Imagine scheduling as many nonoverlapping meetings as possible. Choosing the ear
 - [06 greedy and interval patterns](concepts/06_greedy_and_interval_patterns.ipynb)
 - [99 detailed revision cheatsheet](concepts/07_detailed_revision_cheatsheet.ipynb)
 
-## 2. Must-do questions — 5
+## 2. Must-do — 5 questions
 
 - [Q01 — Jump Game (LC 55)](questions/01_greedy_reachability.ipynb) — **Medium**. Maintain farthest reachable index; if current index exceeds it, no later index reachable.
 - [Q02 — Jump Game II (LC 45)](questions/01_greedy_reachability.ipynb) — **Medium**. Treat reachable index ranges as BFS layers. Scan current layer to obtain farthest next-layer endpoint.
@@ -24,7 +24,7 @@ Imagine scheduling as many nonoverlapping meetings as possible. Choosing the ear
 
 - [Q09 — Partition Labels (LC 763)](questions/04_greedy_boundaries_and_coverage.ipynb) — **Medium**. Compute last occurrence of each character.
 
-## 3. Strengthening questions — 6
+## 3. Strengthening — 6 questions
 
 - [Q03 — Gas Station (LC 134)](questions/01_greedy_reachability.ipynb) — **Medium**. If running tank becomes negative at i, every candidate since last reset fails by i; restart at i+1.
 - [Q06 — Meeting Rooms II (LC 253)](questions/02_interval_selection.ipynb) — **Medium**. Sort start/end events; process end before start at equal times. Maximum simultaneous occupancy is necessary and sufficient.
@@ -34,7 +34,7 @@ Imagine scheduling as many nonoverlapping meetings as possible. Choosing the ear
 - [Q11 — Hand of Straights (LC 846)](questions/04_greedy_boundaries_and_coverage.ipynb) — **Medium**. Count cards; repeatedly take smallest remaining and decrement next k consecutive counts.
 - [Q13 — Merge Triplets to Form Target Triplet (LC 1899)](questions/04_greedy_boundaries_and_coverage.ipynb) — **Medium**. Discard any triplet exceeding target in any coordinate: max cannot undo excess.
 
-## 4. Prerequisite-based applications — 2
+## 4. Advanced / prerequisites — 2 questions
 
 - [Q08 — Candy (LC 135)](questions/03_exchange_arguments.ipynb) — **Hard**. Left-to-right increasing runs give lower bounds; right-to-left enforce opposite using max. Each child receives smallest amount satisfying both runs.
 

@@ -15,7 +15,7 @@ Study the heap invariant, array representation, sift operations, heapify, select
 | 4 | [Two heaps, median and lazy deletion](concepts/04_two_heaps_and_lazy_deletion.ipynb) |
 | 5 | [Heap & Priority Queue — detailed revision](concepts/05_detailed_revision_cheatsheet.ipynb) |
 
-## 2. Must-do questions — 5
+## 2. Must-do — 5 questions
 
 - [Q01 — Kth Largest Element in an Array (LC 215)](questions/01_top_k_selection.ipynb) — **Medium**. Retain k largest elements in min-heap; root is kth largest.
 - [Q02 — Kth Largest Element in a Stream (LC 703)](questions/01_top_k_selection.ipynb) — **Easy**. Bounded min-heap of k largest.
@@ -24,7 +24,7 @@ Study the heap invariant, array representation, sift operations, heapify, select
 - [Q05 — Last Stone Weight (LC 1046)](questions/02_merge_and_priority_simulation.ipynb) — **Easy**. Negate keys, pop twice, push positive difference as negative.
 - [Q08 — Kth Smallest Element in a Sorted Matrix (LC 378)](questions/02_merge_and_priority_simulation.ipynb) — **Medium**. Merge sorted rows with min-heap; stop at kth pop.
 
-## 3. Strengthening questions — 5
+## 3. Strengthening — 5 questions
 
 - [Q04 — K Closest Points to Origin (LC 973)](questions/01_top_k_selection.ipynb) — **Medium**. Keep k closest points using negated distance in a min-heap; root represents farthest retained.
 
@@ -35,7 +35,7 @@ Study the heap invariant, array representation, sift operations, heapify, select
 
 - [Q15 — Reorganize String (LC 767)](questions/04_advanced_heap_applications.ipynb) — **Medium**. Max heap of counts: pop largest remaining character, hold previous character out for one step, then reinsert it if copies remain.
 
-## 4. Prerequisite-based applications — 6
+## 4. Advanced / prerequisites — 6 questions
 
 - [Q09 — Find Median from Data Stream (LC 295)](questions/03_two_heaps_and_advanced.ipynb) — **Hard**. Balance lower max-heap and upper min-heap; roots give median.
 - [Q10 — Find K Pairs with Smallest Sums (LC 373)](questions/03_two_heaps_and_advanced.ipynb) — **Medium**. Each fixed a[i] defines sorted stream of sums with b[j]. Start first min(k,m) rows and merge heads; ties may be returned in any order.

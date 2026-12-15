@@ -15,7 +15,7 @@ A route planner tries a branch, explores it, then returns to the junction before
 - [06 backtracking patterns](concepts/06_backtracking_patterns.ipynb)
 - [99 detailed revision cheatsheet](concepts/07_detailed_revision_cheatsheet.ipynb)
 
-## 2. Must-do questions — 7
+## 2. Must-do — 7 questions
 
 - [Q01 — Subsets (LC 78)](questions/01_subsets_and_combinations.ipynb) — **Medium**. At each depth append a snapshot, then choose indices at or after start. Each subset corresponds to its unique increasing index sequence.
 - [Q02 — Subsets II (LC 90)](questions/01_subsets_and_combinations.ipynb) — **Medium**. Skip equal choices only at the same recursion depth; deeper equal values remain selectable.
@@ -26,7 +26,7 @@ A route planner tries a branch, explores it, then returns to the junction before
 
 - [Q11 — Letter Combinations of a Phone Number (LC 17)](questions/04_duplicate_choices_and_constraint_search.ipynb) — **Medium**. Backtracking fixes one character at each depth, appends a copy at depth n, then restores.
 
-## 3. Strengthening questions — 4
+## 3. Strengthening — 4 questions
 
 - [Q07 — Word Search (LC 79)](questions/03_grid_and_partition_constraints.ipynb) — **Medium**. DFS state includes position, matched prefix and visited path. Mark before recursion, restore even on success.
 - [Q08 — Palindrome Partitioning (LC 131)](questions/03_grid_and_partition_constraints.ipynb) — **Medium**. At each index try only palindromic endings, record complete path.
@@ -34,7 +34,7 @@ A route planner tries a branch, explores it, then returns to the junction before
 - [Q10 — Combination Sum II (LC 40)](questions/04_duplicate_choices_and_constraint_search.ipynb) — **Medium**. Sort; DFS chooses indices in increasing order.
 - [Q13 — Restore IP Addresses (LC 93)](questions/04_duplicate_choices_and_constraint_search.ipynb) — **Medium**. DFS chooses 1–3 digit segments, rejects leading zeros and values>255.
 
-## 4. Prerequisite-based applications — 2
+## 4. Advanced / prerequisites — 2 questions
 
 - [Q09 — N-Queens (LC 51)](questions/03_grid_and_partition_constraints.ipynb) — **Hard**. Maintain sets of columns, r-c and r+c, restore after each branch.
 
