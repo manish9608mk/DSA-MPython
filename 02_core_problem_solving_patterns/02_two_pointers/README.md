@@ -22,7 +22,7 @@ Learn two pointers from the first index operation to advanced counting, greedy p
 
 Start with 00–01 before attempting any practice. Study 02–05 for core pointer movements. Then 06–08 for advanced applications. Notebook 09 previews linked-list cycle reasoning; revisit it after linked lists. Use 10 for revision.
 
-## 2. Must-do questions — 15
+## 2. Must-do — 15 questions
 
 | Group | Questions | Skill |
 |---|---|---|
@@ -33,7 +33,7 @@ Start with 00–01 before attempting any practice. Study 02–05 for core pointe
 | Greedy (06) | [Q14 Boats to Save People](questions/05_greedy_pairing.ipynb) | Exchange argument. |
 | Fixed element / counts (07) | [Q16 3Sum Closest; Q17 Valid Triangle Number; Q18 Count Pairs Below Target](questions/06_k_sum_and_counting.ipynb) | Monotone distance and bulk counting. |
 
-## 3. Strengthening questions — 5
+## 3. Strengthening — 5 questions
 
 | Question | Why |
 |---|---|
@@ -43,7 +43,7 @@ Start with 00–01 before attempting any practice. Study 02–05 for core pointe
 | [Q19 Longest Mountain](questions/07_boundaries_and_water.ipynb) | Scan slopes and avoid repeated work. |
 | [Q24 Container With Most Water](questions/08_advanced_counting.ipynb) | Prove shorter-boundary elimination. |
 
-## 4. Later applications — 4
+## 4. Advanced / prerequisites — 4 questions
 
 | Question | Prerequisite / skill |
 |---|---|

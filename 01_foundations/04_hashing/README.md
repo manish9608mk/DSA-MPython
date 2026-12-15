@@ -16,7 +16,7 @@
 
 Read 00–04 first. Study 06 for collision handling and design after basic patterns. Learn 05 and 07 as cross-topic extensions; return to 08 for revision.
 
-## 2. Must-do questions — 22
+## 2. Must-do — 22 questions
 
 | Pattern | Questions |
 |---|---|
@@ -26,7 +26,7 @@ Read 00–04 first. Study 06 for collision handling and design after basic patte
 | Runs and composite keys | [Q17 — Longest Consecutive Sequence (LC 128)](questions/05_runs_and_composite_keys.ipynb); [Q18 — Longest Harmonious Subsequence (LC 594)](questions/05_runs_and_composite_keys.ipynb); [Q19 — Brick Wall (LC 554)](questions/05_runs_and_composite_keys.ipynb); [Q20 — Valid Sudoku (LC 36)](questions/05_runs_and_composite_keys.ipynb) |
 | Prefix maps | [Q21 — Subarray Sum Equals K (LC 560) — prefix-map revision](questions/06_prefix_sum_fundamentals.ipynb); [Q22 — Longest Subarray with Sum K (interview variant)](questions/06_prefix_sum_fundamentals.ipynb); [Q23 — Contiguous Array (LC 525)](questions/06_prefix_sum_fundamentals.ipynb); [Q24 — Subarray Sums Divisible by K (LC 974)](questions/06_prefix_sum_fundamentals.ipynb); [Q25 — Continuous Subarray Sum (LC 523)](questions/07_prefix_transformations_and_windows.ipynb) |
 
-## 3. Strengthening and revision — 7
+## 3. Strengthening — 7 questions
 
 - [Q06 — Valid Anagram (LC 242) — hashing revision](questions/02_frequency_counting.ipynb) — Compare multisets rather than order.
 - [Q07 — First Unique Character (LC 387) — hashing revision](questions/02_frequency_counting.ipynb) — Count then scan original order.
@@ -36,7 +36,7 @@ Read 00–04 first. Study 06 for collision handling and design after basic patte
 - [Q32 — Design HashSet (LC 705)](questions/08_frequency_ranking_and_design.ipynb) — Implement set collisions and resize.
 - [Q33 — Design HashMap (LC 706)](questions/09_hash_tables_and_advanced_keys.ipynb) — Implement map updates and collisions.
 
-## 4. Later applications — 7
+## 4. Advanced / prerequisites — 7 questions
 
 | Prerequisite | Questions |
 |---|---|

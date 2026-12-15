@@ -14,7 +14,7 @@
 
 Study 00 and 01 first. Then read 02–05 in order, completing the matching practice groups as you go. Use 06 for revision after practice. Notebook 00 uses only the standard library; NumPy is optional context, not an interview requirement.
 
-## 2. Must-do questions — 27
+## 2. Must-do — 27 questions
 
 | Group | Questions in recommended order | Skill |
 |---|---|---|
@@ -25,7 +25,7 @@ Study 00 and 01 first. Then read 02–05 in order, completing the matching pract
 | Missing values, duplicates and partition | [Q18 — Missing number](questions/06_missing_and_duplicate_values.ipynb); [Q19 — Find disappeared numbers](questions/06_missing_and_duplicate_values.ipynb); [Q20 — Find all duplicates](questions/06_missing_and_duplicate_values.ipynb); [Q22 — First missing positive](questions/07_index_placement_and_partition.ipynb); [Q24 — Sort colors](questions/07_index_placement_and_partition.ipynb) | Use known range, XOR or sum. Mark presence with signs. Detect a second occurrence. Guarded cyclic placement. Maintain three partition regions (also read concept 02). |
 | Matrix essentials | [Q25 — Rotate image](questions/08_matrix_patterns.ipynb); [Q26 — Spiral matrix](questions/08_matrix_patterns.ipynb); [Q27 — Set matrix zeroes](questions/08_matrix_patterns.ipynb) | Transpose and reverse rows. Shrink four boundaries. Discover markers before applying changes. |
 
-## 3. Strengthen your foundation — 8 more
+## 3. Strengthening — 8 questions
 
 - [Q09 — Plus one (LC 66)](questions/03_carry_running_state_and_rotation.ipynb) — Carry from right to left.
 - [Q14 — Maximum sum circular subarray (LC 918)](questions/04_kadane_and_subarray_variants.ipynb) — Circular interval as complement of a minimum interval.
@@ -36,7 +36,7 @@ Study 00 and 01 first. Then read 02–05 in order, completing the matching pract
 - [Q54 — Spiral Matrix II (LC 59)](questions/16_duplicate_matrix_and_extrema.ipynb) — Construct a spiral rather than just reading one.
 - [Q56 — Maximum Distance in Arrays (LC 624)](questions/16_duplicate_matrix_and_extrema.ipynb) — Compare running extrema before updating them.
 
-## 4. Later interview applications — 21
+## 4. Advanced / prerequisites — 21 questions
 
 | Prerequisite | Questions to revisit |
 |---|---|

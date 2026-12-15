@@ -16,7 +16,7 @@ Learn cumulative states from daily ledgers, then derive exact subarray counting,
 | 05 | [2D prefix and difference arrays — rectangles](concepts/05_two_dimensional_prefix_and_difference.ipynb) |
 | 06 | [Prefix sums and difference arrays — detailed revision](concepts/06_detailed_revision_cheatsheet.ipynb) |
 
-## 2. Must-do questions — 10
+## 2. Must-do — 10 questions
 
 - [Q01 — Running Sum of 1d Array (LC 1480)](questions/01_running_totals_and_static_queries.ipynb) — **Easy**. Maintain total of processed elements; append it after adding each value.
 - [Q02 — Range Sum Query — Immutable (LC 303)](questions/01_running_totals_and_static_queries.ipynb) — **Easy**. Store P[0]=0 and P[i+1]=P[i]+a[i]. Subtract P[l] from P[r+1].
@@ -34,7 +34,7 @@ Learn cumulative states from daily ledgers, then derive exact subarray counting,
 
 - [Q16 — Range Sum Query 2D — Immutable (LC 304)](questions/06_xor_and_rectangle_queries.ipynb) — **Medium**. 2D inclusion-exclusion: subtract top/left, add overlap back.
 
-## 3. Strengthening questions — 5
+## 3. Strengthening — 5 questions
 
 - [Q05 — Minimum Penalty for a Shop (LC 2483)](questions/02_prefix_suffix_summaries.ipynb) — **Medium**. At j=0 penalty is total Y; moving close one hour later adds 1 for N or subtracts 1 for Y. Retain earliest strict improvement.
 
@@ -46,7 +46,7 @@ Learn cumulative states from daily ledgers, then derive exact subarray counting,
 
 - [Q14 — XOR Queries of a Subarray (LC 1310)](questions/06_xor_and_rectangle_queries.ipynb) — **Medium**. Prefix XOR cancels common prefixes because x^x=0.
 
-## 4. Prerequisite-based applications — 3
+## 4. Advanced / prerequisites — 3 questions
 
 - [Q11 — Make Sum Divisible by P (LC 1590)](questions/04_modular_prefix_states.ipynb) — **Medium**. At prefix r seek earlier residue (r-target)%p. Keep latest position to minimize removed length; reject length n.
 

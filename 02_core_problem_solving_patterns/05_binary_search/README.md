@@ -17,7 +17,7 @@ Start with dictionary-like sorted search, derive boundary invariants and monoton
 | 06 | [Advanced rank counting and approximate search](concepts/06_advanced_rank_and_continuous_search.ipynb) | Rank counting and approximate search |
 | 07 | [Binary Search — detailed revision cheatsheet](concepts/07_detailed_revision_cheatsheet.ipynb) | Revision and differential checks |
 
-## 2. Must-do questions — 12
+## 2. Must-do — 12 questions
 
 - [Q01 — Binary Search (LC 704)](questions/01_exact_search_and_bounds.ipynb) — **Easy**. Maintain inclusive candidate interval; compare midpoint and discard impossible half.
 - [Q02 — Search Insert Position (LC 35)](questions/01_exact_search_and_bounds.ipynb) — **Easy**. Find lower bound in [0,n]; keep midpoint if a[m]>=target.
@@ -36,7 +36,7 @@ Start with dictionary-like sorted search, derive boundary invariants and monoton
 - [Q13 — Koko Eating Bananas (LC 875)](questions/05_minimum_feasible_answer.ipynb) — **Medium**. Hours=sum(ceil(p/speed)); nonincreasing in speed. Find first speed <=h hours.
 - [Q14 — Capacity To Ship Packages Within D Days (LC 1011)](questions/05_minimum_feasible_answer.ipynb) — **Medium**. Greedy minimizes days for fixed cap; feasibility nondecreasing with capacity. Find first true.
 
-## 3. Strengthening questions — 4
+## 3. Strengthening — 4 questions
 
 - [Q10 — Search in Rotated Sorted Array II (LC 81)](questions/03_rotated_search_and_minimum.ipynb) — **Medium**. If a[l]==a[m]==a[r] and midpoint not target, remove both boundaries. Otherwise sorted-half rule applies.
 
@@ -46,7 +46,7 @@ Start with dictionary-like sorted search, derive boundary invariants and monoton
 
 - [Q21 — Minimum Number of Days to Make m Bouquets (LC 1482)](questions/07_rank_and_feasibility_extensions.ipynb) — **Medium**. For a day d, greedily consume each run of k bloomed flowers and reset count on unbloomed cells.
 
-## 4. Prerequisite-based applications — 5
+## 4. Advanced / prerequisites — 5 questions
 
 - [Q16 — Split Array Largest Sum (LC 410)](questions/06_partition_and_rank_applications.ipynb) — **Hard**. For candidate cap, greedy minimum groups <=k implies feasible: split further if needed without raising maximum. First true over [max,sum].
 - [Q17 — Kth Smallest Element in a Sorted Matrix (LC 378)](questions/06_partition_and_rank_applications.ipynb) — **Medium**. Count entries <=mid in O(R+C) by staircase. First value with count>=k is kth order statistic.

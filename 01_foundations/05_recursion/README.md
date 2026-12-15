@@ -15,7 +15,7 @@
 
 Study 00 and 01 first. Trace calls on paper before running the examples. Read 02 to understand pending work and nested data, then 03 before analyzing divide-and-conquer, memoization and branching in 04–06. Use 07 for revision after practice. All examples use Python's standard library. Karatsuba, trampolines and fast doubling are optional extensions on the first pass.
 
-## 2. Must-do questions — 19
+## 2. Must-do — 19 questions
 
 | Group | Questions in recommended order | Skill |
 |---|---|---|
@@ -26,7 +26,7 @@ Study 00 and 01 first. Trace calls on paper before running the examples. Read 02
 | Memoization and overlapping states (concept 03, 05) | [Q19 — Fibonacci Number (LC 509)](questions/05_divide_and_conquer_and_memoization.ipynb); [Q20 — Climbing Stairs (LC 70 — DP preview)](questions/05_divide_and_conquer_and_memoization.ipynb) | Recognize overlapping states and fast doubling. Derive disjoint choices and base counts. |
 | Branching and recursive choices (concept 03, 06) | [Q21 — Generate binary strings](questions/06_branching_and_generation.ipynb); [Q22 — Subsets (LC 78)](questions/06_branching_and_generation.ipynb); [Q23 — Permutations (LC 46)](questions/06_branching_and_generation.ipynb); [Q24 — Tower of Hanoi](questions/06_branching_and_generation.ipynb) | Generate all binary decisions. Copy paths at leaves. Choose unused elements and undo choices. Trace two recursive calls with pending work. |
 
-## 3. Strengthen your foundation — 5 more
+## 3. Strengthening — 5 questions
 
 - [Q10 — Reverse a stack using recursion](questions/03_unwinding_and_nested_structures.ipynb) — Separate restricted stack operations from indexing. Review concept 02.
 - [Q15 — Power of Two (LC 231)](questions/04_halving_and_search.ipynb) — Compare recursion with bitwise invariants. Review concept 04.
@@ -34,7 +34,7 @@ Study 00 and 01 first. Trace calls on paper before running the examples. Read 02
 - [Q17 — Maximum Subarray (LC 53 — divide-and-conquer revision)](questions/05_divide_and_conquer_and_memoization.ipynb) — Combine segment summaries. Review concept 03, 04.
 - [Q18 — Majority Element (LC 169 — divide-and-conquer revision)](questions/05_divide_and_conquer_and_memoization.ipynb) — Find and verify half candidates. Review concept 03, 04.
 
-## 4. Later interview applications — 4
+## 4. Advanced / prerequisites — 4 questions
 
 | Prerequisite | Questions to revisit | Skill |
 |---|---|---|

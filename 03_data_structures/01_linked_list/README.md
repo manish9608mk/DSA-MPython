@@ -15,7 +15,7 @@ Learn object identity, link manipulation, runner patterns, sorting and design. P
 | 04 | [Doubly linked lists, sentinel design and random links](concepts/04_doubly_linked_lists_and_design.ipynb) |
 | 05 | [Linked List — detailed revision cheatsheet](concepts/05_detailed_revision_cheatsheet.ipynb) |
 
-## 2. Must-do questions — 9
+## 2. Must-do — 9 questions
 
 - [Q01 — Reverse Linked List (LC 206)](questions/01_basic_link_operations.ipynb) — Keep prev reversed prefix and cur untouched suffix; save next before redirecting.
 - [Q02 — Remove Linked List Elements (LC 203)](questions/01_basic_link_operations.ipynb) — Dummy predecessor; delete next without advancing predecessor.
@@ -30,7 +30,7 @@ Learn object identity, link manipulation, runner patterns, sorting and design. P
 
 - [Q17 — Add Two Numbers (LC 2)](questions/05_reversal_arithmetic_and_duplicates.ipynb) — **Medium**. Simulate school addition from least significant digit with carry.
 
-## 3. Strengthening questions — 6
+## 3. Strengthening — 6 questions
 
 - [Q04 — Reverse Linked List II (LC 92)](questions/01_basic_link_operations.ipynb) — Dummy predecessor and head-insertion inside region; tail remains fixed.
 
@@ -42,7 +42,7 @@ Learn object identity, link manipulation, runner patterns, sorting and design. P
 - [Q16 — Reorder List (LC 143)](questions/05_reversal_arithmetic_and_duplicates.ipynb) — **Medium**. Find midpoint with slow/fast pointers, detach second half, reverse it, then weave one node from each half.
 - [Q19 — Remove Duplicates from Sorted List II (LC 82)](questions/05_reversal_arithmetic_and_duplicates.ipynb) — **Medium**. Sorted equal values form contiguous runs.
 
-## 4. Prerequisite-based applications — 4
+## 4. Advanced / prerequisites — 4 questions
 
 - [Q13 — Palindrome Linked List (LC 234)](questions/04_advanced_design_and_restoration.ipynb) — Reverse second half, compare, then reverse again and reconnect.
 - [Q14 — Copy List with Random Pointer (LC 138)](questions/04_advanced_design_and_restoration.ipynb) — Two-pass map is practical and nonmutating; interleaving saves auxiliary map but must restore original.

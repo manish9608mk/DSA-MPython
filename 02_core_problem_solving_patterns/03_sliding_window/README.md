@@ -16,7 +16,7 @@ Learn how contiguous windows avoid repeated work, starting with rolling totals a
 | 05 | [Advanced windows — monotonic deque and signed sums](concepts/05_monotonic_deque_and_advanced_windows.ipynb) | Deque and signed sums |
 | 06 | [Sliding Window — detailed revision cheatsheet](concepts/06_detailed_revision_cheatsheet.ipynb) | Templates and revision |
 
-## 2. Must-do questions — 11
+## 2. Must-do — 11 questions
 
 - [Q01 — Maximum Sum of K Consecutive Elements](questions/01_fixed_numeric_windows.ipynb) — **Guided**. Keep exact sum of k entries. Subtract outgoing, add incoming; every full window evaluated once.
 - [Q02 — Maximum Average Subarray I (LC 643)](questions/01_fixed_numeric_windows.ipynb) — **Easy**. Use rolling sum and divide best by k once. All windows have equal length.
@@ -34,7 +34,7 @@ Learn how contiguous windows avoid repeated work, starting with rolling totals a
 
 - [Q14 — Subarray Product Less Than K (LC 713)](questions/06_counting_subarrays.ipynb) — **Medium**. Maintain exact product, shrink while >=k. All suffixes ending at r within window are valid, so add r-l+1.
 
-## 3. Strengthening questions — 3
+## 3. Strengthening — 3 questions
 
 - [Q11 — Get Equal Substrings Within Budget (LC 1208)](questions/04_shortest_and_budget_windows.ipynb) — **Medium**. Compute entering and leaving costs on demand. Shrink while over budget.
 
@@ -42,7 +42,7 @@ Learn how contiguous windows avoid repeated work, starting with rolling totals a
 
 - [Q15 — Count Number of Nice Subarrays (LC 1248)](questions/06_counting_subarrays.ipynb) — **Medium**. Exactly k = atMost(k)-atMost(k-1). Count each valid suffix ending at r in the at-most scan.
 
-## 4. Prerequisite-based applications — 5
+## 4. Advanced / prerequisites — 5 questions
 
 - [Q13 — Minimum Window Substring (LC 76)](questions/05_multiset_matching.ipynb) — **Hard**. Expand right, decrease deficit if required, shrink while missing==0. When removing creates a deficit, stop shrinking. Record bounds, slice once.
 

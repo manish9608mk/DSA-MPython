@@ -16,7 +16,7 @@
 
 Read 00 first, then 01–06 in sequence with corresponding practice. Notebook 07 is optional context for real-world text/Unicode and useful Python methods. Use 08 for revision. Learn center expansion before Manacher and naive search before KMP. Hashing, sliding window, stack and DP have dedicated later chapters; revisit harder applications after learning them.
 
-## 2. Must-do questions — 23
+## 2. Must-do — 23 questions
 
 | Pattern | Questions in recommended order |
 |---|---|
@@ -28,7 +28,7 @@ Read 00 first, then 01–06 in sequence with corresponding practice. Notebook 07
 | Pattern matching | [Q24 — Find First Occurrence (LC 28)](questions/07_pattern_matching.ipynb); [Q25 — Repeated Substring Pattern (LC 459)](questions/07_pattern_matching.ipynb) |
 | Parsing and simulation | [Q28 — String to Integer (LC 8)](questions/08_parsing_and_number_strings.ipynb); [Q29 — Add Strings (LC 415)](questions/08_parsing_and_number_strings.ipynb); [Q32 — String Compression (LC 443)](questions/09_simulation_and_runs.ipynb) |
 
-## 3. Strengthening questions — 10
+## 3. Strengthening — 10 questions
 
 - [Q19 — Longest Repeating Character Replacement (LC 424)](questions/05_sliding_window_foundations.ipynb) — Derive replacement count from window length minus maximum frequency.
 - [Q20 — Permutation in String (LC 567)](questions/05_sliding_window_foundations.ipynb) — Compare fixed-window counts with a pattern.
@@ -42,7 +42,7 @@ Read 00 first, then 01–06 in sequence with corresponding practice. Notebook 07
 
 - [Q39 — Encode and Decode Strings (LC 271)](questions/11_serialization_and_justification.ipynb) — **Medium**. Prefix each word by its character count and '#'.
 
-## 4. Later applications — 7
+## 4. Advanced / prerequisites — 7 questions
 
 | Prerequisite | Questions |
 |---|---|

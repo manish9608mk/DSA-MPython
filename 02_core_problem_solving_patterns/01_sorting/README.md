@@ -22,7 +22,7 @@ Learn sorting from real-world ordering examples, then understand how order enabl
 
 Start with 00–01. Trace each algorithm on [4,1,3,2] before coding. Read 02–05 to learn efficient sorts and selection; use 06 for practical Python sorting. Then study 07–08 for problem-solving transformations. Read 09 after relevant prerequisites and use 10 for revision. Hoare partition, adaptive merge policies and deterministic linear selection are introductory descriptions, not full implementations.
 
-## 2. Must-do questions — 18
+## 2. Must-do — 18 questions
 
 | Group | Questions in recommended order | Skill |
 |---|---|---|
@@ -33,7 +33,7 @@ Start with 00–01. Trace each algorithm on [4,1,3,2] before coding. Read 02–0
 | Adjacent scan and matching (concept 07) | [Q25 — Minimum Absolute Difference (LC 1200)](questions/07_sort_then_scan_and_greedy.ipynb); [Q26 — Assign Cookies (LC 455)](questions/07_sort_then_scan_and_greedy.ipynb) | Minimum gap lies at sorted neighbors. Match smallest adequate supply. |
 | Bounded ranks (concept 05,07) | [Q32 — H-index (LC 274)](questions/08_advanced_and_cross_topic.ipynb) | Clamp frequencies to possible ranks. |
 
-## 3. Strengthening questions — 6
+## 3. Strengthening — 6 questions
 
 - [Q15 — Maximum Gap (LC 164)](questions/04_selection_and_adjacent_order.ipynb) — Prove cross-bucket maximum gap. Review concept 05.
 - [Q19 — Count of Smaller Numbers After Self (LC 315)](questions/05_merge_counting_patterns.ipynb) — Preserve original indices. Review concept 02,09.
@@ -42,7 +42,7 @@ Start with 00–01. Trace each algorithm on [4,1,3,2] before coding. Read 02–0
 - [Q33 — Pancake Sorting (LC 969)](questions/09_restricted_rearrangements.ipynb) — Fix suffix using allowed prefix flips. Review concept 01,03.
 - [Q34 — Sort Array by Parity II (LC 922)](questions/09_restricted_rearrangements.ipynb) — Match parity with position. Review concept 01,03.
 
-## 4. Later applications — 10
+## 4. Advanced / prerequisites — 10 questions
 
 | Prerequisite | Questions |
 |---|---|
