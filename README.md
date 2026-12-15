@@ -1,18 +1,25 @@
 # DSA-MPython
 
-A structured Python DSA learning roadmap for coding interviews. Learn the concept, implement it, solve problems independently, analyze time and space, and revise mistakes.
+**Data Structures & Algorithms in Python — from fundamentals to advanced coding interviews.**
 
-**Python:** 3.10+ recommended (3.12 used in the original repository).
+A structured, concept-first learning repository focused on understanding algorithms, recognizing problem-solving patterns, and deriving efficient solutions independently.
 
-## Start here
+**5 learning phases · 24 chapters · Python 3.10+ recommended**
 
-- [Interview Preparation Guide](./00_guide/interview_guide.md)
-- [Corrected Interview Guide](./00_guide/Interview_Guide_Corrected.md)
-- [Pattern Cheat Sheet](./00_guide/pattern_cheatsheet_guide.md)
+## Start Here
 
-## Learning roadmap
+| Resource | Purpose |
+| --- | --- |
+| [Interview Preparation Guide](./00_guide/Interview_Guide_Corrected.md) | Plan your coding interview preparation. |
+| [Pattern Cheat Sheet](./00_guide/pattern_cheatsheet_guide.md) | Review common patterns and when to use them. |
+| [DSA Study Format](./00_guide/dsa_study_format.md) | Understand how concepts and practice solutions are organized. |
+| [Original Interview Guide](./00_guide/interview_guide.md) | Refer to the original preparation notes. |
 
-### Phase 1 — [Foundations](./01_foundations/)
+## Learning Roadmap
+
+### Phase 01 — [Foundations](./01_foundations/)
+
+Build the fundamentals of algorithm analysis and Python problem solving.
 
 1. [Time & Space Complexity](./01_foundations/01_time_and_space_complexity/)
 2. [Arrays](./01_foundations/02_arrays/)
@@ -20,7 +27,9 @@ A structured Python DSA learning roadmap for coding interviews. Learn the concep
 4. [Hashing](./01_foundations/04_hashing/)
 5. [Recursion](./01_foundations/05_recursion/)
 
-### Phase 2 — [Core Problem-Solving Patterns](./02_core_problem_solving_patterns/)
+### Phase 02 — [Core Problem-Solving Patterns](./02_core_problem_solving_patterns/)
+
+Learn reusable techniques for reducing repeated work and finding efficient solutions.
 
 1. [Sorting](./02_core_problem_solving_patterns/01_sorting/)
 2. [Two Pointers](./02_core_problem_solving_patterns/02_two_pointers/)
@@ -28,7 +37,9 @@ A structured Python DSA learning roadmap for coding interviews. Learn the concep
 4. [Prefix Sum & Difference Array](./02_core_problem_solving_patterns/04_prefix_sum_difference_array/)
 5. [Binary Search](./02_core_problem_solving_patterns/05_binary_search/)
 
-### Phase 3 — [Data Structures](./03_data_structures/)
+### Phase 03 — [Data Structures](./03_data_structures/)
+
+Understand how data structures work, their invariants, and their operation costs.
 
 1. [Linked List](./03_data_structures/01_linked_list/)
 2. [Stack & Monotonic Stack](./03_data_structures/02_stack_monotonic_stack/)
@@ -36,7 +47,9 @@ A structured Python DSA learning roadmap for coding interviews. Learn the concep
 4. [Binary Tree & BST](./03_data_structures/04_binary_tree_bst/)
 5. [Heap & Priority Queue](./03_data_structures/05_heap_priority_queue/)
 
-### Phase 4 — [Advanced Problem-Solving Patterns](./04_advanced_problem_solving_patterns/)
+### Phase 04 — [Advanced Problem-Solving Patterns](./04_advanced_problem_solving_patterns/)
+
+Develop reasoning for search spaces, greedy choices, graph traversal, and dynamic programming.
 
 1. [Backtracking](./04_advanced_problem_solving_patterns/01_backtracking/)
 2. [Bit Manipulation](./04_advanced_problem_solving_patterns/02_bit_manipulation/)
@@ -45,34 +58,50 @@ A structured Python DSA learning roadmap for coding interviews. Learn the concep
 5. [Graphs](./04_advanced_problem_solving_patterns/05_graphs/)
 6. [Dynamic Programming](./04_advanced_problem_solving_patterns/06_dynamic_programming/)
 
-### Phase 5 — [Advanced Interview Preparation](./05_advanced_interview_preparation/)
+### Phase 05 — [Advanced Interview Preparation](./05_advanced_interview_preparation/)
+
+Explore advanced data structures, mathematical reasoning, and stateful design problems.
 
 1. [Advanced DSA](./05_advanced_interview_preparation/01_advanced_dsa/)
 2. [Math & Number Theory](./05_advanced_interview_preparation/02_math_and_number_theory/)
 3. [Design Problems](./05_advanced_interview_preparation/03_design_problems/)
 
-## How to study
+## How to Study
 
-1. Read the concept notes and implement examples yourself.
-2. Derive a correct brute-force solution, then improve it using a suitable pattern or data structure.
-3. Solve practice problems without opening solutions first.
-4. Explain correctness, time complexity and auxiliary space.
-5. Revisit mistakes using revision notes and mixed timed practice.
+Follow this approach for each chapter:
 
-## Prerequisite notes
+1. **Understand** — Read the concepts, diagrams, examples, and implementation details.
+2. **Attempt** — Solve the practice questions independently before opening the solutions.
+3. **Optimize** — Start with brute force, identify the bottleneck, and derive a better or optimal approach.
+4. **Verify** — Explain correctness, dry-run examples, test edge cases, and analyze time and auxiliary space.
+5. **Revise** — Review mistakes, use the revision notes, and revisit problems through mixed, timed practice.
 
-- Learn basic recursion before recursive sorting. Revisit recursion for backtracking, trees and DP.
-- Preview basic prefix sums before prefix-sum hashing; return to the full prefix-sum chapter in Phase 2.
-- Learn bit manipulation before XOR trie and bitmask DP.
-- Advanced DSA and number theory are selective extensions, not prerequisites for every interview.
+## Practice Stages
 
-## Folder conventions
+| Stage | Focus |
+| --- | --- |
+| A — Must-do | Essential patterns and foundational questions. |
+| B — Strengthening | Variations that develop independent problem-solving skills. |
+| C — Advanced / prerequisites | Challenging applications and combinations of concepts. |
 
-- `concepts/`: existing theory, examples and implementations.
-- `questions/`: existing standalone practice and solutions, when available.
-- Revision notebooks remain with their original topic; the complexity chapter keeps its numbered notebook sequence.
-- Dedicated practice collections in later topics are still a work in progress. Do not assume a chapter is mastered because its notes are complete.
+## Repository Structure
+
+- `concepts/` — Theory, Python examples, implementations, and revision notebooks.
+- `questions/` — Pattern-wise practice questions, solution approaches, and interview explanations.
+- Chapter `README.md` — Recommended study order and navigation.
+- `00_guide/` — Interview preparation and study guides.
+
+The Time & Space Complexity chapter follows its own numbered notebook sequence.
+
+## Prerequisites
+
+- Learn recursion before recursive sorting, backtracking, trees, and dynamic programming.
+- Preview prefix sums before prefix-sum hashing, then study the full chapter in Phase 02.
+- Learn bit manipulation before XOR tries and bitmask DP.
+- Treat advanced DSA and number theory as selective extensions based on your interview needs.
 
 ## Goal
 
-Recognize patterns, derive correct solutions, make justified time–space trade-offs, and solve unfamiliar problems independently.
+Build a strong DSA foundation, recognize the right pattern, justify time–space trade-offs, and solve unfamiliar coding interview problems independently.
+
+> Focus on understanding and reasoning, not memorizing solutions. The practice collections are curated rather than exhaustive; run the supplied examples and assertions as part of your study.
