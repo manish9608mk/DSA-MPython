@@ -351,7 +351,7 @@ Python 3.10–3.13 public `heapq` APIs are min-heap based; negate numeric priori
 
 ## 14. Constraint guide (Python-oriented)
 
-For operation-level costs, version caveats and auxiliary-space conventions, see [Python complexity reference](Python_Complexity_Reference.md). For executable verification, use the [testing standard](DSA_Testing_Standard.md).
+For operation-level costs, version caveats and auxiliary-space conventions, see [Python complexity reference](Python_Complexity_Reference.md).
 
 These are rough starting points, not fixed limits. Operations differ in cost; Python nested loops, allocations, large integers, string slicing, recursion and dictionaries can change what fits. Multiply by the number of test cases and consider memory separately.
 

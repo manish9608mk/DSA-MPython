@@ -23,7 +23,7 @@ State variables and units; include preprocessing, sorting, copying, repeated que
 
 ## 4. Testing and review
 
-Follow [DSA testing standard](DSA_Testing_Standard.md). Use deterministic cases, boundary/negative/duplicate tests when permitted, regression tests and small seeded differential tests against a trusted baseline. Check mutation contracts. For alternative valid outputs, test validity rather than arbitrary exact ordering. Report runtime results only after executing the relevant code with the recorded interpreter, environment and commit; a passing sample does not prove general correctness.
+Use deterministic cases, boundary/negative/duplicate tests when permitted, regression tests and small seeded differential tests against a trusted baseline. Check mutation contracts. For alternative valid outputs, test validity rather than arbitrary exact ordering. Report runtime results only after executing the relevant code with the recorded interpreter, environment and commit; a passing sample does not prove general correctness.
 
 ## 5. Roadmap and navigation
 

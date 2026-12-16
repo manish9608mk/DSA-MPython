@@ -458,7 +458,7 @@ This is a starting order, not a universal ranking. If the job description focuse
 
 ## 10. DSA interview handbook: from recognition to proof
 
-Companion references: [Python complexity](Python_Complexity_Reference.md) and [testing standard](DSA_Testing_Standard.md).
+Companion reference: [Python complexity](Python_Complexity_Reference.md).
 
 Use [the pattern cheat sheet](pattern_cheatsheet_guide.md) as the primary pattern index. It contains conditions, complexity estimates, examples, and links to topic folders. Do not treat pattern names as answers: derive the state, invariant, or exchange argument for the particular problem.
 

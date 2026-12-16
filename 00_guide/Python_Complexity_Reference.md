@@ -49,4 +49,4 @@ Python 3.10–3.13: public heapq is min-heap based; negate numeric keys for max 
 
 State input variables; give preprocessing + operation/query costs; distinguish expected, amortized and worst-case; report auxiliary memory separately from input and returned output; include recursion, copies and retained state. For multiple test cases sum their actual work. Benchmark only to compare measured implementations under stated conditions, never to replace asymptotic reasoning.
 
-References: [Python heapq](https://docs.python.org/3/library/heapq.html), [bisect](https://docs.python.org/3/library/bisect.html), [collections](https://docs.python.org/3/library/collections.html), [Python time complexity notes](https://wiki.python.org/moin/TimeComplexity). See [pattern guide](pattern_cheatsheet_guide.md) and [testing standard](DSA_Testing_Standard.md).
+References: [Python heapq](https://docs.python.org/3/library/heapq.html), [bisect](https://docs.python.org/3/library/bisect.html), [collections](https://docs.python.org/3/library/collections.html), [Python time complexity notes](https://wiki.python.org/moin/TimeComplexity). See [pattern guide](pattern_cheatsheet_guide.md).
