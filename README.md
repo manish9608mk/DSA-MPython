@@ -1,26 +1,5 @@
 # DSA-MPython
 
-**Data Structures & Algorithms in Python — from fundamentals to advanced coding interviews.**
-
-A concept-first learning repository that explains how algorithms work, why they are correct, and how to derive efficient solutions independently. Each chapter combines theory, Python implementations, dry runs, complexity analysis and interview-oriented practice.
-
-**Python 3.10+ · 5 learning phases · 24 chapters · 344 Jupyter notebooks**
-
-## Repository at a glance
-
-| Learning material | Coverage |
-|---|---:|
-| Concept and revision notebooks | 183 |
-| Coding practice notebooks | 160 |
-| Complexity practice notebook | 1 |
-| Coding practice entries | 519 |
-| Complexity exercises | 80 |
-| Algorithmic patterns in the master guide | 148 |
-| Python operation and algorithm complexity entries | 290 |
-| Interview preparation sections | 29 |
-
-The practice collection contains 599 entries, including variations and complexity exercises; this is not a count of unique LeetCode problems.
-
 ## Study & interview guides
 
 All supporting references are available in [00_guide](./00_guide/).
@@ -92,40 +71,6 @@ Explore more specialized algorithms, mathematical reasoning and stateful design 
 | [01. Advanced DSA](./05_advanced_interview_preparation/01_advanced_dsa/) | Advanced data structures and combined algorithmic techniques |
 | [02. Math & Number Theory](./05_advanced_interview_preparation/02_math_and_number_theory/) | Divisibility, primes, modular arithmetic and mathematical problem solving |
 | [03. Design Problems](./05_advanced_interview_preparation/03_design_problems/) | Data structure design, caches and stateful operations |
-
-## Learning material and approach
-
-Each chapter README provides a concept study order and links to related practice. Concept notebooks explain terminology, syntax, algorithms, invariants, examples and common mistakes. Practice notebooks develop solutions from a straightforward baseline to improved methods where applicable, with executable Python implementations, dry runs, time and space analysis, and interview explanations.
-
-| Practice category | Purpose |
-|---|---|
-| Must-do | Essential patterns and foundational questions |
-| Strengthening | Variations that develop independent problem-solving |
-| Advanced / prerequisites | More challenging problems and combinations of previously learned concepts |
-
-Attempt unfamiliar problems independently before reading solutions. Use the pattern guide to compare possible approaches, prove the chosen invariant or recurrence, and use the complexity reference to account for Python-specific costs. Learn recursion before recursive algorithms, preview prefix sums before prefix-based hashing, and study bit manipulation before XOR tries or bitmask DP.
-
-## Repository structure
-
-~~~text
-DSA-MPython/
-├── README.md
-├── 00_guide/
-├── 01_foundations/
-├── 02_core_problem_solving_patterns/
-├── 03_data_structures/
-├── 04_advanced_problem_solving_patterns/
-└── 05_advanced_interview_preparation/
-~~~
-
-Most chapters contain a README, a `concepts/` directory for theory and revision, and a `questions/` directory for practice. The Time & Space Complexity chapter uses its own numbered notebook sequence.
-
-## Working with notebooks
-
-Use Python 3.10+ and a Jupyter-compatible environment, such as VS Code with Python and Jupyter support. Open the relevant notebook and run its cells in order. Version-specific APIs are identified where relevant.
-
-**Historical runtime verification:** The repository records 344/344 notebooks passing at commit [5961593](https://github.com/manish9608mk/DSA-MPython/commit/5961593). Later documentation changes are not a fresh runtime test. Passing supplied assertions does not prove correctness for every possible input.
-
 ---
 
 **Goal:** Understand the concept, derive the algorithm, justify correctness and complexity, and solve unfamiliar problems independently.
