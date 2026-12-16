@@ -1,10 +1,45 @@
 # Software Engineering and AI Career Interview Preparation Guide
 
 **Audience:** Final-year Computer Science students and early-career software engineers  
-**Last reviewed:** 25 November 2026  
+**Last revised:** 16 December 2026  
 **Purpose:** Prepare for graduate, internship and entry-level technical roles, with optional specialisation paths in Cloud/DevOps, AI Engineering and Machine Learning Engineering.
 
 > **Important:** This is a practical preparation guide, not a promise of selection. There is no single interview process or universally correct preparation timeline. Requirements vary by company, team, job level, country and hiring cycle. The job description, recruiter instructions and assessment invitation for the exact role always take priority over this guide.
+
+## Contents
+
+- [1. What a technical hiring process can look like](#section-1)
+- [2. Amazon preparation: distinguish the exact role](#section-2)
+- [3. Online assessment strategy](#section-3)
+- [4. How to solve a coding problem in a live interview](#section-4)
+- [5. Behavioral interviews: use STAR and be specific](#section-5)
+- [6. Debugging, code reading and practical engineering](#section-6)
+- [7. Using AI tools responsibly while preparing](#section-7)
+- [8. Resume, GitHub and project portfolio](#section-8)
+- [9. Core Computer Science subjects for entry-level interviews](#section-9)
+- [10. DSA interview handbook: from recognition to proof](#section-10)
+- [11. Python interview preparation](#section-11)
+- [12. OOP and low-level design (LLD)](#section-12)
+- [13. DBMS and practical SQL](#section-13)
+- [14. Operating systems and computer networks](#section-14)
+- [15. Backend software engineering roadmap](#section-15)
+- [16. High-level system design (HLD)](#section-16)
+- [17. Practical engineering, security and testing interview drills](#section-17)
+- [18. Specialisation interview practice bank](#section-18)
+- [19. Mock interviews, revision paths and readiness rubric](#section-19)
+- [20. A realistic 30-day interview preparation sprint](#section-20)
+- [21. Study habits that improve preparation quality](#section-21)
+- [22. Cloud, DevOps, Platform Engineering and SRE](#section-22)
+- [23. AI Engineer / Generative AI Application Engineer](#section-23)
+- [24. Machine Learning Engineer](#section-24)
+- [25. Choosing a primary career track](#section-25)
+- [26. Job search and application strategy](#section-26)
+- [27. Revision: speak, write and demonstrate](#section-27)
+- [28. Common preparation mistakes to avoid](#section-28)
+- [29. Recommended learning resources](#section-29)
+- [30. Final action checklist](#section-30)
+
+**Quick start:** [DSA pattern cheat sheet](pattern_cheatsheet_guide.md) · [technical practice](#section-10) · [backend](#section-15) · [mock and readiness plans](#section-19).
 
 ## How to use this guide
 
@@ -20,6 +55,8 @@ For a final-year CSE student, a sensible order is:
 A useful starting direction when you already have Python/backend project experience is **Backend Development + AI application engineering**, with cloud and DevOps skills as a supporting layer. This is a recommendation to investigate, not a guarantee that these roles are easier to get. Choose based on the actual work you enjoy, your current evidence of skill and the jobs available to you.
 
 ---
+
+<a id="section-1"></a>
 
 ## 1. What a technical hiring process can look like
 
@@ -48,13 +85,15 @@ There is no fixed sequence. A company may use only two stages or several. An int
 
 ---
 
+<a id="section-2"></a>
+
 ## 2. Amazon preparation: distinguish the exact role
 
 Amazon has multiple job families and hiring processes. Do not treat an **SDE Intern**, **Programmer Analyst Intern**, **Support Engineer**, **Data Engineer** or other job title as interchangeable.
 
 ### 2.1 Programmer Analyst Intern – India
 
-The Amazon **Programmer Analyst Intern – 2027** listing currently indexed at the time of this review describes work involving applications and internal tools, service integrations, migrations, troubleshooting, automation and collaboration with business and technical teams. Its listed requirements include:
+The Amazon **Programmer Analyst Intern – 2027** listing reviewed on 25 November 2026 (not accessible during the 16 December revision) described work involving applications and internal tools, service integrations, migrations, troubleshooting, automation and collaboration with business and technical teams. The previously recorded requirements included:
 
 - Computer Science or a related degree, with emphasis on data structures, algorithms, problem-solving and coding.
 - Ability to write clean code for basic data-structure and algorithm problems in at least one programming or scripting language.
@@ -63,7 +102,7 @@ The Amazon **Programmer Analyst Intern – 2027** listing currently indexed at t
 - Awareness of software-engineering practices such as testing, version control, documentation, build, deployment and operations.
 - Preferred exposure to web services, schedulers, workflows, state machines, multithreading, networking protocols and AWS services such as S3, DynamoDB and EC2.
 
-The listing names Java as preferred while also mentioning other programming and scripting languages. Follow the language requirements in the exact requisition and assessment invitation; do not switch languages at the last minute just because a candidate online recommended it.
+The previously reviewed listing named Java as preferred while also mentioning other programming and scripting languages. Follow the language requirements in the exact requisition and assessment invitation; do not switch languages at the last minute just because a candidate online recommended it.
 
 **Practical preparation for this role:**
 
@@ -116,6 +155,8 @@ For each story, know the context, your responsibility, the options you considere
 - [Amazon Leadership Principles](https://www.amazon.jobs/content/en/our-workplace/leadership-principles)
 
 ---
+
+<a id="section-3"></a>
 
 ## 3. Online assessment strategy
 
@@ -179,6 +220,8 @@ Complete at least a few full timed mocks before an important assessment. Three m
 
 ---
 
+<a id="section-4"></a>
+
 ## 4. How to solve a coding problem in a live interview
 
 Use this process as a flexible checklist, not a script that you must recite word for word.
@@ -205,6 +248,8 @@ A simple explanation could be:
 Explain your reasoning at useful decision points. Do not narrate every keystroke or keep talking without structure. A correct solution is important; communication helps the interviewer understand your reasoning, assumptions and ability to collaborate. If you are stuck, explain what you have ruled out and what you would try next. Do not claim that communication automatically compensates for incorrect code.
 
 ---
+
+<a id="section-5"></a>
 
 ## 5. Behavioral interviews: use STAR and be specific
 
@@ -247,6 +292,8 @@ If a project was a team effort, say so. Explain exactly which parts you implemen
 
 ---
 
+<a id="section-6"></a>
+
 ## 6. Debugging, code reading and practical engineering
 
 Some interviews test debugging or code comprehension rather than asking for a brand-new algorithm. These skills also matter in day-to-day software work.
@@ -274,6 +321,8 @@ Revise practical topics such as:
 - Basic build, deployment and rollback concepts.
 
 ---
+
+<a id="section-7"></a>
 
 ## 7. Using AI tools responsibly while preparing
 
@@ -306,6 +355,8 @@ Policies differ by company, role and round. Some take-home assignments permit sp
 > Here is my solution to a problem and my explanation. Do not rewrite the code. Identify the weakest part of my reasoning, ask me one question that tests whether I understand it, and suggest three edge cases that could expose a bug.
 
 ---
+
+<a id="section-8"></a>
 
 ## 8. Resume, GitHub and project portfolio
 
@@ -371,6 +422,8 @@ Use your actual work, such as a college project, hackathon project or personal a
 
 ---
 
+<a id="section-9"></a>
+
 ## 9. Core Computer Science subjects for entry-level interviews
 
 DSA is important, but it is not the whole software-engineering interview. Prioritise the subjects requested by your target job description.
@@ -400,7 +453,625 @@ This is a starting order, not a universal ranking. If the job description focuse
 
 ---
 
-## 10. A realistic 30-day interview preparation sprint
+---
+
+<a id="section-10"></a>
+
+## 10. DSA interview handbook: from recognition to proof
+
+Use [the pattern cheat sheet](pattern_cheatsheet_guide.md) as the primary pattern index. It contains conditions, complexity estimates, examples, and links to topic folders. Do not treat pattern names as answers: derive the state, invariant, or exchange argument for the particular problem.
+
+### 10.1 Repository study order and evidence
+
+| Topic | Where to study | Evidence of readiness |
+|---|---|---|
+| Arrays, strings and hashing | [Arrays](../01_foundations/02_arrays/), [Strings](../01_foundations/03_strings/), [Hashing](../01_foundations/04_hashing/) | Explain complement lookup, frequency counting, prefix/suffix and in-place trade-offs; solve an unseen problem without hints. |
+| Sorting and search | [Sorting](../02_core_problem_solving_patterns/01_sorting/), [Binary search](../02_core_problem_solving_patterns/05_binary_search/) | Derive a monotonic predicate, prove the boundary updates and explain sort stability. |
+| Windows and pointers | [Two pointers](../02_core_problem_solving_patterns/02_two_pointers/), [Sliding window](../02_core_problem_solving_patterns/03_sliding_window/), [Prefix/difference](../02_core_problem_solving_patterns/04_prefix_sum_difference_array/) | Distinguish monotonic window validity from exact-sum prefix counting, including negative inputs. |
+| Linear structures | [Linked lists](../03_data_structures/01_linked_list/), [Stacks](../03_data_structures/02_stack_monotonic_stack/), [Queues](../03_data_structures/03_queue_deque/) | Explain pointer invariants, amortised stack pops and deque index eviction. |
+| Trees and priority queues | [Trees/BST](../03_data_structures/04_binary_tree_bst/), [Heap](../03_data_structures/05_heap_priority_queue/), [Trie](../04_advanced_problem_solving_patterns/03_trie/) | Derive a bottom-up tree recurrence, handle duplicate BST rules, choose heap vs quickselect. |
+| Search and optimisation | [Backtracking](../04_advanced_problem_solving_patterns/01_backtracking/), [Greedy/intervals](../04_advanced_problem_solving_patterns/04_greedy_intervals/), [Bit manipulation](../04_advanced_problem_solving_patterns/02_bit_manipulation/) | Explain pruning safety, greedy proof and why a bitmask state is sufficient. |
+| Graphs | [Graphs](../04_advanced_problem_solving_patterns/05_graphs/) | Choose BFS, Dijkstra, Bellman–Ford, DSU, topo sort or MST according to the graph and objective. |
+| Dynamic programming | [DP](../04_advanced_problem_solving_patterns/06_dynamic_programming/) | Define states in words, derive transitions, base cases, dependency order and space optimisation. |
+| Advanced patterns | [Advanced DSA](../05_advanced_interview_preparation/01_advanced_dsa/), [Math](../05_advanced_interview_preparation/02_math_and_number_theory/), [Design problems](../05_advanced_interview_preparation/03_design_problems/) | Explain which range-query structure, number-theory identity or data-structure composition fits the operation mix. |
+
+### 10.2 Unseen problem-solving decision process
+
+1. Identify the output: existence, count, construction, optimum, ordering or query.
+2. Translate the statement into mathematical objects; a city may be a graph, a schedule an interval set, a changing configuration a state.
+3. Derive the brute force and identify repeated work or a search-space property.
+4. Compare at least two plausible techniques when uncertain. Reject those whose preconditions fail.
+5. Define the invariant or state and demonstrate the transition on a small example.
+6. Estimate time and memory, including graph states, sorting, copying, recursion and output size.
+7. Implement, test, explain and handle follow-ups. If the optimal solution is not apparent, a correct baseline is still useful discussion.
+
+| Signal | Candidate | Critical distinction |
+|---|---|---|
+| Contiguous sequence | Window, prefix sums, Kadane | Is validity monotonic? Are negative values allowed? Are we counting or optimising? |
+| Ordered data or feasible threshold | Binary search | Can the predicate change truth value only once? |
+| Top-k | Heap, quickselect, sort | Streaming vs static input; sorted output vs rank only. |
+| Fewest steps | BFS | Are transitions equally costly? If not, choose by weight type. |
+| Repeated decisions | DP, greedy, backtracking | Can states be merged? Is a local choice provably safe? Are all solutions required? |
+| Range operations | Prefix, difference, Fenwick, segment tree | Static queries vs updates; operation properties and frequency. |
+
+### 10.3 Correctness arguments
+
+| Technique | What to prove | Example interview explanation |
+|---|---|---|
+| Two pointers | Every discarded candidate cannot improve or satisfy the answer | In sorted two-sum, if the current sum is too small, no pair using that left value and a smaller right value can reach the target. |
+| Sliding window | The boundary moves preserve a valid or minimal window | For nonnegative values, shrinking a sum window cannot increase its sum; each pointer advances at most n times. |
+| Binary search | The answer remains in the maintained interval | For first true on [lo, hi], preserve a feasible upper boundary and discard only a proven infeasible prefix. |
+| Monotonic stack | Removed elements cannot answer a future relevant query | Each index is pushed and popped at most once; explain why the monotonic ordering discards dominated candidates. |
+| BFS | First discovery gives shortest unit-weight distance | Queue processes vertices in nondecreasing distance order. |
+| Dijkstra | A settled minimum-distance vertex cannot later be improved | Nonnegative edge weights prevent a longer unsettled route from reaching it more cheaply. |
+| Greedy | Exchange argument, staying-ahead or cut property | An earliest-ending compatible interval leaves at least as much space for later intervals as any other first choice. |
+| DP | Induction on states or dependency order | Prove the recurrence covers all valid choices and uses optimal subproblem solutions. |
+| Backtracking | Exhaustive search over legal choices without missing or duplicating answers | Prune only when no completion of the current prefix can be valid. |
+
+### 10.4 Complexity and Python implementation review
+
+- List slicing and copying cost time and memory proportional to the number of copied elements; recursive slicing can change complexity.
+- Python list append is amortised O(1); front insertion/removal is O(n). Use deque for FIFO operations.
+- Dictionary/set lookups are expected O(1), not guaranteed worst-case constant time. Sorting is O(n log n) worst case in CPython; sorted data can be faster.
+- Heap construction via heapify is O(n); repeated insertion is O(n log n). A heap does not support arbitrary key lookup/removal in O(log n) without additional indexing.
+- Distinguish recursion depth from total recursion work; iterative DFS may be safer for deep trees.
+- State-space graph complexity depends on reachable states and transitions, not just positions. A grid with a key mask can have O(rows × cols × 2^k) states.
+- DP memory may include the table, recursion stack, cached objects and parent reconstruction. Outputting every subset requires exponential output even with optimal enumeration.
+- Do not blindly raise the recursion limit, assume integer arithmetic is constant for huge integers, or copy a template that does not match the problem.
+
+### 10.5 Coding practice and follow-up bank
+
+These are suggested LeetCode IDs, not copied statements or predictions of interview questions. Choose unseen problems; if a listed problem is familiar, substitute another with the same underlying pattern.
+
+| Practice set | Examples | Follow-up to answer |
+|---|---|---|
+| Hashing and arrays | 1, 49, 128, 238, 560 | What if memory is limited or the array is sorted? |
+| Windows | 3, 76, 209, 992, 239 | What changes when negative numbers are present or the window size varies? |
+| Binary search | 34, 33, 875, 1011, 410 | Can you establish a tight feasible range and monotonic predicate? |
+| Stack/linked list | 739, 84, 141, 92, 25 | Can the algorithm work in place? What is amortised work? |
+| Trees/heaps | 98, 236, 124, 215, 295 | How would duplicates, a skewed tree or a stream change the answer? |
+| Graphs | 200, 207, 994, 743, 787, 1584 | How do weights, cycles, disconnected components or edge limits alter the algorithm? |
+| Backtracking/trie | 39, 46, 51, 212 | Which pruning rule is safe and how do you avoid duplicates? |
+| DP | 198, 322, 300, 416, 72, 309, 312 | Reconstruct an optimal answer; then reduce space if possible. |
+| Advanced | 862, 315, 1192, 1755, 1483, 847 | Derive the state/structure, then compare against a simpler method. |
+| Data-structure design | 146, 380, 460, 981 | Explain average vs amortised complexity, invariants and edge cases. |
+
+A strong practice session: 5 minutes read/clarify, 10–15 minutes reason, 15–20 minutes code, 5–10 minutes test and review. Adjust these to the problem and interview format. Keep a log with problem, pattern, missed clue, failed approach, correction and next review date.
+
+<a id="section-11"></a>
+
+## 11. Python interview preparation
+
+Python interviews test both language knowledge and practical reasoning. Use [Python documentation](https://docs.python.org/3/) for exact version behaviour. Pick the interpreter/version specified by the employer.
+
+| Topic | Essential concepts | Practice task / question |
+|---|---|---|
+| Object model | Names bind to objects; identity vs equality; mutability; aliases | Explain why changing a shared list through one reference affects the other. |
+| Collections | list, tuple, dict, set, deque, Counter, defaultdict | Choose structures for frequency counts, FIFO work, membership and ordered output. |
+| Functions | Scope, LEGB, closures, positional/keyword arguments, default arguments | Fix a function with a mutable default; explain a late-bound closure. |
+| Iteration | Iterable vs iterator, yield, generators, lazy evaluation | Implement a generator reading chunks and explain memory use. |
+| OOP | Class vs instance attributes, inheritance, composition, MRO, properties | Implement a class with independent instance state; explain method resolution in multiple inheritance. |
+| Exceptions | try/except/else/finally, raise, exception chaining | Handle expected errors without hiding unexpected bugs. |
+| Resource management | with, context managers, enter/exit protocol | Write a context manager that releases a resource even when an exception occurs. |
+| Copying | Assignment, shallow/deep copy, nested objects | Predict the result of modifying nested lists after each copy method. |
+| Hashing | Hash/equality contract, hashable keys, collision concept | Why is a tuple containing a list not a valid dict key? |
+| Memory | Reference counting in CPython, cyclic GC, object lifetime | Explain why deleting a variable does not necessarily destroy its object. |
+| Concurrency | Threads, processes, async tasks, shared state | Choose a model for I/O-bound requests vs CPU-bound numerical work. |
+| GIL | Conventional GIL-enabled CPython vs free-threaded builds | Explain why GIL does not make all shared-state logic thread-safe; qualify version/build differences. |
+| Testing and tooling | unittest/pytest, fixtures, mocks, typing, virtual environments | Test normal, boundary and exceptional paths; mock an external HTTP dependency. |
+| Performance | Profiling, allocation, amortised complexity | Measure a suspected hotspot before optimising; avoid timing only tiny examples. |
+
+### 11.1 Representative questions with answer cues
+
+| Question | Answer should include |
+|---|---|
+| Is Python pass-by-reference? | Object sharing / assignment semantics; mutation vs rebinding; no caller-variable rebinding. |
+| Why is using a list as a default argument dangerous? | The default is evaluated once at definition; create a fresh list when an argument is None. |
+| Is a tuple always hashable? | All its elements must be hashable. |
+| What does is compare? | Object identity; use == for value equality, is for None. |
+| What is the difference between sorted and list.sort? | New list vs in-place; sort returns None; key and stability. |
+| How does a generator differ from a list comprehension? | Lazy iteration, suspended state, memory and one-pass consumption. |
+| Can a dict key change? | Hash/equality must remain stable while used as a key. |
+| How do decorators work? | A callable wraps or transforms another callable; preserve metadata with functools.wraps when appropriate. |
+| What is a closure? | Function captures free variables; binding timing matters. |
+| What does super() do? | Delegates according to method resolution order, not simply a named parent. |
+| What is duck typing? | Behaviour/protocol matters more than nominal type for many Python operations. |
+| What is async/await? | Cooperative scheduling; awaiting I/O lets other tasks run; blocking calls block the event loop. |
+| Thread vs process? | Shared memory vs isolation, overhead, IPC, GIL/build considerations and workload type. |
+| What is a race condition? | Outcome depends on timing of interleavings; use appropriate synchronisation or avoid shared mutation. |
+| What is a context manager? | Setup/cleanup protocol; handles exceptions and resource lifetime. |
+| Why use type hints? | Communication and static checks; usually not runtime enforcement by themselves. |
+
+Practice without autocomplete: implement a frequency map, LRU cache, iterator, decorator, context manager, bounded concurrent I/O worker and small tested API. Explain the invariants and failure cases, not just syntax.
+
+<a id="section-12"></a>
+
+## 12. OOP and low-level design (LLD)
+
+### 12.1 Design fundamentals
+
+| Concept | Explain | Practical check |
+|---|---|---|
+| Encapsulation | Protect invariants through clear interfaces | Prevent invalid account or inventory state transitions. |
+| Abstraction | Expose behaviour while hiding implementation details | Design a storage interface with interchangeable implementations. |
+| Inheritance vs composition | Is-a vs has-a; prefer composition when behaviours vary independently | Add payment providers without a large inheritance hierarchy. |
+| Polymorphism | Substitute implementations behind a contract | Replace a notifier with email or in-app delivery without changing business logic. |
+| SOLID | Single responsibility, extension, substitutability, focused interfaces, dependency inversion | Show a concrete violation and a modest refactor, not just definitions. |
+| Cohesion and coupling | Related responsibilities together, limited dependencies | Separate domain logic from HTTP handlers and persistence. |
+| UML | Class relationships, multiplicities, sequence flows | Draw classes and one request flow; explain ownership/lifetime. |
+
+### 12.2 Design patterns to recognise
+
+| Pattern | When useful | Trap |
+|---|---|---|
+| Strategy | Interchangeable algorithm or policy | Overengineering a single conditional. |
+| Factory | Centralise construction of varying implementations | Hiding too much configuration or creating global state. |
+| Adapter | Convert an external interface to an expected one | Leaking provider-specific details into domain logic. |
+| Observer | Notify interested consumers of state changes | Uncontrolled callbacks, failure propagation, ordering assumptions. |
+| State | Behaviour varies with explicit lifecycle state | Allowing invalid transitions. |
+| Decorator | Add behaviour around an existing object | Confusing wrapper ordering and side effects. |
+| Command | Represent a request as an object | Assuming every command is safe to retry or undo. |
+| Repository | Separate persistence access from domain logic | Leaking database concerns or adding needless abstraction. |
+| Dependency injection | Supply collaborators explicitly | Treating a framework as necessary for all dependency injection. |
+| Singleton | Single instance within a defined scope when justified | Global mutable state, poor testability, distributed uniqueness assumptions. |
+
+### 12.3 LLD interview workflow
+
+Clarify use cases and constraints → identify entities and value objects → define interfaces, responsibilities and relationships → model state transitions → write a key method → test edge cases → discuss extension points and concurrency. A class diagram alone is not a complete design.
+
+**Worked design sketch: membership marketplace.** Entities: Gym, Plan, Customer, Subscription, PaymentAttempt. A Subscription has a state such as pending, active, expired or cancelled. A SubscriptionService validates plan availability and ownership; a PaymentGateway interface isolates the provider. Store payment attempt identifiers with unique constraints, validate signed provider notifications, and activate only after confirmed payment. Test duplicate notifications, failure, expired plans, unauthorised access and simultaneous requests. Do not assume every payment flow requires microservices.
+
+| Practice problem | Focus |
+|---|---|
+| Parking lot | Allocation policy, occupancy, concurrency, fee calculation |
+| Library system | Book vs physical copy, reservation, due dates, status |
+| Elevator controller | Requests, state and scheduling policy; a software-design exercise, not a real control system specification |
+| Expense splitting | Value objects, rounding, ledger and settlement invariants |
+| Notification service | Strategy, retry policy, preferences and deduplication |
+| Booking service | Capacity, time boundaries, idempotency and locking |
+| Inventory/order system | State transitions, stock consistency, cancellation |
+| Cache | Eviction policy, API contract, capacity and thread safety |
+
+<a id="section-13"></a>
+
+## 13. DBMS and practical SQL
+
+### 13.1 Interview concepts and trade-offs
+
+| Topic | What a strong answer explains |
+|---|---|
+| Keys and constraints | Primary, candidate, alternate, composite, foreign and unique keys; referential integrity and null behaviour by DBMS. |
+| Normalisation | Functional dependencies; 1NF/2NF/3NF/BCNF; update anomalies; deliberate denormalisation only with consistency strategy. |
+| Joins | Inner vs outer joins, duplicate matches, nulls, placement of predicates in ON vs WHERE. |
+| Aggregation | GROUP BY, HAVING, COUNT(*) vs COUNT(column), distinct counting. |
+| Indexes | B-tree access, composite key order, selectivity, write/storage cost; query planner decides. |
+| Transactions | Atomicity, consistency, isolation and durability; rollback and business invariants. |
+| Isolation | Dirty reads, nonrepeatable reads, phantoms, write skew/lost updates; implementation-specific behaviour. |
+| Locking and MVCC | Row locks, snapshots, deadlocks, optimistic version checks and retries. |
+| Query performance | EXPLAIN, execution plans, cardinality, scans, joins, sorting, avoiding unnecessary N+1 queries. |
+| Storage and recovery | WAL, backups, point-in-time recovery, replication, testing restores. |
+| SQL vs NoSQL | Choose based on relationships, access patterns, consistency, operational needs; avoid false absolutes. |
+
+### 13.2 SQL exercise schema
+
+Use a local PostgreSQL database or another SQL engine with appropriate syntax adjustments. Define employees(id, name, department_id, salary, manager_id), departments(id, name), customers(id, name), orders(id, customer_id, amount, status, created_at), and order_items(order_id, product_id, quantity, unit_price). Add primary/foreign keys and a small fixture with NULLs, duplicates in non-key columns, ties and customers without orders. All examples assume identifiers and types are defined appropriately.
+
+| Exercise | Expected technique / edge case |
+|---|---|
+| Customers with no orders | NOT EXISTS or anti-join; beware NOT IN with NULL. |
+| Total completed order amount by customer | GROUP BY, filter status; decide whether zero-order customers should appear. |
+| Departments with more than five employees | GROUP BY + HAVING; count rows. |
+| Highest salary per department | MAX or window ranking; handle ties and nulls. |
+| Second distinct salary per department | DENSE_RANK; decide how absent ranks are represented. |
+| Top three employees per department | ROW_NUMBER for exactly three; RANK/DENSE_RANK for tie policy. |
+| Employees earning more than manager | Self join; handle absent manager. |
+| Monthly completed sales | DATE_TRUNC in PostgreSQL; define timezone/month boundary. |
+| Running total of order amounts | SUM OVER with deterministic ordering and ROWS frame. |
+| Compare each month with prior month | LAG on a monthly series; missing months may need a calendar table. |
+| Latest order for each customer | ROW_NUMBER with stable tie-breaker, or PostgreSQL DISTINCT ON. |
+| Detect duplicate names | GROUP BY and HAVING COUNT(*) > 1; consider normalisation/case. |
+| Orders above customer average | Window AVG or grouped join/correlated subquery. |
+| Average basket size | Aggregate item quantities by order then average across orders; avoid fanout. |
+| Repeat customers in a time period | Count qualifying orders per customer; use half-open time range. |
+| Update inventory and create order atomically | Transaction + conditional stock update/locking and rollback. |
+| Paginate large orders | Compare OFFSET with keyset pagination using stable sort keys. |
+| Choose index for customer + time queries | Compare composite index with query filters/order; inspect EXPLAIN. |
+
+**Worked examples (PostgreSQL):**
+
+~~~sql
+-- Second distinct non-null salary per department; ties preserved.
+WITH ranked AS (
+    SELECT id, department_id, salary,
+           DENSE_RANK() OVER (
+               PARTITION BY department_id ORDER BY salary DESC
+           ) AS salary_rank
+    FROM employees
+    WHERE salary IS NOT NULL
+)
+SELECT id, department_id, salary
+FROM ranked
+WHERE salary_rank = 2;
+
+-- All customers without any order.
+SELECT c.id, c.name
+FROM customers c
+WHERE NOT EXISTS (
+    SELECT 1 FROM orders o WHERE o.customer_id = c.id
+);
+
+-- Running completed-order total; stable ordering for timestamp ties.
+SELECT id, customer_id, created_at, amount,
+       SUM(amount) OVER (
+           PARTITION BY customer_id
+           ORDER BY created_at, id
+           ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW
+       ) AS running_total
+FROM orders
+WHERE status = 'COMPLETED';
+~~~
+
+### 13.3 Common follow-up questions
+
+Why can an index make writes slower? When does a left join accidentally become an inner join? Why does isolation not eliminate every application race at every level? How would you prevent two requests from booking the same final slot? How do you recover after a transaction deadlock? What is the difference between a database backup and a replica? Explain each using a small example and verify behaviour in your selected DBMS.
+
+<a id="section-14"></a>
+
+## 14. Operating systems and computer networks
+
+### 14.1 OS interview bank
+
+| Question | Key reasoning |
+|---|---|
+| Process vs thread? | Address space, resource ownership, scheduling and communication. |
+| User mode vs kernel mode? | Privilege boundaries and system calls; not every library call is a syscall. |
+| Context switch? | Save/restore execution state; scheduling and cache/TLB effects. |
+| Scheduling policies? | FCFS, SJF/SRTF, round robin, priority; throughput, latency, fairness and starvation. |
+| Race condition vs deadlock? | Timing-dependent correctness vs cyclic waiting; distinct remedies. |
+| Mutex vs semaphore? | Ownership/exclusion vs permit counting/signalling; exact semantics depend on API. |
+| Deadlock conditions? | Mutual exclusion, hold-and-wait, no preemption, circular wait; prevention or detection/recovery. |
+| Paging vs segmentation? | Fixed-size pages vs logical variable-size regions; fragmentation trade-offs. |
+| Virtual memory vs physical RAM? | Translation, page tables, protection, demand paging. |
+| Page fault vs TLB miss? | Missing/invalid page mapping vs missing cached translation; not identical. |
+| FIFO, LRU and optimal replacement? | Compare page faults for a reference string; optimal is an offline benchmark. |
+| Internal vs external fragmentation? | Unused space within allocated blocks vs gaps among blocks. |
+| Stack vs heap memory? | Typical automatic storage/call frames vs dynamic allocation; language/runtime details vary. |
+| Interrupt vs polling? | Event-driven notification vs repeated checks; latency and overhead trade-offs. |
+| File descriptor? | Process handle for an open resource; lifetime and resource cleanup. |
+
+### 14.2 Networking interview bank
+
+| Question | Key reasoning |
+|---|---|
+| TCP vs UDP? | Reliable ordered byte stream vs datagrams; congestion, latency and application needs. |
+| What happens when opening a URL? | DNS, connection setup, TLS when HTTPS, HTTP request, response and rendering; caching/reuse can skip steps. |
+| DNS? | Name resolution, caching, TTL and records; it does not serve webpage content. |
+| IP vs MAC vs port? | Network addressing, local-link addressing and transport endpoint identification. |
+| HTTP vs HTTPS? | HTTPS protects HTTP in transit with TLS, authenticating the server under normal certificate validation. |
+| TCP handshake? | Establish connection and sequence state; explain why retries/timeouts matter. |
+| HTTP/1.1 vs HTTP/2 vs HTTP/3? | Reuse, multiplexing, transport differences (HTTP/3 over QUIC); do not equate protocol with automatic speed. |
+| GET vs POST vs PUT vs PATCH? | Semantics, safety, idempotency; server implementation must honour contracts. |
+| 401 vs 403 vs 404 vs 429 vs 503? | Authentication, permission, missing/hidden resource, rate limiting, unavailability. |
+| Reverse proxy vs load balancer? | Proxy on server side; distribution is one possible responsibility. |
+| NAT and subnetting? | Address translation and network prefix/routing boundaries; not encryption. |
+| REST vs WebSocket vs SSE? | Request/response resource style vs bidirectional connection vs server-to-client stream. |
+| TLS certificate validation? | Trust chain, hostname, validity; do not disable validation to fix production errors. |
+| Timeout vs retry? | Bound waiting; retry only appropriate failures and operations, with backoff/jitter. |
+| What causes slow API calls? | DNS, connection, TLS, network, queueing, backend execution, database, downstream services; measure by stage. |
+
+**Practice:** trace a local request using browser developer tools, inspect a process and its open ports, explain a producer/consumer concurrency example, and calculate page faults on a short reference string. Keep experiments on systems you are permitted to use.
+
+<a id="section-15"></a>
+
+## 15. Backend software engineering roadmap
+
+Backend is a complete career track, not merely a prerequisite for AI or DevOps. A Python repository can use FastAPI/Django as examples; Java/Spring, Node and other stacks have equivalent core concepts. Choose one stack and learn it well.
+
+| Area | Foundation | Interview-ready evidence |
+|---|---|---|
+| HTTP and API contracts | Methods, status codes, headers, validation, content types, pagination | Build documented resource endpoints, predictable errors, stable sort order and tests. |
+| Architecture | Controller/handler, service/domain logic, persistence, dependency boundaries | Trace a request and justify separation without excessive layers. |
+| Authentication | Password hashing using established libraries, sessions, tokens, expiry and revocation | Explain authentication flow and how credentials are stored; do not write custom crypto. |
+| Authorisation | RBAC, object-level permissions, least privilege | Demonstrate that one user cannot read or modify another user's resources. |
+| Database | Schema, transactions, indexing, migrations, connection pooling | Justify indexes with actual query plans and handle concurrent updates. |
+| ORM | Mapping, joins, lazy/eager fetching, N+1 queries | Inspect generated SQL and fix avoidable queries. |
+| Caching | Cache-aside, TTL, invalidation, stale data and stampedes | Measure repeated-read performance and define source of truth. |
+| Messaging | Work queues, pub/sub, retries, acknowledgements, deduplication | Process a background job safely despite repeated delivery. |
+| Concurrency | Threads, async I/O, worker pools, shared state | Bound concurrency; distinguish CPU work from blocking I/O. |
+| Reliability | Timeouts, bounded retries, idempotency, circuit breakers, graceful degradation | Show how a failing dependency affects the API and what clients see. |
+| Security | Input validation, parameterised queries, access control, CSRF/CORS, secrets | Add negative authorisation tests and safe logging; understand browser security boundaries. |
+| Deployment | Config, Docker, CI, reverse proxy, health checks | Reproduce a local or hosted deployment from instructions. |
+| Observability | Structured logs, request IDs, latency/error metrics and traces | Diagnose an example failure; avoid logging passwords or tokens. |
+
+### 15.1 Implementation case study: booking or gym membership API
+
+Start with a modular monolith and a relational database. Example resource contracts:
+
+| Method and route | Purpose | Important behaviour |
+|---|---|---|
+| GET /gyms | Discover available gyms | Validate filters; stable pagination; only permitted public records. |
+| GET /gyms/{id}/plans | List plans | Do not disclose private or inactive plans unless authorised. |
+| POST /subscriptions | Create subscription intent | Verify user, plan, price and availability on the server; use idempotency where appropriate. |
+| GET /subscriptions/{id} | Retrieve subscription | Object-level authorisation. |
+| POST /payments/webhook | Receive provider notification | Validate provider authenticity and expected amount/currency; deduplicate event IDs. |
+| POST /subscriptions/{id}/cancel | Request cancellation | Enforce allowed state transitions and cancellation policy. |
+
+Suggested data model: users, gyms, plans, subscriptions, payment_attempts, processed_events; add foreign keys, state validation, relevant uniqueness constraints and timestamps. Store price in integer minor units or an exact decimal type according to currency rules, never rely on client-provided totals or binary floating-point for money calculations.
+
+Payment or booking concurrency: use an atomic database transaction for related local changes, an idempotency key scoped to the caller and request, and a unique constraint where applicable. External calls cannot generally be included in one atomic local transaction; reconcile provider status, handle duplicate/out-of-order notifications and document recovery. Use provider test mode and fictitious data while learning.
+
+### 15.2 Backend question bank
+
+| Question | Expected answer direction |
+|---|---|
+| Sessions vs JWT? | State, validation, expiry, revocation, transport/storage and threat model. JWT is a token format, not encryption by default. |
+| OAuth vs authentication? | OAuth 2.0 is delegated authorisation; OpenID Connect adds an identity layer. |
+| Authentication vs authorisation? | Who the caller is vs what the caller may do. |
+| PUT vs PATCH? | Replacement vs partial modification by contract; PATCH is not automatically idempotent. |
+| What is idempotency? | Repeating an intended operation has the same intended effect; different response codes are possible. |
+| Offset vs keyset pagination? | Simplicity vs large-offset cost and changes during traversal; stable ordering. |
+| What causes N+1? | A query for parent records then a query per related object; solve with appropriate fetching. |
+| How do you choose a database index? | Workload, predicates, ordering, selectivity, write cost, query plan. |
+| Why use a queue? | Decouple latency and processing; accept delivery, ordering and failure trade-offs. |
+| At-least-once delivery? | Duplicates possible; idempotent consumer and deduplication. |
+| How do you handle a slow provider? | Deadline/timeout, appropriate bounded retries, backpressure, user-facing status and monitoring. |
+| How do you cache safely? | Identify read pattern, key, TTL, invalidation and permission scope. |
+| Monolith vs microservices? | Deployment and organisational needs vs distributed failure and consistency complexity. |
+| How do you prevent double booking? | Database-enforced invariant plus suitable transaction/locking or conditional write. |
+| How do you evolve an API? | Backward-compatible change, contract tests, version/deprecation policy. |
+| How do you deploy schema changes? | Compatible migrations, expand/contract when needed, rollback/recovery planning. |
+| What should logs contain? | Context, request correlation, error details without secrets/personal data. |
+| How do you test a webhook? | Valid signature, duplicate delivery, wrong amount, retry/out-of-order events and state invariants. |
+
+### 15.3 A six-week project-based backend track
+
+| Week | Deliverable |
+|---|---|
+| 1 | Language/framework, HTTP, REST and schema; initialise repository and documented local setup. |
+| 2 | Authentication, role/object permissions, validation, migrations and negative tests. |
+| 3 | Domain state machine, SQL indexes, transactions, pagination and concurrency tests. |
+| 4 | External service test integration, idempotency, background jobs and failure scenarios. |
+| 5 | Docker, CI, configuration, logs, health endpoints, security review. |
+| 6 | Documentation, architecture diagram, reproducible demo, performance baseline, mock project interview. |
+
+<a id="section-16"></a>
+
+## 16. High-level system design (HLD)
+
+### 16.1 Interview scope and workflow
+
+For graduate roles, practise explaining a small service and its failure modes. Advanced distributed design is useful for some positions, but do not assume every fresher interview requires it.
+
+1. Clarify functional requirements and excluded features.
+2. Clarify non-functional requirements: approximate scale, latency, availability, correctness, privacy and budget.
+3. Estimate reads/writes, storage and bandwidth only from declared assumptions. Keep units consistent.
+4. Define core APIs and data model.
+5. Sketch request/data flow and choose the simplest architecture meeting requirements.
+6. Identify bottlenecks, failure modes, consistency needs and security boundaries.
+7. Discuss alternatives, monitoring, testing and migration. Explain why extra components are needed.
+
+| Concept | Trade-off to explain |
+|---|---|
+| Vertical vs horizontal scaling | Simplicity vs capacity, redundancy, coordination and state distribution. |
+| Load balancing | Distribution and health checks; stateful sessions may need explicit design. |
+| Replication | Read scale and redundancy; lag, failover and consistency implications. |
+| Partitioning/sharding | Distribute data/load; key skew, cross-shard joins/transactions and resharding. |
+| Consistency | Linearizable vs eventual behaviour, read-your-writes and application invariants. |
+| CAP | During a network partition, a distributed system cannot guarantee both linearizable consistency and availability as defined by CAP. Not a blanket instruction to pick any two. |
+| Cache | Lower read latency/load vs invalidation, staleness, cache misses and hot keys. |
+| Queue/stream | Decouple work; delivery semantics, ordering scope, lag and replay. |
+| Rate limiting | Token bucket, leaky bucket, sliding/fixed windows; per-user vs global policy and distributed coordination. |
+| Availability | Define SLI/SLO, redundancy, recovery and dependency failures; avoid unsupported uptime claims. |
+| Data protection | Backups, tested restores, retention, least privilege and encryption. |
+| Observability | Latency percentiles, errors, traffic, saturation, traces and useful alerts. |
+
+### 16.2 Worked design: URL shortener
+
+Requirements: create a short code for a URL, resolve that code, optional expiry. Exclude analytics and accounts initially. Example APIs: POST /links, GET /{code}. Store a unique code, destination, created timestamp and optional expiry. Generate codes with sufficient entropy or encode an allocated ID, handle collisions with a unique constraint and retry, and define abuse controls. On lookup, validate expiry, return a redirect according to desired caching policy; a cache can reduce database reads at higher load. Explain whether deletion/expiry must propagate immediately and which redirect status makes sense.
+
+Example assumption for an estimate: 1 million creates/day and 10 million reads/day correspond to roughly 12 writes/s and 116 reads/s on average, before peak multipliers. At 200 bytes/record, raw new-record data is about 200 MB/day, excluding indexes, replication, backups and storage overhead. These are illustrative assumptions, not production measurements. A single relational service may be a sufficient first design; scale only after identifying a bottleneck.
+
+### 16.3 Design practice bank
+
+| System | Topics to discuss |
+|---|---|
+| URL shortener | Unique IDs, redirect cache, expiry and abuse controls |
+| Rate limiter | Key, window/bucket algorithm, distributed counters, fail-open/closed policy |
+| File upload | Object storage, metadata, validation, retry, access and size limits |
+| Notification service | Fanout, preferences, deduplication, retry and delivery status |
+| Booking service | Capacity, atomic state transitions, cancellation and expiration |
+| News feed | Push vs pull fanout, cursor pagination, ranking and privacy |
+| Chat application | Connection management, delivery state, ordering and offline sync |
+| Job scheduler | Queue, leases, retries, duplicate execution, recovery |
+| Search/autocomplete | Indexing, prefix retrieval, ranking, update latency |
+| Document Q&A | Ingestion, retrieval permissions, citations, evaluation, latency and cost |
+| Payment workflow | Idempotency, external reconciliation, auditable transitions; use a test environment |
+| Metrics pipeline | Aggregation, cardinality, retention, delayed/duplicate events |
+
+<a id="section-17"></a>
+
+## 17. Practical engineering, security and testing interview drills
+
+These drills complement the earlier debugging section. Work only in your own project or a permitted test environment.
+
+| Scenario | How to approach it |
+|---|---|
+| API returns 500 after deployment | Reproduce; inspect correlated logs, configuration and migration state; isolate change; test fix and rollback path. |
+| API becomes slow with larger data | Measure request latency and query timings; inspect query plan and N+1; verify before/after under comparable load. |
+| Test passes locally but fails in CI | Compare dependency versions, environment variables, filesystem/timezone assumptions and test isolation. |
+| Intermittent double subscription | Reproduce simultaneous requests; identify invariant and transaction boundary; add concurrency test and database constraint. |
+| User sees another user's record | Verify object-level access check for all paths; add cross-user negative tests and review other endpoints. |
+| Retry creates duplicate record | Define idempotency key semantics and uniqueness; test repeat/timeout cases. |
+| Memory usage grows | Profile allocations and object lifetimes; inspect unbounded caches/queues and resource cleanup. |
+| External service is unavailable | Set timeouts, classify retryable errors, apply bounded retries/backoff and define degraded response. |
+| Model output has invalid structure | Validate schema, handle failure explicitly, record a safe trace and add regression tests. |
+
+### 17.1 Testing and Git questions
+
+- Unit vs integration vs end-to-end test: what does each isolate, and what can each miss?
+- When should a test use a real database rather than a mock? How do you isolate fixture data?
+- What is a regression test? How would you turn a reproduced bug into one?
+- What is the difference between a mock, stub and fake? Why can overly mocked tests be misleading?
+- What should be tested for an API? Happy path, invalid input, permission errors, boundaries, dependency failure, concurrency and repeated requests.
+- Explain Git working tree, index and commit; compare git diff and git diff --staged.
+- Compare merge, rebase, revert and reset. Avoid rewriting shared history or discarding local changes without understanding the consequences.
+- Describe a CI pipeline with lint, tests, build, artifact and deployment steps.
+- Explain secret handling and how to respond if a credential is accidentally published: revoke/rotate, assess exposure, remove from future use, review history with the team.
+- Explain parameterised SQL and object-level authorisation; distinguish CORS from authentication and CSRF protection.
+
+### 17.2 Minimum practical readiness
+
+Demonstrate a repository that starts from a fresh setup, has automated tests with clear commands, handles invalid inputs predictably, enforces access control, uses safe configuration, and documents its limitations. A smaller functioning service with evidence is stronger than a large architecture diagram with no working implementation.
+
+<a id="section-18"></a>
+
+## 18. Specialisation interview practice bank
+
+The later Cloud, AI and ML roadmaps provide learning sequences. Use this compact bank for active recall and hands-on follow-ups, rather than attempting to memorise every technology. These questions are illustrative, not actual company questions.
+
+### 18.1 Cloud, DevOps and SRE
+
+| Question / task | Answer or demonstration |
+|---|---|
+| Image vs container vs volume? | Immutable image layers, running instance and persistent storage; demonstrate with a local container. |
+| Why use multi-stage builds? | Separate build/runtime dependencies; smaller image, reproducible pipeline. |
+| CI vs CD? | Integration checks vs delivery/deployment; define approval and rollback. |
+| Kubernetes Pod vs Deployment vs Service? | Workload unit, desired replica rollout and stable service access. |
+| Liveness vs readiness vs startup probes? | Restart decision, traffic eligibility and startup protection. |
+| Terraform state? | Mapping config to managed resources; secure remote state and locking as supported. |
+| IAM least privilege? | Restrict actions/resources, avoid permanent secrets, audit permissions. |
+| Public vs private subnet? | Route and exposure model; subnet names alone do not enforce security. |
+| Metrics vs logs vs traces? | Quantitative signals, events and end-to-end request path. |
+| SLI, SLO, SLA? | Measurement, target and agreement; distinguish them. |
+| How do you handle a failed release? | Health signals, rollback or forward fix, incident notes and prevention. |
+| Backup vs disaster recovery? | Copies vs tested restoration and recovery objectives. |
+| Scaling bottleneck? | Measure saturation and dependencies; adding replicas does not fix every problem. |
+| Cloud costs? | Inventory resources, check pricing, budget alerts, cleanup; demonstrate locally before paid deployment. |
+
+### 18.2 AI application engineering
+
+| Question / task | Answer or demonstration |
+|---|---|
+| What are tokens and context windows? | Units and limits depend on model; budget input/output and retrieval. |
+| Embeddings vs generation? | Vector representations for similarity vs generating outputs; not interchangeable. |
+| Why use hybrid search? | Lexical exact matches plus semantic similarity; test retrieval recall and precision. |
+| How to choose chunk size? | Document structure, query needs, overlap, evaluation; no universal size. |
+| What is reranking? | Reorder retrieved candidates using richer relevance scoring; cost/latency trade-off. |
+| How to evaluate RAG? | Separate retrieval metrics from answer correctness, grounding and abstention; fixed evaluation data. |
+| RAG vs fine-tuning? | External knowledge vs behaviour adaptation, with evaluation; can combine. |
+| Tool calling vs an ordinary API? | Model proposes structured calls; application validates and enforces access before execution. |
+| Prompt injection? | Untrusted inputs attempt to influence instructions; isolate trust boundaries, enforce permissions outside model, test adversarial inputs. |
+| Structured output validation? | Schema validation, explicit failure and bounded repair/retry; never blindly trust generated values. |
+| Multi-tenant retrieval? | Apply authorised tenant/document filters and validate access before generation. |
+| Agent termination? | Step/time budgets, clear goal state, bounded retries and approval for consequential actions. |
+| Latency and cost? | Measure token usage, retrieval, model and tool timings; optimise against quality targets. |
+| Regression evaluation? | Fixed examples, failure categories, comparable settings and documented results. |
+| When not to use AI? | Deterministic rules/queries, inappropriate risk, unreliable evidence or unnecessary cost. |
+
+### 18.3 Machine learning
+
+| Question / task | Answer or demonstration |
+|---|---|
+| Regression vs classification? | Continuous target vs category; choose objective and metric. |
+| Train/validation/test? | Fit, tune, final evaluation; avoid leakage and test-set tuning. |
+| Bias vs variance? | Underfitting vs sensitivity to training samples; use learning curves/validation. |
+| L1 vs L2? | Different penalties; L1 may induce sparsity, L2 shrinks coefficients. |
+| Precision vs recall? | False positive vs false negative trade-offs; choose threshold by task. |
+| ROC-AUC vs PR-AUC? | Different ranking summaries; PR useful with rare positives; depends on prevalence. |
+| Calibration? | Predicted probabilities vs observed frequencies, distinct from ranking performance. |
+| Gradient descent? | Iterative parameter updates; learning rate and convergence considerations. |
+| Cross-validation? | Repeated validation splits; use grouped/time-aware splits when data requires. |
+| Imbalanced data? | Appropriate metrics, sampling/weights within training folds, threshold selection. |
+| Data leakage? | Information unavailable at inference influences training/validation; split before fitting preprocessing. |
+| Bagging vs boosting? | Parallel variance reduction vs sequential error correction, with model-specific details. |
+| Attention? | Weighted interaction between representations; distinguish concept from a full architecture. |
+| Drift? | Input distribution change vs change in conditional relationship; investigate outcomes and data quality. |
+| Batch vs online inference? | Throughput, latency, freshness and operational costs. |
+| Reproducible experiment? | Data/code versions, config, seeds where applicable, metrics and environment. |
+
+<a id="section-19"></a>
+
+## 19. Mock interviews, revision paths and readiness rubric
+
+### 19.1 Choose a plan based on the actual deadline
+
+These are adjustable examples. Do not sacrifice sleep or skip other responsibilities to meet an arbitrary schedule.
+
+| Time available | Goal | Actions and evidence |
+|---|---|---|
+| 24 hours | Refresh, not learn new systems | Read role/invitation, review weak patterns and project notes, do one short practice, prepare logistics and sleep. |
+| 3 days | Targeted revision | Day 1 DSA and language; day 2 SQL/CS/project; day 3 mock, behavioral stories and gaps. |
+| 7 days | Interview-specific sprint | Two mixed DSA sessions, one SQL/CS day, one project/backend day, one LLD/design day if relevant, two mock/review blocks. |
+| 15 days | Close major weaknesses | Diagnose on day 1; use days 2–10 for weak topics and practical drills; days 11–15 for mocks and role-specific revision. |
+| 30 days | Structured revision | Follow the detailed 30-day sprint in the next section; adjust for existing ability. |
+| 60 days | Improve technical depth | First month foundations/weak topics, second month projects, mixed mocks, design and applications. |
+| 90 days | Broader preparation | Month 1 programming/DSA, month 2 CS/backend/projects, month 3 specialisation/mocks/application feedback. |
+| 180 days | Foundation plus specialisation | Start with language and DSA; progressively add CS, one complete project, selected specialisation, revision and applications. |
+
+If you have already solved many coding questions, skip familiar repetitions until a diagnostic shows they are necessary. Prefer unseen mixed problems, proof and follow-up practice, timed coding, SQL, project depth and communication.
+
+### 19.2 Mock interview formats
+
+| Mock | Illustrative timing | Evidence |
+|---|---|---|
+| DSA live | 45 min: 5 clarify, 10 approach, 20 code, 10 tests/follow-ups | Correctness, invariant, complexity and communication. |
+| OA | 70–90 min or actual invited duration | Independent solving, reliable submission, error log. |
+| SQL/CS | 45 min: 20 SQL, 25 fundamentals | Execute queries on a fixture; explain answers with examples. |
+| Backend/project | 45 min: 5 overview, 25 deep dive, 15 failure/trade-offs | Show actual code/tests; defend ownership and design. |
+| LLD/HLD | 45 min: requirements, model, core flow, trade-offs | Scope, APIs, state, correctness and failures. |
+| Behavioral | 30 min: 3–4 stories with follow-ups | Specific actions, outcomes, learning and concise delivery. |
+
+Rotate topics and include at least one fully unfamiliar task. Ask a peer or use a self-recorded mock; follow the actual company's rules during assessments.
+
+### 19.3 Readiness rubric
+
+Score each skill 0–5 based on recent evidence, not confidence alone: 0 = not studied; 1 = recognise terminology; 2 = solve/explain with substantial help; 3 = independently handle standard tasks; 4 = handle unfamiliar tasks and follow-ups; 5 = consistently demonstrate correct reasoning, implementation, testing and trade-offs across several mocks.
+
+| Category | Weight | Evidence for a strong score |
+|---|---:|---|
+| Unseen standard DSA | 20 | Solve several fresh mixed problems independently with correct tests. |
+| Advanced DSA and follow-ups | 10 | Adapt constraints, prove approach and explain alternatives. |
+| Programming language and OOP | 10 | Explain behaviour and implement/debug small tasks. |
+| DBMS/SQL | 10 | Execute joins, windows, aggregation and explain transactions/indexes. |
+| OS/networking | 10 | Explain mechanisms using concrete examples and trade-offs. |
+| Backend/software engineering | 10 | Implement/test a reliable API or role-equivalent practical task. |
+| Project deep-dive | 10 | Demonstrate actual code, design, bugs, evidence and limitations. |
+| Design | 10 | Complete a scoped LLD/HLD discussion with clear invariants. |
+| Behavioral | 5 | Give truthful stories and answer follow-ups. |
+| Timed mock | 5 | Complete realistic mocks; review and fix recurring mistakes. |
+
+Weighted score = sum(weight × rating / 5). Example: 4/5 on a 20-weight skill contributes 16. Use the resulting score to prioritise low-evidence, high-relevance skills, not to predict hiring or to decide whether you are allowed to apply. Reweight categories based on the exact job description; a pure ML, cloud or data role may need a different rubric.
+
+### 19.4 Error and progress tracker template
+
+| Date | Role/topic | Task or mock | Independent? | Failure category | Root cause | Correction | Re-test date |
+|---|---|---|---|---|---|---|---|
+| YYYY-MM-DD | DSA | Unseen graph question | Yes/No | State definition | Missing resource in state | Re-derive state and test | YYYY-MM-DD |
+
+Keep weekly notes: what you can now demonstrate, which failures repeat, and which next exercise will test the correction. Track applications separately using the existing job-search section.
+
+### 19.5 Behavioral and project follow-up prompts
+
+| Prompt | Evidence to prepare |
+|---|---|
+| Tell me about yourself | Short current background, strongest relevant skills, project evidence and role interest. |
+| Why this role? | Actual job responsibilities and a specific skill/project connection. |
+| Describe a difficult bug | Reproduction, hypothesis, fix, verification and prevention. |
+| Tell me about a disagreement | Different views, listening, decision, contribution and outcome. |
+| Tell me about a failure | Your responsibility, recovery and change in future behaviour. |
+| How did you handle a deadline? | Prioritisation, communication, realistic scope and trade-offs. |
+| What did you build independently? | Exact modules, commits, tests and architectural decisions. |
+| What would you improve? | A real limitation, prioritised next step and measurable verification. |
+| What if usage grew substantially? | Identify measured/likely bottlenecks; explain an incremental solution. |
+| Why this database/framework? | Requirements, alternatives and constraints, not popularity alone. |
+
+Prepare questions for the interviewer about team responsibilities, mentoring, code review, testing practices and what success in the role looks like. If discussing an offer, clarify role, compensation components, work location, joining terms and deadlines; ask a trusted adult or qualified professional for help reviewing unfamiliar contractual terms when appropriate.
+
+---
+
+<a id="section-20"></a>
+
+## 20. A realistic 30-day interview preparation sprint
 
 This is a revision sprint for someone who already knows basic programming. It is not a promise that a beginner will master every topic in 30 days.
 
@@ -427,7 +1098,9 @@ Record the topics asked, what went well, where you struggled and what you will r
 
 ---
 
-## 11. Study habits that improve preparation quality
+<a id="section-21"></a>
+
+## 21. Study habits that improve preparation quality
 
 1. **Consistency:** A manageable daily schedule is usually easier to sustain than irregular marathon sessions.
 2. **Active recall:** Close the solution and explain or re-implement it from memory.
@@ -456,7 +1129,9 @@ Adjust this around examinations, classes and deadlines. These hours are a planni
 
 ---
 
-## 12. Cloud, DevOps, Platform Engineering and SRE
+<a id="section-22"></a>
+
+## 22. Cloud, DevOps, Platform Engineering and SRE
 
 These roles focus on making software systems deployable, reliable, observable, secure and maintainable. Their responsibilities overlap, but the job titles are not interchangeable.
 
@@ -467,7 +1142,7 @@ These roles focus on making software systems deployable, reliable, observable, s
 
 Some organisations hire graduates into cloud, operations or platform roles; many DevOps and SRE openings expect prior software or operations experience. Do not assume that SRE is automatically an entry-level or easy-to-enter role. Read the required experience carefully.
 
-### 12.1 Skills roadmap
+### 22.1 Skills roadmap
 
 | Area | What to learn | Evidence you can demonstrate |
 |---|---|---|
@@ -485,7 +1160,7 @@ Some organisations hire graduates into cloud, operations or platform roles; many
 | Data stores | SQL, indexes, transactions, connection pools and caching basics | Explain database bottlenecks and when a cache may help. |
 | Reliability | Backups, recovery, health checks, timeouts, retries, rate limits and graceful degradation | Describe how your service behaves when a dependency fails. |
 
-### 12.2 Learn in the right order
+### 22.2 Learn in the right order
 
 1. Linux, Git and networking fundamentals.
 2. A working backend application and database.
@@ -498,7 +1173,7 @@ Some organisations hire graduates into cloud, operations or platform roles; many
 
 Do not begin by memorising every Kubernetes resource or cloud service. Understand what problem each tool solves and when a simpler solution is enough.
 
-### 12.3 Portfolio projects
+### 22.3 Portfolio projects
 
 Aim for one or two complete projects rather than several disconnected tutorials.
 
@@ -521,7 +1196,7 @@ Aim for one or two complete projects rather than several disconnected tutorials.
 
 A README with architecture, setup, test instructions, screenshots and measured results is more convincing than a list of tool names.
 
-### 12.4 Cloud cost and security warning
+### 22.4 Cloud cost and security warning
 
 A “free tier” does not mean every service or configuration is free forever. Pricing, credits, quotas and account plans change. Before deploying:
 
@@ -534,7 +1209,9 @@ A “free tier” does not mean every service or configuration is free forever. 
 
 ---
 
-## 13. AI Engineer / Generative AI Application Engineer
+<a id="section-23"></a>
+
+## 23. AI Engineer / Generative AI Application Engineer
 
 An AI application engineer typically builds software products using existing models and supporting infrastructure. Common work includes integrating model APIs, retrieval, tool use, evaluation, security, deployment and monitoring.
 
@@ -542,7 +1219,7 @@ Job titles vary: AI Engineer, Applied AI Engineer, GenAI Engineer, LLM Engineer 
 
 This role is different from a traditional ML Engineer, although small companies may combine both sets of responsibilities.
 
-### 13.1 Skills roadmap
+### 23.1 Skills roadmap
 
 | Area | What to learn | What you should be able to explain or build |
 |---|---|---|
@@ -560,7 +1237,7 @@ This role is different from a traditional ML Engineer, although small companies 
 | Model fundamentals | Tokens, context windows, embeddings, transformer/attention concepts, sampling and hallucination | Explain practical model limitations without pretending to train foundation models. |
 | Model adaptation | Prompting vs RAG vs fine-tuning; high-level LoRA/PEFT concepts | Choose a method based on the problem, data, evaluation, quality, latency and cost. |
 
-### 13.2 The most important engineering judgement
+### 23.2 The most important engineering judgement
 
 Know when to use:
 
@@ -571,7 +1248,7 @@ Know when to use:
 
 These methods can be combined. Choose based on measured quality, safety, latency, cost, maintainability and data constraints.
 
-### 13.3 AI application interview topics
+### 23.3 AI application interview topics
 
 Possible topics include:
 
@@ -587,7 +1264,7 @@ Possible topics include:
 - How would you protect one user's documents from another user?
 - How would you monitor quality after deployment?
 
-### 13.4 Portfolio projects
+### 23.4 Portfolio projects
 
 Build in increasing complexity. It is not necessary to complete all three before applying.
 
@@ -621,7 +1298,7 @@ Build in increasing complexity. It is not necessary to complete all three before
 
 Record only measurements you actually obtained. State the evaluation dataset, test conditions and limitations so another person can interpret the numbers.
 
-### 13.5 A realistic 12-week learning sequence
+### 23.5 A realistic 12-week learning sequence
 
 This sequence assumes you already know basic Python and backend programming. Ten focused hours per week is a planning assumption, not a guarantee of job readiness.
 
@@ -636,13 +1313,15 @@ This sequence assumes you already know basic Python and backend programming. Ten
 
 ---
 
-## 14. Machine Learning Engineer
+<a id="section-24"></a>
+
+## 24. Machine Learning Engineer
 
 An ML Engineer builds, evaluates and operates systems that use models trained on data. The work can include problem framing, data pipelines, feature engineering, training, evaluation, model serving, monitoring and retraining.
 
 This path generally requires more mathematics and model-training depth than an AI application role. Research Scientist roles often have deeper research requirements; requirements for ML Engineer and Applied Scientist roles vary significantly by employer and team.
 
-### 14.1 Skills roadmap
+### 24.1 Skills roadmap
 
 | Area | What to learn |
 |---|---|
@@ -660,7 +1339,7 @@ This path generally requires more mathematics and model-training depth than an A
 | Scale and infrastructure | GPU concepts, batching, memory, mixed precision and distributed training at an introductory level before going deeper. |
 | Responsible ML | Bias, fairness, privacy, explainability and appropriate use of data. |
 
-### 14.2 Evaluation concepts you must understand
+### 24.2 Evaluation concepts you must understand
 
 - A high accuracy score can hide poor performance on a minority class.
 - Precision and recall represent different error trade-offs.
@@ -671,7 +1350,7 @@ This path generally requires more mathematics and model-training depth than an A
 - Offline metrics do not guarantee production success.
 - Monitor changes in input data, predictions, outcomes and operational performance.
 
-### 14.3 Possible ML interview topics
+### 24.3 Possible ML interview topics
 
 - Explain bias and variance. How would you diagnose overfitting?
 - How do you select metrics for an imbalanced classification problem?
@@ -684,7 +1363,7 @@ This path generally requires more mathematics and model-training depth than an A
 - Why might a model perform well offline but poorly in production?
 - How would you design a data and model training pipeline?
 
-### 14.4 Portfolio projects
+### 24.4 Portfolio projects
 
 **Project 1 — End-to-end tabular ML**
 
@@ -713,7 +1392,7 @@ Implement selected algorithms with NumPy, such as linear/logistic regression, k-
 
 Explain the problem, data, baseline, experiments, validation method, mistakes, final result and next steps. A thoughtful analysis is more valuable than a leaderboard score without reproducible work.
 
-### 14.5 A six-month foundation plan
+### 24.5 A six-month foundation plan
 
 This is an introductory path for someone with basic Python and mathematics. It is not a guarantee of ML Engineer readiness in six months.
 
@@ -728,7 +1407,9 @@ This is an introductory path for someone with basic Python and mathematics. It i
 
 ---
 
-## 15. Choosing a primary career track
+<a id="section-25"></a>
+
+## 25. Choosing a primary career track
 
 The most important decision is choosing what to prioritise now. You can change direction later, but trying to prepare deeply for every path at once often leads to shallow knowledge.
 
@@ -766,11 +1447,13 @@ Do not apply solely because a title sounds attractive. Read the responsibilities
 
 ---
 
-## 16. Job search and application strategy
+<a id="section-26"></a>
+
+## 26. Job search and application strategy
 
 Preparation without applications gives you no feedback from the market. Apply to suitable roles while improving your skills.
 
-### 16.1 Build a target list
+### 26.1 Build a target list
 
 Create a simple tracker with:
 
@@ -786,7 +1469,7 @@ Create a simple tracker with:
 | Follow-up | Date and action, if appropriate. |
 | Learning notes | Skills or interview topics to improve. |
 
-### 16.2 Apply with relevance
+### 26.2 Apply with relevance
 
 - Apply through official company career pages where possible.
 - Tailor the top part of your resume to the role, but do not invent skills or experience.
@@ -795,7 +1478,7 @@ Create a simple tracker with:
 - Apply to a balanced range of internships, graduate roles and junior roles for which you meet the requirements.
 - Continue applying while waiting for results. Do not treat an interview invitation as a confirmed offer.
 
-### 16.3 Learn from outcomes
+### 26.3 Learn from outcomes
 
 If applications receive no responses, review role fit, eligibility, resume clarity and project relevance. If you reach assessments but struggle, improve coding practice. If you reach technical interviews but cannot explain fundamentals, focus on CS concepts and project depth. If you repeatedly fail behavioral rounds, practise clearer, more specific examples.
 
@@ -803,7 +1486,9 @@ Do not interpret one rejection as a final judgement on your ability. Look for pa
 
 ---
 
-## 17. Revision: speak, write and demonstrate
+<a id="section-27"></a>
+
+## 27. Revision: speak, write and demonstrate
 
 For every DSA problem you solve independently, practise explaining:
 
@@ -821,7 +1506,9 @@ For every project, practise a two-minute overview followed by a deeper technical
 
 ---
 
-## 18. Common preparation mistakes to avoid
+<a id="section-28"></a>
+
+## 28. Common preparation mistakes to avoid
 
 - Preparing only DSA and ignoring CS fundamentals.
 - Learning five frameworks without building a complete application.
@@ -839,7 +1526,9 @@ For every project, practise a two-minute overview followed by a deeper technical
 
 ---
 
-## 19. Recommended learning resources
+<a id="section-29"></a>
+
+## 29. Recommended learning resources
 
 Prefer official documentation for current behaviour and use structured courses for concepts. Tools and course versions can change, so check the current edition when you begin.
 
@@ -891,7 +1580,9 @@ Do not collect books instead of practising. Pick a resource that matches your cu
 
 ---
 
-## 20. Final action checklist
+<a id="section-30"></a>
+
+## 30. Final action checklist
 
 Use this as a living checklist. Do not mark a skill complete because you watched a video; mark it complete when you can explain or demonstrate it.
 
@@ -952,7 +1643,7 @@ For a final-year CSE student, a dependable foundation in programming, DSA, OOP, 
 
 ## Source and accuracy notes
 
-- Role-specific Amazon details in Section 2 were checked against the Amazon Programmer Analyst Intern – 2027 India listing available on **25 November 2026**. Job pages can change or expire; verify the exact requisition you applied to.
-- The SDE internship assessment description is taken from Amazon's university SDE assessment-preparation page. It is intentionally not presented as the assessment format for every Amazon internship.
+- Role-specific Amazon details in Section 2 were checked against the Amazon Programmer Analyst Intern – 2027 India listing available on **25 November 2026**. The listing could not be reopened on 16 December 2026; treat these details as historical and verify the exact requisition you applied to.
+- The SDE internship assessment description is taken from Amazon's university SDE assessment-preparation page. The official university SDE page was rechecked on 16 December 2026 and still described the approximate 90-minute internship format. It is intentionally not presented as the assessment format for every Amazon internship. The official Leadership Principles page was also reopened. Other external resources were not individually rechecked in this revision.
 - Technical learning resources are linked to their official documentation or course pages where possible. Course availability, versions, pricing, credits and cloud free-use conditions can change.
 - Interview durations, round counts, scoring rules and hiring outcomes are company- and role-specific. Where no official role-specific source is available, this guide deliberately avoids presenting candidate reports or common patterns as guarantees.
