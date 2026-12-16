@@ -459,6 +459,8 @@ This is a starting order, not a universal ranking. If the job description focuse
 
 ## 10. DSA interview handbook: from recognition to proof
 
+Companion references: [Python complexity](Python_Complexity_Reference.md), [testing standard](DSA_Testing_Standard.md), [practice tracker](PRACTICE_TRACKER.md).
+
 Use [the pattern cheat sheet](pattern_cheatsheet_guide.md) as the primary pattern index. It contains conditions, complexity estimates, examples, and links to topic folders. Do not treat pattern names as answers: derive the state, invariant, or exchange argument for the particular problem.
 
 ### 10.1 Repository study order and evidence
@@ -500,7 +502,7 @@ Use [the pattern cheat sheet](pattern_cheatsheet_guide.md) as the primary patter
 |---|---|---|
 | Two pointers | Every discarded candidate cannot improve or satisfy the answer | In sorted two-sum, if the current sum is too small, no pair using that left value and a smaller right value can reach the target. |
 | Sliding window | The boundary moves preserve a valid or minimal window | For nonnegative values, shrinking a sum window cannot increase its sum; each pointer advances at most n times. |
-| Binary search | The answer remains in the maintained interval | For first true on [lo, hi], preserve a feasible upper boundary and discard only a proven infeasible prefix. |
+| Binary search | The answer remains in the maintained interval | For first true on [lo, hi] with at least one feasible value, preserve a feasible upper boundary and discard only a proven infeasible prefix. Check feasibility first if not guaranteed. |
 | Monotonic stack | Removed elements cannot answer a future relevant query | Each index is pushed and popped at most once; explain why the monotonic ordering discards dominated candidates. |
 | BFS | First discovery gives shortest unit-weight distance | Queue processes vertices in nondecreasing distance order. |
 | Dijkstra | A settled minimum-distance vertex cannot later be improved | Nonnegative edge weights prevent a longer unsettled route from reaching it more cheaply. |
@@ -561,7 +563,35 @@ Python interviews test both language knowledge and practical reasoning. Use [Pyt
 | Testing and tooling | unittest/pytest, fixtures, mocks, typing, virtual environments | Test normal, boundary and exceptional paths; mock an external HTTP dependency. |
 | Performance | Profiling, allocation, amortised complexity | Measure a suspected hotspot before optimising; avoid timing only tiny examples. |
 
-### 11.1 Representative questions with answer cues
+### 11.1 Small Python behaviour drills
+
+~~~python
+def append_item(value, items=None):
+    if items is None:
+        items = []
+    items.append(value)
+    return items
+
+assert append_item(1) == [1]
+assert append_item(2) == [2]
+
+a = [[0], [1]]
+b = a.copy()
+b[0].append(9)
+assert a == [[0, 9], [1]]  # shallow copy shares nested objects
+
+def squares(limit):
+    for x in range(limit):
+        yield x * x
+
+g = squares(3)
+assert list(g) == [0, 1, 4]
+assert list(g) == []
+~~~
+
+Threading shares memory and may overlap I/O; conventional CPython's GIL usually limits parallel execution of Python bytecode for CPU-bound work. Multiprocessing uses separate processes and serialization/IPC overhead. Async tasks cooperate at suspension points and cannot make blocking operations nonblocking by syntax alone. Free-threaded CPython builds have different execution characteristics; never assume shared mutable state is safe. Reference: [threading](https://docs.python.org/3/library/threading.html), [asyncio](https://docs.python.org/3/library/asyncio.html).
+
+### 11.2 Representative questions with answer cues
 
 | Question | Answer should include |
 |---|---|
@@ -711,7 +741,48 @@ FROM orders
 WHERE status = 'COMPLETED';
 ~~~
 
-### 13.3 Common follow-up questions
+### 13.3 Reproducible SQL fixture and isolation
+
+Run in a disposable local database. Temporary tables disappear when the session closes; do not run destructive exercises against production.
+
+~~~sql
+CREATE TEMP TABLE departments (id int PRIMARY KEY, name text NOT NULL);
+CREATE TEMP TABLE employees (
+    id int PRIMARY KEY, name text NOT NULL,
+    department_id int REFERENCES departments(id),
+    salary numeric, manager_id int REFERENCES employees(id)
+);
+CREATE TEMP TABLE customers (id int PRIMARY KEY, name text NOT NULL);
+CREATE TEMP TABLE orders (
+    id int PRIMARY KEY, customer_id int REFERENCES customers(id),
+    amount numeric NOT NULL, status text NOT NULL, created_at timestamp NOT NULL
+);
+CREATE TEMP TABLE order_items (
+    order_id int REFERENCES orders(id), product_id int,
+    quantity int NOT NULL CHECK (quantity > 0), unit_price numeric NOT NULL,
+    PRIMARY KEY (order_id, product_id)
+);
+INSERT INTO departments VALUES (1,'Engineering'),(2,'Support');
+INSERT INTO employees VALUES (1,'A',1,100,NULL),(2,'B',1,80,1),
+ (3,'C',1,80,1),(4,'D',2,NULL,NULL),(5,'E',2,70,4);
+INSERT INTO customers VALUES (1,'Ada'),(2,'Ben'),(3,'Chen');
+INSERT INTO orders VALUES (1,1,20,'COMPLETED','2026-01-01'),
+ (2,1,30,'COMPLETED','2026-01-01'),(3,2,40,'PENDING','2026-01-02');
+INSERT INTO order_items VALUES (1,101,2,10),(2,102,1,30),(3,103,1,40);
+~~~
+
+Expected outputs for the three worked queries above (row order unspecified unless an outer ORDER BY is added): second distinct salary → employees 2 and 3, salary 80, department 1; no orders → customer 3; completed running totals → order 1 = 20 and order 2 = 50. The pending order is excluded. Compare these manually and run in your database before marking the exercise passed.
+
+| PostgreSQL isolation | Snapshot and guarantees | Interview caution |
+|---|---|---|
+| Read Uncommitted | Behaves as Read Committed | Do not assume dirty reads occur in PostgreSQL. |
+| Read Committed (default) | Statement-level snapshot; no dirty reads | Later statements may see newly committed changes. |
+| Repeatable Read | Transaction snapshot established at first non-control statement; no dirty/nonrepeatable/phantom reads in PostgreSQL | Serialization anomalies such as write skew can still occur; concurrent updates may fail. |
+| Serializable | Successful transactions behave consistently with a serial execution | Retry the whole transaction on serialization failure; external side effects still need care. |
+
+Reference: [PostgreSQL transaction isolation](https://www.postgresql.org/docs/current/transaction-iso.html). Other DBMS implementations differ.
+
+### 13.4 Common follow-up questions
 
 Why can an index make writes slower? When does a left join accidentally become an inner join? Why does isolation not eliminate every application race at every level? How would you prevent two requests from booking the same final slot? How do you recover after a transaction deadlock? What is the difference between a database backup and a replica? Explain each using a small example and verify behaviour in your selected DBMS.
 
@@ -865,13 +936,27 @@ For graduate roles, practise explaining a small service and its failure modes. A
 | Data protection | Backups, tested restores, retention, least privilege and encryption. |
 | Observability | Latency percentiles, errors, traffic, saturation, traces and useful alerts. |
 
-### 16.2 Worked design: URL shortener
+### 16.2 Basic architecture sketch
+
+~~~mermaid
+flowchart LR
+    C[Client] --> G[API / reverse proxy]
+    G --> S[Application service]
+    S --> D[(Relational database)]
+    S -. optional .-> K[(Cache)]
+    S -. async job .-> Q[Queue]
+    Q --> W[Worker]
+~~~
+
+Start with client, application and database. Add cache, queue or proxy only if requirements justify them. Define authentication, permission checks, timeouts, database transactions and monitoring explicitly.
+
+### 16.3 Worked design: URL shortener
 
 Requirements: create a short code for a URL, resolve that code, optional expiry. Exclude analytics and accounts initially. Example APIs: POST /links, GET /{code}. Store a unique code, destination, created timestamp and optional expiry. Generate codes with sufficient entropy or encode an allocated ID, handle collisions with a unique constraint and retry, and define abuse controls. On lookup, validate expiry, return a redirect according to desired caching policy; a cache can reduce database reads at higher load. Explain whether deletion/expiry must propagate immediately and which redirect status makes sense.
 
 Example assumption for an estimate: 1 million creates/day and 10 million reads/day correspond to roughly 12 writes/s and 116 reads/s on average, before peak multipliers. At 200 bytes/record, raw new-record data is about 200 MB/day, excluding indexes, replication, backups and storage overhead. These are illustrative assumptions, not production measurements. A single relational service may be a sufficient first design; scale only after identifying a bottleneck.
 
-### 16.3 Design practice bank
+### 16.4 Design practice bank
 
 | System | Topics to discuss |
 |---|---|
@@ -968,15 +1053,19 @@ The later Cloud, AI and ML roadmaps provide learning sequences. Use this compact
 | Regression evaluation? | Fixed examples, failure categories, comparable settings and documented results. |
 | When not to use AI? | Deterministic rules/queries, inappropriate risk, unreliable evidence or unnecessary cost. |
 
+### Retrieval and answer evaluation drill
+
+Given relevant document IDs {A,C} and ranked results [A,B,C], Precision@2 = 1/2, Recall@2 = 1/2, Recall@3 = 2/2, reciprocal rank = 1. MRR averages reciprocal rank across queries, using zero for queries with no relevant retrieved result under the evaluation cutoff. Define relevance, cutoff, duplicate handling and empty-ground-truth policy before evaluation. Separately check whether each answer claim is supported by authorised source evidence, whether the answer is correct, and whether the system abstains when evidence is missing. Report dataset size and limitations, not just aggregate scores.
+
 ### 18.3 Machine learning
 
 | Question / task | Answer or demonstration |
 |---|---|
 | Regression vs classification? | Continuous target vs category; choose objective and metric. |
 | Train/validation/test? | Fit, tune, final evaluation; avoid leakage and test-set tuning. |
-| Bias vs variance? | Underfitting vs sensitivity to training samples; use learning curves/validation. |
+| Bias vs variance? | Bias is systematic prediction error under the chosen model/estimator; variance is sensitivity to training samples. High bias often underfits and high variance often overfits; use learning curves and validation rather than treating them as definitions. |
 | L1 vs L2? | Different penalties; L1 may induce sparsity, L2 shrinks coefficients. |
-| Precision vs recall? | False positive vs false negative trade-offs; choose threshold by task. |
+| Precision vs recall? | Precision = TP/(TP+FP); recall = TP/(TP+FN). Choose threshold by costs and task; specify handling of zero denominators. |
 | ROC-AUC vs PR-AUC? | Different ranking summaries; PR useful with rare positives; depends on prevalence. |
 | Calibration? | Predicted probabilities vs observed frequencies, distinct from ranking performance. |
 | Gradient descent? | Iterative parameter updates; learning rate and convergence considerations. |
@@ -990,6 +1079,12 @@ The later Cloud, AI and ML roadmaps provide learning sequences. Use this compact
 | Reproducible experiment? | Data/code versions, config, seeds where applicable, metrics and environment. |
 
 <a id="section-19"></a>
+
+### ML metric drill
+
+For TP=30, FP=10, FN=20 and TN=140: precision=0.75; recall=0.60; F1=2PR/(P+R)=2/3; accuracy=0.85. With class imbalance, accuracy alone can mislead. Use a validation set to choose thresholds, then evaluate once on held-out test data. For regression, MAE averages absolute residuals and RMSE is the square root of mean squared residuals. State units, sample weighting and the business cost of errors.
+
+---
 
 ## 19. Mock interviews, revision paths and readiness rubric
 
@@ -1530,6 +1625,8 @@ For every project, practise a two-minute overview followed by a deeper technical
 
 ## 29. Recommended learning resources
 
+For repository-specific navigation see the [guide index](README.md).
+
 Prefer official documentation for current behaviour and use structured courses for concepts. Tools and course versions can change, so check the current edition when you begin.
 
 ### Programming, DSA and CS fundamentals
@@ -1583,6 +1680,8 @@ Do not collect books instead of practising. Pick a resource that matches your cu
 <a id="section-30"></a>
 
 ## 30. Final action checklist
+
+Use the [practice tracker](PRACTICE_TRACKER.md) to record evidence and the [testing standard](DSA_Testing_Standard.md) before claiming that implementations pass.
 
 Use this as a living checklist. Do not mark a skill complete because you watched a video; mark it complete when you can explain or demonstrate it.
 

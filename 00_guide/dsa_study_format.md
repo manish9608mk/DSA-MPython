@@ -1,19 +1,42 @@
-# DSA-MPython — agreed study format
+# DSA-MPython — chapter writing and study standard
 
-Use the Arrays chapter as the standard for future chapters, unless the learner requests a change.
+The [Arrays](../01_foundations/02_arrays/README.md) and [Strings](../01_foundations/03_strings/README.md) chapters are reference layouts. Preserve their useful pedagogy, not accidental mistakes. Python 3.10+ is the baseline; label later-version or third-party APIs and provide a compatible alternative when feasible.
 
-## Concepts
-Start with a 00 beginner notebook explaining the data structure, Python-specific differences, syntax, memory, operations and basic drills. Use simple English, short Hinglish where helpful, practical examples, diagrams, executable code, dry runs and complexity reasoning. Organize by pattern; avoid excessive repetition. End with a detailed revision cheat sheet.
+## 1. Concept notebooks
 
-## Questions
-Use small notebooks (normally 2–5 questions each), grouped by pattern. Each question has:
-1. Problem Understanding & Clarifying Questions: task, example, input assumptions, 2–3 interviewer questions.
-2. Approach 1: Brute Force (Basic Idea): intuition, time/space complexity, short verbal explanation.
-3. Approach 2: Better Approach (If applicable): meaningful improvement and trade-offs, no invented intermediate method.
-4. Approach 3: Optimal Approach (Best Solution): pattern, correctness invariant, dry run, exact complexity, alternative trade-offs. All meaningful implementations are numbered and included in one executable Python cell, with shared edge-case assertions. Distinguish fastest asymptotic method from the practical interview choice.
-5. Interview Pitch (Ready-to-Speak Script): exactly one natural simple English paragraph explaining baseline, improvement, chosen algorithm and complexity. No nested headings or multiple speaking stages.
+Begin with a numbered beginner notebook (or the chapter's established numbering), followed by focused pattern notebooks and a revision sheet. Introduce prerequisites, vocabulary, data model, Python syntax and operations, diagrams, small examples, dry runs, invariants, complexity and common mistakes. Use simple English and short Hinglish where useful. Keep examples original or appropriately referenced. A learner must be able to execute a notebook from a fresh kernel, with imports and setup clearly supplied.
 
-## Roadmap and quality
-Provide concept study order, must-do questions, strengthening questions, prerequisite-based questions, links and a full practice checklist. Explain why each pattern works; prioritize independently solving unfamiliar questions rather than memorizing all code. Verify notebook structure, links, question coverage and changed files. Run Python tests when possible; never claim runtime success without execution. Preserve unrelated chapters. Commit to GitHub after verification. Local VS Code sync requires a clean working tree and git pull --ff-only origin main.
+## 2. Question notebooks
 
-Examples: [Arrays](../01_foundations/02_arrays/README.md) and [Strings](../01_foundations/03_strings/README.md).
+Normally group two to five related exercises. For each:
+
+1. Problem understanding: independently paraphrase the task, link the source, state constraints, input/output, assumptions and edge cases; add two or three relevant clarifying questions.
+2. Baseline: explain a correct straightforward algorithm, why it works, complexity, and when it is sufficient.
+3. Improvement if meaningful: identify repeated work, show the new invariant and trade-offs. Do not invent an intermediate method merely to fill a template.
+4. Chosen approach: give the best justified practical method for the stated constraints. Use “optimal” only with a justified lower bound or optimality proof; distinguish expected, worst-case and amortized bounds. Include proof, dry run, implementation and complexity.
+5. Executable code: provide clearly named implementations in one self-contained cell when practical; use separate cells if that improves readability. Preserve equivalent input contracts, avoid unintended mutation, and test every implementation.
+6. Interview pitch: one natural concise paragraph explaining baseline, improvement, invariant and complexity. Do not force memorized wording.
+
+## 3. Complexity and correctness
+
+State variables and units; include preprocessing, sorting, copying, repeated queries, output size, recursion stack and auxiliary memory. Use [Python complexity reference](Python_Complexity_Reference.md) and [pattern cheat sheet](pattern_cheatsheet_guide.md). Explain why greedy discards are safe, why DP state is sufficient and why graph visitation matches the cost model. Complexity arithmetic is not a correctness proof.
+
+## 4. Testing and review
+
+Follow [DSA testing standard](DSA_Testing_Standard.md). Use deterministic cases, boundary/negative/duplicate tests when permitted, regression tests and small seeded differential tests against a trusted baseline. Check mutation contracts. For alternative valid outputs, test validity rather than arbitrary exact ordering. Report runtime results only after executing the relevant code with the recorded interpreter, environment and commit; a passing sample does not prove general correctness.
+
+## 5. Roadmap and navigation
+
+Provide prerequisite order, must-do and strengthening questions, actual chapter links and a checklist. Prefer independent mixed practice over memorizing solutions. Record attempts in the [practice tracker](PRACTICE_TRACKER.md). Link to the [interview handbook](Interview_Guide_Corrected.md) for non-DSA preparation.
+
+## 6. Publication checklist
+
+- [ ] All constraints, assumptions, references and examples are correct.
+- [ ] Every meaningful method has a correctness argument, complexity and compatible executable code.
+- [ ] Tests cover legal boundaries and regressions; any unexecuted checks are labeled.
+- [ ] Markdown tables, relative links, notebook ordering and imports are consistent.
+- [ ] No secrets, private data, fabricated results or irrelevant files are included.
+- [ ] Review the diff; preserve unrelated chapters and existing local work.
+- [ ] Commit only the intended files after verification. To sync a clean local main branch, run git pull --ff-only origin main; if local changes or diverging history exist, inspect before merging.
+
+See the [guide index](README.md) for the maintained documentation hierarchy.

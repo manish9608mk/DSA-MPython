@@ -17,7 +17,11 @@ A structured, concept-first learning repository focused on understanding algorit
 | [Interview Preparation Guide](./00_guide/Interview_Guide_Corrected.md) | Plan your coding interview preparation. |
 | [Pattern Cheat Sheet](./00_guide/pattern_cheatsheet_guide.md) | Review common patterns and when to use them. |
 | [DSA Study Format](./00_guide/dsa_study_format.md) | Understand how concepts and practice solutions are organized. |
-| [Original Interview Guide](./00_guide/interview_guide.md) | Refer to the original preparation notes. |
+| [Guide index](./00_guide/README.md) | All maintained guides and navigation. |
+| [Practice tracker](./00_guide/PRACTICE_TRACKER.md) | Record independent practice and revision. |
+| [Python complexity reference](./00_guide/Python_Complexity_Reference.md) | Operation costs and version caveats. |
+| [Testing standard](./00_guide/DSA_Testing_Standard.md) | Verify examples and notebook implementations. |
+| [Original Interview Guide](./00_guide/interview_guide.md) | Superseded notice and historical version. |
 
 ## Learning Roadmap
 
