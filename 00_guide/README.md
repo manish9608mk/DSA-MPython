@@ -2,7 +2,7 @@
 
 Four complementary references for learning data structures and algorithms in Python, revising algorithmic patterns and preparing for software engineering interviews.
 
-[Main repository roadmap](../README.md) · Python 3.10+ · 24 DSA chapters
+[Main repository roadmap](../README.md) · Python 3.10+ · 24 DSA chapters + Python fundamentals
 
 ## Guides
 
@@ -15,7 +15,7 @@ Four complementary references for learning data structures and algorithms in Pyt
 
 ## How the guides work together
 
-Start with the [main DSA roadmap](../README.md) and learn the concepts and practice questions in the relevant chapter. When solving a new problem, use the **Pattern Cheat Sheet** to identify suitable techniques and the **Python Complexity Reference** to evaluate their time and space requirements. The **Interview Preparation Guide** extends this knowledge into live coding, project discussions and broader software engineering interviews.
+New programmers can start with [Python Fundamentals](../01_foundations/00_python_fundamentals/). Use the [main DSA roadmap](../README.md) and learn the concepts and practice questions in the relevant chapter. When solving a new problem, use the **Pattern Cheat Sheet** to identify suitable techniques and the **Python Complexity Reference** to evaluate their time and space requirements. The **Interview Preparation Guide** extends this knowledge into live coding, project discussions and broader software engineering interviews.
 
 ---
 

@@ -19,6 +19,7 @@ Build the language, data structure and complexity foundations required for later
 
 | Chapter | Focus |
 |---|---|
+| [00. Python Fundamentals](./01_foundations/00_python_fundamentals/) | First programs, syntax, control flow, functions, collections, objects and the Python toolkit for DSA |
 | [01. Time & Space Complexity](./01_foundations/01_time_and_space_complexity/) | Asymptotic analysis, loops, recurrences, memory and Python operation costs |
 | [02. Arrays](./01_foundations/02_arrays/) | Traversal, mutation, running state, rearrangement and matrix patterns |
 | [03. Strings](./01_foundations/03_strings/) | String operations, character frequencies, matching and transformations |
@@ -71,6 +72,7 @@ Explore more specialized algorithms, mathematical reasoning and stateful design 
 | [01. Advanced DSA](./05_advanced_interview_preparation/01_advanced_dsa/) | Advanced data structures and combined algorithmic techniques |
 | [02. Math & Number Theory](./05_advanced_interview_preparation/02_math_and_number_theory/) | Divisibility, primes, modular arithmetic and mathematical problem solving |
 | [03. Design Problems](./05_advanced_interview_preparation/03_design_problems/) | Data structure design, caches and stateful operations |
+
 ---
 
 **Goal:** Understand the concept, derive the algorithm, justify correctness and complexity, and solve unfamiliar problems independently.
