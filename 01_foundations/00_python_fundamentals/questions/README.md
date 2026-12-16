@@ -1,7 +1,5 @@
 # Python Fundamentals — Practice Questions
 
-30 original programming exercises grouped by the concepts they reinforce. Each notebook contains problem contracts, examples, solution reasoning, dry runs, complexity and executable Python code with assertions. Where a meaningfully different approach exists, compare the baseline and improved implementation.
-
 | Notebook | Questions | Concepts to study first | Problems |
 |---|---|---|---|
 | [Numbers and decisions](01_numbers_and_conditions.ipynb) | Q01–Q05 | 00–02 | Seconds conversion; sign classification; largest of three; leap year; valid grid coordinate |

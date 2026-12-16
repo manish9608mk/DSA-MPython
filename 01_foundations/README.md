@@ -2,7 +2,6 @@
 
 Build the foundations of data structures and algorithms in Python before moving to specialized problem-solving patterns. Learn to derive a solution, prove why it works, implement it independently, and analyze its cost.
 
-**6 chapters (including Python prerequisites) · 53 concept/revision notebooks · 50 practice notebooks · 270 exercise entries**
 
 [Full DSA roadmap](../README.md) | [Study format](../00_guide/dsa_study_format.md) | [Next phase](../02_core_problem_solving_patterns/README.md)
 

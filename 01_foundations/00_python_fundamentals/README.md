@@ -2,8 +2,6 @@
 
 Start here if you have never programmed or need to refresh Python before learning algorithms. This is a self-contained, DSA-focused introduction using Python 3.10+ and the standard library. It does not require prior Python knowledge or a separate course.
 
-The notebooks teach syntax through runnable examples, diagrams, dry runs and assertions, then connect the same concepts to algorithmic problem solving. Open them in a Python Jupyter kernel (for example, VS Code with Python and Jupyter support). All examples use fixed input or simulated streams so notebook execution does not require interactive input.
-
 ## Concepts and revision
 
 | Order | Notebook | Coverage |
