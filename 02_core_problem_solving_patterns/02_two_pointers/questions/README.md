@@ -37,13 +37,13 @@ Read [concept 04](../concepts/04_two_sequences_merge_and_matching.ipynb) first.
 
 Read [concept 05](../concepts/05_reverse_scanning_and_runs.ipynb) first.
 
-- [Q12 — Backspace String Compare (LC 844)](04_reverse_scanning.ipynb) — **Easy**. Find surviving characters without constructing the edited strings. [Problem](https://leetcode.com/problems/backspace-string-compare/).
+- [Q12 — Backspace String Compare (LC 844)](04_reverse_scanning.ipynb) — **Easy**. Find surviving characters without constructing the edited strings. [Problem](https://leetcode.com/problems/backspace-string-compare/). Reverse scans (05) — Reverse survivor traversal.
 
 ### Greedy pairing
 
 Read [concept 06](../concepts/06_sorting_greedy_pairing_and_exchange.ipynb) first.
 
-- [Q14 — Boats to Save People (LC 881)](05_greedy_pairing.ipynb) — **Medium**. Prove a greedy choice with an exchange argument. [Problem](https://leetcode.com/problems/boats-to-save-people/).
+- [Q14 — Boats to Save People (LC 881)](05_greedy_pairing.ipynb) — **Medium**. Prove a greedy choice with an exchange argument. [Problem](https://leetcode.com/problems/boats-to-save-people/). Greedy (06) — Exchange argument.
 
 ### Fixed element and bulk counting
 
@@ -59,21 +59,21 @@ Read [concept 07](../concepts/07_k_sum_duplicates_and_bulk_counting.ipynb) first
 
 Read [concept 04](../concepts/04_two_sequences_merge_and_matching.ipynb) first. Also read [concept 05 — reverse scanning and runs](../concepts/05_reverse_scanning_and_runs.ipynb).
 
-- [Q10 — Intersection of Two Arrays II (LC 350)](03_two_sequences.ipynb) — **Easy**. Compare frequency maps against sorted-stream matching. [Problem](https://leetcode.com/problems/intersection-of-two-arrays-ii/).
-- [Q13 — Long Pressed Name (LC 925)](04_reverse_scanning.ipynb) — **Easy**. Recognize repeated runs and distinguish them from ordinary subsequences. [Problem](https://leetcode.com/problems/long-pressed-name/).
+- [Q10 — Intersection of Two Arrays II (LC 350)](03_two_sequences.ipynb) — **Easy**. Compare frequency maps against sorted-stream matching. [Problem](https://leetcode.com/problems/intersection-of-two-arrays-ii/). Compare hashing vs sorted stream.
+- [Q13 — Long Pressed Name (LC 925)](04_reverse_scanning.ipynb) — **Easy**. Recognize repeated runs and distinguish them from ordinary subsequences. [Problem](https://leetcode.com/problems/long-pressed-name/). Match repeated runs.
 
 ### Greedy pairing and geometry
 
 Read [concept 06](../concepts/06_sorting_greedy_pairing_and_exchange.ipynb) first. Also read [concept 02 — opposite ends](../concepts/02_opposite_ends_and_sorted_search.ipynb) for the container proof.
 
-- [Q15 — Minimize Maximum Pair Sum in Array (LC 1877)](05_greedy_pairing.ipynb) — **Medium**. Derive extreme pairing through an exchange proof. [Problem](https://leetcode.com/problems/minimize-maximum-pair-sum-in-array/).
-- [Q24 — Container With Most Water (LC 11)](08_advanced_counting.ipynb) — **Medium**. Prove why narrowing a container while keeping its shorter side cannot improve its area. [Problem](https://leetcode.com/problems/container-with-most-water/).
+- [Q15 — Minimize Maximum Pair Sum in Array (LC 1877)](05_greedy_pairing.ipynb) — **Medium**. Derive extreme pairing through an exchange proof. [Problem](https://leetcode.com/problems/minimize-maximum-pair-sum-in-array/). Prove extreme pairing.
+- [Q24 — Container With Most Water (LC 11)](08_advanced_counting.ipynb) — **Medium**. Prove why narrowing a container while keeping its shorter side cannot improve its area. [Problem](https://leetcode.com/problems/container-with-most-water/). Prove shorter-boundary elimination.
 
 ### Monotone runs
 
 Read [concept 08](../concepts/08_running_bounds_mountains_and_rainwater.ipynb) first.
 
-- [Q19 — Longest Mountain in Array (LC 845)](07_boundaries_and_water.ipynb) — **Medium**. Scan strict increasing and decreasing runs without restarting work. [Problem](https://leetcode.com/problems/longest-mountain-in-array/).
+- [Q19 — Longest Mountain in Array (LC 845)](07_boundaries_and_water.ipynb) — **Medium**. Scan strict increasing and decreasing runs without restarting work. [Problem](https://leetcode.com/problems/longest-mountain-in-array/). Scan slopes and avoid repeated work.
 
 ## Advanced / prerequisites
 
@@ -81,15 +81,15 @@ Read [concept 08](../concepts/08_running_bounds_mountains_and_rainwater.ipynb) f
 
 Read [concept 08](../concepts/08_running_bounds_mountains_and_rainwater.ipynb) first. Revisit the stack and prefix/suffix alternatives after those topics; the pointer solutions can be studied now.
 
-- [Q20 — Shortest Unsorted Continuous Subarray (LC 581)](07_boundaries_and_water.ipynb) — **Medium**. Find the outermost inversion endpoints using forward maximum and backward minimum. [Problem](https://leetcode.com/problems/shortest-unsorted-continuous-subarray/).
-- [Q21 — Trapping Rain Water (LC 42)](07_boundaries_and_water.ipynb) — **Hard**. Derive per-position water and finalize the smaller known boundary maximum. [Problem](https://leetcode.com/problems/trapping-rain-water/).
+- [Q20 — Shortest Unsorted Continuous Subarray (LC 581)](07_boundaries_and_water.ipynb) — **Medium**. Find the outermost inversion endpoints using forward maximum and backward minimum. [Problem](https://leetcode.com/problems/shortest-unsorted-continuous-subarray/). Running extrema; revisit monotonic stack alternative later.
+- [Q21 — Trapping Rain Water (LC 42)](07_boundaries_and_water.ipynb) — **Hard**. Derive per-position water and finalize the smaller known boundary maximum. [Problem](https://leetcode.com/problems/trapping-rain-water/). Maxima formula; revisit prefix/suffix and stack alternatives later.
 
 ### Unique tuples and combinatorial counting
 
 Read [concept 07](../concepts/07_k_sum_duplicates_and_bulk_counting.ipynb) first. Review fixed-element search, combinations and modular arithmetic.
 
-- [Q23 — 4Sum (LC 18)](08_advanced_counting.ipynb) — **Medium**. Extend sorted pair search to two fixed values while skipping duplicate tuples. [Problem](https://leetcode.com/problems/4sum/).
-- [Q22 — Number of Subsequences That Satisfy the Given Sum Condition (LC 1498)](08_advanced_counting.ipynb) — **Medium**. Count disjoint groups of index subsets using powers of two and modular arithmetic. [Problem](https://leetcode.com/problems/number-of-subsequences-that-satisfy-the-given-sum-condition/).
+- [Q23 — 4Sum (LC 18)](08_advanced_counting.ipynb) — **Medium**. Extend sorted pair search to two fixed values while skipping duplicate tuples. [Problem](https://leetcode.com/problems/4sum/). Unique tuples and nested fixed elements.
+- [Q22 — Number of Subsequences That Satisfy the Given Sum Condition (LC 1498)](08_advanced_counting.ipynb) — **Medium**. Count disjoint groups of index subsets using powers of two and modular arithmetic. [Problem](https://leetcode.com/problems/number-of-subsequences-that-satisfy-the-given-sum-condition/). Counting subsets, modular powers.
 
 ## How to practice
 
@@ -100,3 +100,13 @@ Read [concept 07](../concepts/07_k_sum_duplicates_and_bulk_counting.ipynb) first
 5. Reattempt unfamiliar variations without looking at the solution.
 
 [Revision cheatsheet](../concepts/10_detailed_revision_cheatsheet.ipynb) · [Study standard](../../../00_guide/dsa_study_format.md) · [Back to chapter](../README.md)
+
+## Additional pattern notes
+
+**Opposite ends (02):** Safe endpoint movement, symmetry and output direction.
+
+**Reader/writer (03):** Stable valid prefix, run counting and mutation.
+
+**Two sequences (04):** Independent cursors and exhausted endpoint proof.
+
+**Fixed element / counts (07):** Monotone distance and bulk counting.

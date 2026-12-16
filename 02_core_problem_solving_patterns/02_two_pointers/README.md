@@ -22,39 +22,19 @@ Learn two pointers from the first index operation to advanced counting, greedy p
 
 Start with 00–01 before attempting any practice. Study 02–05 for core pointer movements. Then 06–08 for advanced applications. Notebook 09 previews linked-list cycle reasoning; revisit it after linked lists. Use 10 for revision.
 
-## 2. Must-do — 15 questions
+## 2. Practice questions
 
-| Group | Questions | Skill |
-|---|---|---|
-| Opposite ends (02) | [Q01 Reverse a list; Q02 Two Sum II; Q03 Squares of a Sorted Array; Q04 Reverse Vowels](questions/01_opposite_ends.ipynb) | Safe endpoint movement, symmetry and output direction. |
-| Reader/writer (03) | [Q05 Remove Element; Q06 Remove Duplicates II; Q07 Move Zeroes](questions/02_reader_writer.ipynb) | Stable valid prefix, run counting and mutation. |
-| Two sequences (04) | [Q08 Merge Strings Alternately; Q09 Is Subsequence; Q11 Interval List Intersections](questions/03_two_sequences.ipynb) | Independent cursors and exhausted endpoint proof. |
-| Reverse scans (05) | [Q12 Backspace String Compare](questions/04_reverse_scanning.ipynb) | Reverse survivor traversal. |
-| Greedy (06) | [Q14 Boats to Save People](questions/05_greedy_pairing.ipynb) | Exchange argument. |
-| Fixed element / counts (07) | [Q16 3Sum Closest; Q17 Valid Triangle Number; Q18 Count Pairs Below Target](questions/06_k_sum_and_counting.ipynb) | Monotone distance and bulk counting. |
+[Open the complete question index](questions/README.md) for problem links, approach cues and related concepts.
 
-## 3. Strengthening — 5 questions
-
-| Question | Why |
-|---|---|
-| [Q10 Intersection of Two Arrays II](questions/03_two_sequences.ipynb) | Compare hashing vs sorted stream. |
-| [Q13 Long Pressed Name](questions/04_reverse_scanning.ipynb) | Match repeated runs. |
-| [Q15 Minimize Maximum Pair Sum](questions/05_greedy_pairing.ipynb) | Prove extreme pairing. |
-| [Q19 Longest Mountain](questions/07_boundaries_and_water.ipynb) | Scan slopes and avoid repeated work. |
-| [Q24 Container With Most Water](questions/08_advanced_counting.ipynb) | Prove shorter-boundary elimination. |
-
-## 4. Advanced / prerequisites — 4 questions
-
-| Question | Prerequisite / skill |
-|---|---|
-| [Q20 Shortest Unsorted Continuous Subarray](questions/07_boundaries_and_water.ipynb) | Running extrema; revisit monotonic stack alternative later. |
-| [Q21 Trapping Rain Water](questions/07_boundaries_and_water.ipynb) | Maxima formula; revisit prefix/suffix and stack alternatives later. |
-| [Q22 Number of Subsequences That Satisfy the Given Sum Condition](questions/08_advanced_counting.ipynb) | Counting subsets, modular powers. |
-| [Q23 4Sum](questions/08_advanced_counting.ipynb) | Unique tuples and nested fixed elements. |
+| Practice group | Questions |
+|---|---:|
+| Must-do | 15 |
+| Strengthening | 5 |
+| Advanced / prerequisites | 4 |
 
 The recommended pointer solutions for Q20–Q23 can be studied now; other approaches connect to later chapters.
 
-## 5. Connect to Foundations
+## 3. Connect to Foundations
 
 - [Arrays](../../01_foundations/02_arrays/) — revisit 3Sum, 4Sum, Move Zeroes, Merge Sorted Array and other array transformations where available. Use the proof from this chapter rather than memorizing duplicate code.
 - [Strings](../../01_foundations/03_strings/) — palindrome and subsequence, character contracts and immutability.
@@ -62,15 +42,8 @@ The recommended pointer solutions for Q20–Q23 can be studied now; other approa
 - [Recursion](../../01_foundations/05_recursion/) — recursive enumeration baselines and general k-sum thinking.
 - [Sorting](../01_sorting/) — sorting cost, preserving indices, intervals and greedy reasoning.
 
-## 6. How to know that you understand two pointers
+## 4. Revision notes
 
-- Can you state an invariant, prove the movement, and explain termination?
-- Can you distinguish opposite ends, reader/writer, independent streams, and fast/slow?
-- Can you justify when sorted order is necessary and when sorting is wrong?
-- Can you distinguish output space, auxiliary space, and preprocessing cost?
-- Can you handle duplicates, strict comparisons, empty inputs, and mutation?
-- Can you solve unfamiliar variants without remembering exact code?
-
-**[Full practice questions](questions/README.md)** · [Back to Phase 02](../README.md)
+[Back to Phase 02](../README.md)
 
 Next: [Sliding Window](../03_sliding_window/).

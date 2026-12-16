@@ -73,19 +73,19 @@ Learn or revisit the named prerequisite before attempting these.
 
 ### Heap / priority queue
 
-- [Q30 — Top K Frequent Words (LC 692)](08_frequency_ranking_and_design.ipynb) — Respect lexicographic ties.
+- [Q30 — Top K Frequent Words (LC 692)](08_frequency_ranking_and_design.ipynb) — Respect lexicographic ties. Heap / priority queue
 
 ### List + map design
 
-- [Q31 — Insert Delete GetRandom O(1) (LC 380)](08_frequency_ranking_and_design.ipynb) — Swap-delete and keep index map consistent.
+- [Q31 — Insert Delete GetRandom O(1) (LC 380)](08_frequency_ranking_and_design.ipynb) — Swap-delete and keep index map consistent. List + map design
 
 ### Ordered windows / buckets
 
-- [Q34 — Contains Duplicate III (LC 220)](09_hash_tables_and_advanced_keys.ipynb) — Use integer buckets plus an index window.
+- [Q34 — Contains Duplicate III (LC 220)](09_hash_tables_and_advanced_keys.ipynb) — Use integer buckets plus an index window. Ordered windows / buckets
 
 ### Binary search + rolling hash
 
-- [Q35 — Longest Duplicate Substring (LC 1044)](09_hash_tables_and_advanced_keys.ipynb) — Verify rolling-hash candidates.
+- [Q35 — Longest Duplicate Substring (LC 1044)](09_hash_tables_and_advanced_keys.ipynb) — Verify rolling-hash candidates. Binary search + rolling hash
 
 ## Completion rule
 

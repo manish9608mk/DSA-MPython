@@ -59,21 +59,21 @@ Read concept notebook(s) 03, 06 first.
 
 Read concept notebook(s) 02 first.
 
-- [Q10 — Reverse a stack using recursion](03_unwinding_and_nested_structures.ipynb) — Separate restricted stack operations from indexing.
+- [Q10 — Reverse a stack using recursion](03_unwinding_and_nested_structures.ipynb) — Separate restricted stack operations from indexing. Separate restricted stack operations from indexing. Review concept 02.
 
 ### 2. Bit patterns
 
 Read concept notebook(s) 04 first.
 
-- [Q15 — Power of Two (LC 231)](04_halving_and_search.ipynb) — Compare recursion with bitwise invariants.
+- [Q15 — Power of Two (LC 231)](04_halving_and_search.ipynb) — Compare recursion with bitwise invariants. Compare recursion with bitwise invariants. Review concept 04.
 
 ### 3. Divide and conquer
 
 Read concept notebook(s) 03, 04 first.
 
-- [Q16 — Merge Sort (LC 912 — sorting preview)](04_halving_and_search.ipynb) — Split and merge sorted halves.
-- [Q17 — Maximum Subarray (LC 53 — divide-and-conquer revision)](05_divide_and_conquer_and_memoization.ipynb) — Combine segment summaries.
-- [Q18 — Majority Element (LC 169 — divide-and-conquer revision)](05_divide_and_conquer_and_memoization.ipynb) — Find and verify half candidates.
+- [Q16 — Merge Sort (LC 912 — sorting preview)](04_halving_and_search.ipynb) — Split and merge sorted halves. Split and merge sorted halves. Review concept 03, 04.
+- [Q17 — Maximum Subarray (LC 53 — divide-and-conquer revision)](05_divide_and_conquer_and_memoization.ipynb) — Combine segment summaries. Combine segment summaries. Review concept 03, 04.
+- [Q18 — Majority Element (LC 169 — divide-and-conquer revision)](05_divide_and_conquer_and_memoization.ipynb) — Find and verify half candidates. Find and verify half candidates. Review concept 03, 04.
 
 ## Advanced / prerequisites
 
@@ -88,12 +88,12 @@ Read concept notebook(s) 06 first.
 
 Read concept notebook(s) 02 first.
 
-- [Q27 — Maximum Depth of Binary Tree (LC 104)](07_cross_topic_recursion.ipynb) — Combine child depths.
+- [Q27 — Maximum Depth of Binary Tree (LC 104)](07_cross_topic_recursion.ipynb) — Combine child depths. Binary Trees — Combine child depths.
 
 ### 3. Interval recursion / Dynamic Programming
 
 Read concept notebook(s) 05 first.
 
-- [Q28 — Different Ways to Add Parentheses (LC 241)](07_cross_topic_recursion.ipynb) — Cache interval results without losing multiplicity.
+- [Q28 — Different Ways to Add Parentheses (LC 241)](07_cross_topic_recursion.ipynb) — Cache interval results without losing multiplicity. Interval recursion / Dynamic Programming — Cache interval results without losing multiplicity.
 
 [Revision cheat sheet](../concepts/07_detailed_revision_cheatsheet.ipynb) · [Full concept roadmap](../README.md) · [Repository study standard](../../../00_guide/dsa_study_format.md)

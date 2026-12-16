@@ -34,14 +34,9 @@ Build on the preceding phases. Learn to select advanced structures by workload, 
 
 Must-do builds essential skills. Strengthening strengthens transfer. Advanced / prerequisites includes advanced or prerequisite-based applications. Some questions revisit earlier patterns with a different technique; guided exercises need no external judge.
 
-## 4. Study workflow
+## 4. Study approach
 
-1. Read the beginner foundations and relevant concept notebook.
-2. Draw the state, invariant and update path.
-3. Derive a simple reference before choosing the optimized method.
-4. State preprocessing, per-operation cost, worst-case versus amortized behavior, and auxiliary storage.
-5. Run the shared assertions and add edge cases.
-6. Practise explaining the solution in one natural interview paragraph.
+Follow the shared [DSA study format](../00_guide/dsa_study_format.md).
 
 ## 5. Quick revision
 

@@ -50,7 +50,7 @@ Read concept 07 first.
 
 Read concept 05,07 first.
 
-- [Q32 — H-index (LC 274)](08_advanced_and_cross_topic.ipynb) — Clamp frequencies to possible ranks.
+- [Q32 — H-index (LC 274)](08_advanced_and_cross_topic.ipynb) — Clamp frequencies to possible ranks. Bounded ranks (concept 05,07) — Clamp frequencies to possible ranks.
 
 ## Strengthening
 
@@ -58,27 +58,27 @@ Read concept 05,07 first.
 
 Read concept 05 first.
 
-- [Q15 — Maximum Gap (LC 164)](04_selection_and_adjacent_order.ipynb) — Prove cross-bucket maximum gap.
+- [Q15 — Maximum Gap (LC 164)](04_selection_and_adjacent_order.ipynb) — Prove cross-bucket maximum gap. Prove cross-bucket maximum gap. Review concept 05.
 
 ### Merge indexed records
 
 Read concept 02,09 first.
 
-- [Q19 — Count of Smaller Numbers After Self (LC 315)](05_merge_counting_patterns.ipynb) — Preserve original indices.
+- [Q19 — Count of Smaller Numbers After Self (LC 315)](05_merge_counting_patterns.ipynb) — Preserve original indices. Preserve original indices. Review concept 02,09.
 
 ### Basic interval transformations
 
 Read concept 08 first.
 
-- [Q21 — Merge Intervals (LC 56)](06_intervals_and_scheduling.ipynb) — Sort start and merge.
-- [Q22 — Insert Interval (LC 57)](06_intervals_and_scheduling.ipynb) — Exploit already sorted disjoint input.
+- [Q21 — Merge Intervals (LC 56)](06_intervals_and_scheduling.ipynb) — Sort start and merge. Sort start and merge. Review concept 08.
+- [Q22 — Insert Interval (LC 57)](06_intervals_and_scheduling.ipynb) — Exploit already sorted disjoint input. Exploit already sorted disjoint input. Review concept 08.
 
 ### Restricted rearrangement
 
 Read concept 01,03 first.
 
-- [Q33 — Pancake Sorting (LC 969)](09_restricted_rearrangements.ipynb) — Fix suffix using allowed prefix flips.
-- [Q34 — Sort Array by Parity II (LC 922)](09_restricted_rearrangements.ipynb) — Match parity with position.
+- [Q33 — Pancake Sorting (LC 969)](09_restricted_rearrangements.ipynb) — Fix suffix using allowed prefix flips. Fix suffix using allowed prefix flips. Review concept 01,03.
+- [Q34 — Sort Array by Parity II (LC 922)](09_restricted_rearrangements.ipynb) — Match parity with position. Match parity with position. Review concept 01,03.
 
 ## Advanced / prerequisites
 
@@ -93,7 +93,7 @@ Read concept 04 first.
 
 Read concept 02,09 first.
 
-- [Q20 — Count of Range Sum (LC 327)](05_merge_counting_patterns.ipynb) — Count prefix differences with two pointers.
+- [Q20 — Count of Range Sum (LC 327)](05_merge_counting_patterns.ipynb) — Count prefix differences with two pointers. Prefix sums
 
 ### Greedy intervals
 
@@ -114,12 +114,12 @@ Read concept 07 first.
 
 Read concept 09 first.
 
-- [Q29 — Sort List (LC 148)](08_advanced_and_cross_topic.ipynb) — Relink sorted node runs.
+- [Q29 — Sort List (LC 148)](08_advanced_and_cross_topic.ipynb) — Relink sorted node runs. Linked list
 
 ### Quickselect and partition
 
 Read concept 03,09 first.
 
-- [Q30 — Wiggle Sort II (LC 324)](08_advanced_and_cross_topic.ipynb) — Separate duplicates using median partition.
+- [Q30 — Wiggle Sort II (LC 324)](08_advanced_and_cross_topic.ipynb) — Separate duplicates using median partition. Quickselect and partition
 
 [Revision cheat sheet](../concepts/10_detailed_revision_cheatsheet.ipynb) · [Study standard](../../../00_guide/dsa_study_format.md)

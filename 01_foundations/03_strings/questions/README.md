@@ -103,11 +103,11 @@ Review concept notebook(s) 01, 03.
 
 ### After KMP and palindrome patterns
 
-- [Q27 — Shortest Palindrome (LC 214) — advanced](07_pattern_matching.ipynb) — Shortest Palindrome: derive the longest palindromic prefix. Stretch problem.
+- [Q27 — Shortest Palindrome (LC 214) — advanced](07_pattern_matching.ipynb) — Shortest Palindrome: derive the longest palindromic prefix. Stretch problem. After KMP and palindrome patterns
 
 ### After Stack
 
-- [Q35 — Valid Parentheses (LC 20)](10_cross_topic_interview_problems.ipynb) — Valid Parentheses: last-opened bracket must close first.
+- [Q35 — Valid Parentheses (LC 20)](10_cross_topic_interview_problems.ipynb) — Valid Parentheses: last-opened bracket must close first. After Stack
 
 ### After Dynamic Programming
 
@@ -119,6 +119,5 @@ Review concept notebook(s) 01, 03.
 - [Q40 — Text Justification (LC 68)](11_serialization_and_justification.ipynb) — **Hard**. When the next word cannot fit, emit the current line. [Concept](../concepts/06_parsing_and_simulation.ipynb).
 
 [Revision cheat sheet](../concepts/08_detailed_revision_cheatsheet.ipynb) · [Full concept roadmap](../README.md)
-
 
 [Repository-wide DSA study format](../../../00_guide/dsa_study_format.md)

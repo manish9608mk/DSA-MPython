@@ -40,17 +40,9 @@ Learn how data representation affects algorithm design. Build each structure fro
 
 Must-do builds core skills; Strengthening tests transfer; Advanced / prerequisites includes harder or prerequisite-based applications. Some entries revisit earlier problems from a data-structure perspective.
 
-## 4. Study workflow
+## 4. Study approach
 
-1. Read the concept and draw the representation and state.
-2. Trace a small example before running code.
-3. Attempt a direct solution and identify unnecessary work.
-4. Derive the optimized invariant and justify each state update.
-5. Run assertions and add edge cases. Compare against a small reference implementation where provided.
-6. Explain time, auxiliary space, output space and amortization separately.
-7. Revise using the cheat sheet, then solve unfamiliar variations.
-
-Follow the [five-section study standard](../00_guide/dsa_study_format.md). Use Python 3.10+; slow baselines are intended for tiny inputs.
+Follow the shared [DSA study format](../00_guide/dsa_study_format.md).
 
 ## 5. Quick revision links
 

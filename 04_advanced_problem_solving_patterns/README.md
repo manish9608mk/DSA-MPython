@@ -43,15 +43,9 @@ Build on Foundations, Core Patterns and Data Structures. Learn to search decisio
 
 Must-do establishes essential patterns, Strengthening strengthens transfer, and Advanced / prerequisites contains advanced or prerequisite-based applications. Repeated questions across phases teach different methods. Practice collections are curated rather than exhaustive.
 
-## 4. Study workflow
+## 4. Study approach
 
-1. Read the beginner foundations and related concept notebook.
-2. Draw the decision tree, graph, state transition or ordering invariant.
-3. Attempt the task independently; derive the direct approach first.
-4. Prove the improvement, including any pruning, greedy exchange or DP recurrence.
-5. Run the supplied Python assertions and test additional edge cases.
-6. Analyze time and space including output, recursion, preprocessing, and integer bit length where relevant.
-7. Revise and attempt unfamiliar variations.
+Follow the shared [DSA study format](../00_guide/dsa_study_format.md).
 
 ## 5. Quick revision links
 

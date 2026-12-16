@@ -15,33 +15,18 @@ Imagine scheduling as many nonoverlapping meetings as possible. Choosing the ear
 - [06 greedy and interval patterns](concepts/06_greedy_and_interval_patterns.ipynb)
 - [99 detailed revision cheatsheet](concepts/07_detailed_revision_cheatsheet.ipynb)
 
-## 2. Must-do — 5 questions
+## 2. Practice questions
 
-- [Q01 — Jump Game (LC 55)](questions/01_greedy_reachability.ipynb) — **Medium**. Maintain farthest reachable index; if current index exceeds it, no later index reachable.
-- [Q02 — Jump Game II (LC 45)](questions/01_greedy_reachability.ipynb) — **Medium**. Treat reachable index ranges as BFS layers. Scan current layer to obtain farthest next-layer endpoint.
-- [Q04 — Merge Intervals (LC 56)](questions/02_interval_selection.ipynb) — **Medium**. Maintain final merged interval; extend if next start<=end, otherwise append.
-- [Q05 — Non-overlapping Intervals (LC 435)](questions/02_interval_selection.ipynb) — **Medium**. Keep earliest finishing compatible intervals; exchange any first chosen interval for earlier finish.
+[Open the complete question index](questions/README.md) for problem links, approach cues and related concepts.
 
-- [Q09 — Partition Labels (LC 763)](questions/04_greedy_boundaries_and_coverage.ipynb) — **Medium**. Compute last occurrence of each character.
+| Practice group | Questions |
+|---|---:|
+| Must-do | 5 |
+| Strengthening | 6 |
+| Advanced / prerequisites | 2 |
 
-## 3. Strengthening — 6 questions
-
-- [Q03 — Gas Station (LC 134)](questions/01_greedy_reachability.ipynb) — **Medium**. If running tank becomes negative at i, every candidate since last reset fails by i; restart at i+1.
-- [Q06 — Meeting Rooms II (LC 253)](questions/02_interval_selection.ipynb) — **Medium**. Sort start/end events; process end before start at equal times. Maximum simultaneous occupancy is necessary and sufficient.
-- [Q07 — Two City Scheduling (LC 1029)](questions/03_exchange_arguments.ipynb) — **Medium**. Sort differences A-B; choose n smallest differences for A, as exchange improves any inverted pair.
-
-- [Q10 — Valid Parenthesis String (LC 678)](questions/04_greedy_boundaries_and_coverage.ipynb) — **Medium**. DP tracks all possible nonnegative open counts after each prefix; O(n²) time O(n) space..
-- [Q11 — Hand of Straights (LC 846)](questions/04_greedy_boundaries_and_coverage.ipynb) — **Medium**. Count cards; repeatedly take smallest remaining and decrement next k consecutive counts.
-- [Q13 — Merge Triplets to Form Target Triplet (LC 1899)](questions/04_greedy_boundaries_and_coverage.ipynb) — **Medium**. Discard any triplet exceeding target in any coordinate: max cannot undo excess.
-
-## 4. Advanced / prerequisites — 2 questions
-
-- [Q08 — Candy (LC 135)](questions/03_exchange_arguments.ipynb) — **Hard**. Left-to-right increasing runs give lower bounds; right-to-left enforce opposite using max. Each child receives smallest amount satisfying both runs.
-
-- [Q12 — Video Stitching (LC 1024)](questions/04_greedy_boundaries_and_coverage.ipynb) — **Medium**. Sort by start and extend current covered endpoint using clip with farthest end among all starts <= current.
-
-## 5. Key concepts
+## 3. Key concepts
 
 Earliest finish maximizes count of nonoverlapping intervals; sort by start for merging; use heap or sweep for simultaneous occupancy. Prove exchange, stays-ahead or invariant. Greedy coin change fails for denominations 1,3,4 and amount 6. Distinguish strict and nonstrict comparisons.
 
-[Practice roadmap](questions/README.md) · [Revision](concepts/07_detailed_revision_cheatsheet.ipynb) · [Phase 04](../README.md) · [Study format](../../00_guide/dsa_study_format.md)
+[Revision](concepts/07_detailed_revision_cheatsheet.ipynb) · [Phase 04](../README.md) · [Study format](../../00_guide/dsa_study_format.md)

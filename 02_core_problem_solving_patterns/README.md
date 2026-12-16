@@ -44,17 +44,9 @@ Each chapter links concept notebooks to graded practice. Counts refer to questio
 - **Strengthening:** Strengthen weak patterns and compare trade-offs.
 - **Advanced / prerequisites:** Revisit prerequisite-based extensions after learning their supporting techniques.
 
-## 4. Study workflow for every chapter
+## 4. Study approach
 
-1. Understand the contract, Python operation costs, and real-world analogy.
-2. Trace the baseline on a small example and identify repeated work.
-3. Attempt the question independently before reading the solution.
-4. Derive the optimized invariant and prove that discarded candidates are irrelevant.
-5. Run the supplied assertions and add boundary cases or a small brute-force oracle.
-6. Explain time, auxiliary space, preprocessing and output costs separately.
-7. Practise the interview paragraph in your own words and revise using the cheat sheet.
-
-Use the [five-section study standard](../00_guide/dsa_study_format.md). Slow baselines are designed for small examples, not large judge inputs. Run notebooks from top to bottom using Python 3.10+.
+Follow the shared [DSA study format](../00_guide/dsa_study_format.md).
 
 ## 5. Quick revision links
 

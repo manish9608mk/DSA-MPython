@@ -50,17 +50,9 @@ Advanced previews build intuition for later chapters; do not treat them as requi
 
 The Must-do and Strengthening categories, including the complexity exercises, account for 201 question entries. Use this as a roadmap, not a rigid completion deadline. Repeated questions can be checked off once you can independently explain the new pattern.
 
-## 4. Study workflow for every chapter
+## 4. Study approach
 
-1. **Understand:** Read the relevant concept notebook. State the input contract, invariant and edge cases.
-2. **Trace:** Draw a small dry run and predict what the code will do before executing it.
-3. **Attempt:** Write a straightforward solution independently before opening the practice solution.
-4. **Optimize:** Identify repeated work or unnecessary storage. Compare meaningful alternatives.
-5. **Verify:** Run the supplied assertions and add your own edge cases. Explain correctness and time/auxiliary-space costs.
-6. **Explain:** Practise the interview pitch in your own simple English; do not memorize it word for word.
-7. **Revise:** Use the chapter cheat sheet, record mistakes, and solve unfamiliar variations.
-
-Coding practice follows the [five-section study standard](../00_guide/dsa_study_format.md): problem understanding, brute force, better approach where applicable, recommended solution with dry run and complexity, and a one-paragraph interview pitch. Meaningful implementations share one executable code cell per question. Complexity practice instead focuses on deriving time and space bounds.
+Follow the shared [DSA study format](../00_guide/dsa_study_format.md).
 
 ## 5. Quick revision links
 
@@ -72,7 +64,7 @@ Coding practice follows the [five-section study standard](../00_guide/dsa_study_
 | Hashing | [Hashing and Python basics](04_hashing/concepts/00_hashing_and_python_basics.ipynb) | [Cheat sheet](04_hashing/concepts/08_detailed_revision_cheatsheet.ipynb) |
 | Recursion | [Recursion and Python basics](05_recursion/concepts/00_recursion_and_python_basics.ipynb) | [Cheat sheet](05_recursion/concepts/07_detailed_revision_cheatsheet.ipynb) |
 
-## 7. Next phase
+## 6. Next phase
 
 Once the core patterns are comfortable, move to [Phase 02 — Core Problem-Solving Patterns](../02_core_problem_solving_patterns/README.md), beginning with [Sorting](../02_core_problem_solving_patterns/01_sorting/). Revisit deferred questions as you learn their prerequisites.
 

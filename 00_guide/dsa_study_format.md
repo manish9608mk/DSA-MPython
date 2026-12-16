@@ -29,8 +29,4 @@ Use deterministic cases, boundary/negative/duplicate tests when permitted, regre
 
 Provide prerequisite order, must-do and strengthening questions, actual chapter links. Prefer independent mixed practice over memorizing solutions. Link to the [interview handbook](Interview_Guide_Corrected.md) for non-DSA preparation.
 
-## 6. Publication standard
-
-Verify constraints, examples, correctness arguments, complexity, tests, imports, links and notebook ordering. Label unexecuted checks. Keep secrets and fabricated results out of the repository, review the diff and preserve unrelated work. Commit intended changes only. To sync a clean local main branch, run git pull --ff-only origin main; inspect local changes or diverging history before merging.
-
 See the [guide index](README.md) for the maintained documentation hierarchy.

@@ -6,9 +6,7 @@
 
 ## How to practise
 
-Read the relevant concept notebook, attempt the problem without looking at the answer, derive a correct baseline, improve it using the pattern, and explain the invariant and complexity. Run the shared assertions and add your own edge cases. Practise the one-paragraph English interview pitch in your own words. You do not need to memorize all 178 implementations. Tick a question only when you can independently reproduce and explain a valid solution.
-
-## Must-do
+Read the relevant concept notebook, attempt the problem without looking at the answer, derive a correct baseline, improve it using the pattern, and explain the invariant and complexity. Run the shared assertions and add your own edge cases. Practise the one-paragraph English interview pitch in your own words. You do not need to memorize all 178 implementations. ## Must-do
 
 ### 1. Scanning and basic state
 
