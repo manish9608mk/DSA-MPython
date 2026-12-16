@@ -54,7 +54,7 @@ Learn object identity, link manipulation, runner patterns, sorting and design. P
 
 [Arrays](../../01_foundations/02_arrays/README.md) — compare random access and memory. [Recursion](../../01_foundations/05_recursion/README.md) — stack depth. [Two Pointers](../../02_core_problem_solving_patterns/02_two_pointers/README.md) — runner and gap invariants.
 
-## 6. Mastery checklist
+## 6. Key concepts
 
 Draw node references, prove reversal and runner invariants, handle dummy nodes, compare identity not value, and restore input when promised. Test empty/singleton, repeated values and head/tail modifications. Follow the [study format](../../00_guide/dsa_study_format.md).
 

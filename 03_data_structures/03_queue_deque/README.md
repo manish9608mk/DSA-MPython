@@ -36,7 +36,7 @@ Learn FIFO, circular indexing, amortization, BFS frontiers and monotonic deque d
 - [Q09 — Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit (LC 1438)](questions/04_monotonic_deque_applications.ipynb) — Maintain min and max deques; shrink while range too wide.
 - [Q10 — Jump Game VI (LC 1696)](questions/04_monotonic_deque_applications.ipynb) — dp[i]=a[i]+max(dp[j]) for live predecessors. Maintain decreasing deque of DP scores, expire before computing next state.
 
-## 5. Mastery checklist
+## 5. Key concepts
 
 Explain FIFO, wraparound, amortization, enqueue-time marking, expiry and candidate dominance. Distinguish deque from priority queue. Revisit DP-dependent questions after dynamic programming. Connect to [Sliding Window](../../02_core_problem_solving_patterns/03_sliding_window/README.md).
 

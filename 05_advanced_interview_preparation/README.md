@@ -25,7 +25,7 @@ Build on the preceding phases. Learn to select advanced structures by workload, 
 
 ## 3. Practice priorities
 
-| Chapter | Must-do | Strengthening | Advanced / prerequisites | Practice checklist |
+| Chapter | Must-do | Strengthening | Advanced / prerequisites | practice questions |
 |---|---:|---:|---:|---|
 | Advanced DSA | 3 | 4 | 5 | [Question-wise roadmap](01_advanced_dsa/questions/README.md) |
 | Math & Number Theory | 6 | 6 | 3 | [Question-wise roadmap](02_math_and_number_theory/questions/README.md) |

@@ -35,7 +35,7 @@ An access-permission integer can store independent yes/no flags. Bit i has value
 
 - [Q07 — Gray Code (LC 89)](questions/02_counting_and_masks.ipynb) — **Medium**. Generate g(i)=i^(i>>1); adjacent binary counters change a suffix, XOR transform makes only one Gray bit change.
 
-## 5. Mastery checklist
+## 5. Key concepts
 
 XOR cancels pairs; x & (x-1) clears lowest set bit for nonnegative x; x & -x isolates it. Power of two requires x>0. Mask operations use O(B) bit work for B-bit integers; fixed 32-bit tasks are constant bounded work. Mask subsets encode chosen indices, not values. Mask negative values before fixed-width popcount or shifts.
 

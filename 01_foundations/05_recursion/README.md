@@ -11,7 +11,7 @@
 | 04 | [halving and divide and conquer](concepts/04_halving_and_divide_and_conquer.ipynb) | Binary search, fast exponentiation, merge sort, segment summaries, combine-step derivation and Karatsuba preview. |
 | 05 | [memoization and dynamic programming bridge](concepts/05_memoization_and_dynamic_programming_bridge.ipynb) | Repeated states, manual dictionary, cache decorators, top-down vs bottom-up, rolling variables and Fibonacci fast doubling. |
 | 06 | [branching recursion and backtracking bridge](concepts/06_branching_recursion_and_backtracking_bridge.ipynb) | Take/skip, permutations, fixed-size combinations, existence/count/enumeration, signed subsequence sums, pruning, path restoration and Hanoi. |
-| 07 | [detailed revision cheatsheet](concepts/07_detailed_revision_cheatsheet.ipynb) | Recursion templates, base/return table, correctness proof, recurrence shortcuts, debugging checklist and final self-test. |
+| 07 | [detailed revision cheatsheet](concepts/07_detailed_revision_cheatsheet.ipynb) | Recursion templates, base/return table, correctness proof, recurrence shortcuts, debugging reference and final self-test. |
 
 Study 00 and 01 first. Trace calls on paper before running the examples. Read 02 to understand pending work and nested data, then 03 before analyzing divide-and-conquer, memoization and branching in 04–06. Use 07 for revision after practice. All examples use Python's standard library. Karatsuba, trampolines and fast doubling are optional extensions on the first pass.
 
@@ -56,6 +56,6 @@ These are previews, not prerequisites for finishing the Recursion foundation. Re
 
 First finish the 19 must-do and 5 strengthening questions. Each question has all meaningful approaches in one code cell, shared assertions, a dry run and a single simple-English interview paragraph. For recursion, the practical optimal solution may be iterative. Completing a fixed question list is not a guarantee of mastery.
 
-**[Open the full question-by-question practice checklist](questions/README.md)** · [Study standard](../../00_guide/dsa_study_format.md) · [Back to Foundations](../README.md)
+**[Open the full question-by-question practice index](questions/README.md)** · [Study standard](../../00_guide/dsa_study_format.md) · [Back to Foundations](../README.md)
 
 Next: [Core problem-solving patterns](../../02_core_problem_solving_patterns/README.md), beginning with Sorting.

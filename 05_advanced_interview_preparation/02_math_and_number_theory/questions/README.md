@@ -1,4 +1,4 @@
-# Math & Number Theory — practice checklist
+# Math & Number Theory — practice questions
 
 [Concept roadmap](../README.md) · [Revision](../concepts/99_detailed_revision_cheatsheet.ipynb)
 

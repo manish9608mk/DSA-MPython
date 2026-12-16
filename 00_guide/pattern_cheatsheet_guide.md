@@ -460,28 +460,6 @@ Use the following in order. These are investigation steps, not mutually exclusiv
 | Marking BFS visited too late | For ordinary unweighted BFS, mark on enqueue; weighted relaxation algorithms use distances instead. |
 | Forgetting disconnected components | Start traversal from every still-unvisited node if the objective is graph-wide. |
 
-## 18. Final interview checklist
-
-Record results and revisit errors using the [practice tracker](PRACTICE_TRACKER.md).
-
-Before writing code:
-
-- [ ] I can state the brute-force solution and bottleneck.
-- [ ] I know the required condition/invariant for my chosen technique.
-- [ ] I know the complexity in terms of all relevant inputs (including queries, state size, output and edge count).
-- [ ] I know whether I can sort or mutate the input.
-- [ ] I can describe the state/recurrence for DP or state-space search.
-- [ ] I know which values or indices belong in the data structure.
-
-Before submitting:
-
-- [ ] Test empty input if permitted, single element, duplicates, all equal, zero and negative values if allowed.
-- [ ] Test smallest/largest valid k, impossible answers, and exact boundary equality.
-- [ ] Test disconnected/cyclic graphs, skewed trees, or degenerate grids when relevant.
-- [ ] Check off-by-one, strict vs non-strict comparisons, base cases and loop termination.
-- [ ] Explain correctness, time and auxiliary space; distinguish expected, worst-case and amortized costs.
-- [ ] Compare the optimized solution with brute force on small randomized inputs when practical.
-
 ## Repository navigation reference
 
 - [Complexity](../01_foundations/01_time_and_space_complexity/)

@@ -33,7 +33,7 @@ Think of autocomplete in a dictionary. Every edge represents one character, and 
 - [Q06 — Word Search II (LC 212)](questions/03_prefix_search_and_counted_tries.ipynb) — **Hard**. Insert words in trie; search board once from each cell, following only matching prefixes.
 - [Q09 — Maximum XOR With an Element From Array (LC 1707)](questions/03_prefix_search_and_counted_tries.ipynb) — **Hard**. Sort values and queries by m; insert eligible numbers into binary trie as threshold rises.
 
-## 5. Mastery checklist
+## 5. Key concepts
 
 Terminal markers, shared prefixes, wildcard branching, reverse tries, binary XOR tries and pruning. Count characters and visited nodes rather than merely words. Avoid creating missing nodes during read-only searches.
 

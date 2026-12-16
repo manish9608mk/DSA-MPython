@@ -1,4 +1,4 @@
-# Design Problems — practice checklist
+# Design Problems — practice questions
 
 [Concept roadmap](../README.md) · [Revision](../concepts/99_detailed_revision_cheatsheet.ipynb)
 

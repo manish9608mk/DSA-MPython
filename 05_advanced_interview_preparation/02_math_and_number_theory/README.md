@@ -39,7 +39,7 @@ Study exact integer reasoning, divisibility, modular arithmetic, counting and ma
 
 - [Q14 — Max Points on a Line (LC 149)](questions/05_number_cycles_slopes_and_factor_counts.ipynb) — **Hard**. For every anchor, group other points by reduced direction (dy/g,dx/g), where g=gcd(abs(dx),abs(dy)).
 
-## 5. Mastery checklist
+## 5. Key concepts
 
 Prove divisibility and counting rules before coding; state numeric assumptions and distinguish arithmetic steps from bit complexity. Test small inputs with direct oracles.
 

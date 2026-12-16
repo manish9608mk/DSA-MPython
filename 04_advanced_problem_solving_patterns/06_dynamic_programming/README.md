@@ -63,7 +63,7 @@ Prerequisites: Recursion, Arrays, Hashing, Backtracking, Binary Search and Bit M
 - [Q31 — Maximum Profit in Job Scheduling (LC 1235)](questions/11_scheduling_and_bitmask_search.ipynb) — **Hard**. Binary search last compatible finish.
 - [Q32 — Shortest Path Visiting All Nodes (LC 847)](questions/11_scheduling_and_bitmask_search.ipynb) — **Hard**. Multi-source BFS starts every singleton state at distance0.
 
-## 5. Mastery checklist
+## 5. Key concepts
 
 Explain state, recurrence, base cases, evaluation order and complexity. Derive 0/1 versus unbounded loop order, exact counting, string prefix states, grid dependencies, interval split order, stock transitions and bitmask sufficiency.
 

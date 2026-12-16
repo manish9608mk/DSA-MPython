@@ -57,7 +57,7 @@ Learn cumulative states from daily ledgers, then derive exact subarray counting,
 
 [Arrays](../../01_foundations/02_arrays/README.md) — range conventions and matrix traversal. [Hashing](../../01_foundations/04_hashing/README.md) — frequency maps. [Sliding Window](../03_sliding_window/README.md) — contrast monotone windows with signed exact sums. [Sorting](../01_sorting/README.md) — event sweep and merge-based counting.
 
-## 6. Mastery checklist
+## 6. Key concepts
 
 Derive half-open and inclusive formulas, explain query-before-insert and earliest/latest positions, prove remainder and XOR cancellation, apply difference events including sentinel boundaries, and trace 2D inclusion-exclusion. Explain why immutable prefix arrays do not support cheap online updates. The [five-section study standard](../../00_guide/dsa_study_format.md) applies throughout.
 

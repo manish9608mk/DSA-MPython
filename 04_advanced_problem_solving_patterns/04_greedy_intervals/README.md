@@ -40,7 +40,7 @@ Imagine scheduling as many nonoverlapping meetings as possible. Choosing the ear
 
 - [Q12 — Video Stitching (LC 1024)](questions/04_greedy_boundaries_and_coverage.ipynb) — **Medium**. Sort by start and extend current covered endpoint using clip with farthest end among all starts <= current.
 
-## 5. Mastery checklist
+## 5. Key concepts
 
 Earliest finish maximizes count of nonoverlapping intervals; sort by start for merging; use heap or sweep for simultaneous occupancy. Prove exchange, stays-ahead or invariant. Greedy coin change fails for denominations 1,3,4 and amount 6. Distinguish strict and nonstrict comparisons.
 

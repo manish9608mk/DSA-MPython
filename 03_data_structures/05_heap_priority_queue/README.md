@@ -45,7 +45,7 @@ Study the heap invariant, array representation, sift operations, heapify, select
 - [Q14 — IPO (LC 502)](questions/04_advanced_heap_applications.ipynb) — **Hard**. At each step scan unused feasible projects for largest profit.
 - [Q16 — Trapping Rain Water II (LC 407)](questions/04_advanced_heap_applications.ipynb) — **Hard**. Compute minimax escape level for every cell via multi-source Dijkstra from boundary.
 
-## 5. Mastery checklist
+## 5. Key concepts
 
 Explain heap order versus sorted order, sift direction, linear heapify, bounded heaps, k-way merge, median balance, tie breaking and lazy deletion. Connect to [Sorting](../../02_core_problem_solving_patterns/01_sorting/README.md), [Binary Tree](../04_binary_tree_bst/README.md) and [Queue](../03_queue_deque/README.md).
 

@@ -26,7 +26,7 @@
 - [16. High-level system design (HLD)](#section-16)
 - [17. Practical engineering, security and testing interview drills](#section-17)
 - [18. Specialisation interview practice bank](#section-18)
-- [19. Mock interviews, revision paths and readiness rubric](#section-19)
+- [19. Mock interviews and revision paths](#section-19)
 - [20. A realistic 30-day interview preparation sprint](#section-20)
 - [21. Study habits that improve preparation quality](#section-21)
 - [22. Cloud, DevOps, Platform Engineering and SRE](#section-22)
@@ -37,9 +37,8 @@
 - [27. Revision: speak, write and demonstrate](#section-27)
 - [28. Common preparation mistakes to avoid](#section-28)
 - [29. Recommended learning resources](#section-29)
-- [30. Final action checklist](#section-30)
 
-**Quick start:** [DSA pattern cheat sheet](pattern_cheatsheet_guide.md) · [technical practice](#section-10) · [backend](#section-15) · [mock and readiness plans](#section-19).
+**Quick start:** [DSA pattern cheat sheet](pattern_cheatsheet_guide.md) · [technical practice](#section-10) · [backend](#section-15) · [mock and revision plans](#section-19).
 
 ## How to use this guide
 
@@ -199,7 +198,7 @@ Use these only as rough heuristics:
 
 Always derive the complexity of your actual code, including nested loops, sorting, data-structure operations and repeated test cases.
 
-### 3.4 Implementation checklist
+### 3.4 Implementation guidance
 
 - Use a language and standard library you understand.
 - Follow the platform's input/output format exactly.
@@ -211,7 +210,7 @@ Always derive the complexity of your actual code, including nested loops, sortin
 
 ### 3.5 Practice realistically
 
-Complete at least a few full timed mocks before an important assessment. Three mocks is a reasonable initial target, not a magic number. Review each mock and record:
+Complete at least a few full timed mocks before an important assessment. Three mocks is a reasonable initial target, not a magic number. Review each mock to understand:
 
 - Problems solved and not solved.
 - Time spent understanding, planning, coding and debugging.
@@ -224,7 +223,7 @@ Complete at least a few full timed mocks before an important assessment. Three m
 
 ## 4. How to solve a coding problem in a live interview
 
-Use this process as a flexible checklist, not a script that you must recite word for word.
+Use this process flexibly rather than reciting a memorised script.
 
 1. **Clarify:** Ask about constraints, input guarantees, duplicates, ordering, empty input and expected output when unspecified.
 2. **Restate:** Summarise the problem in your own words to confirm understanding.
@@ -362,7 +361,7 @@ Policies differ by company, role and round. Some take-home assignments permit sp
 
 A resume gets you considered; your ability to explain and defend what it says helps you progress through interviews.
 
-### 8.1 Resume checklist for a fresher
+### 8.1 Resume guidance for a fresher
 
 A one-page resume is a useful target for many fresh graduates, but readability and relevance matter more than forcing everything onto one page.
 
@@ -385,7 +384,7 @@ For each project, explain:
 
 Use action verbs, but do not inflate responsibility. Do not add fake users, accuracy, latency improvements, traffic, team size or business impact. If you did not measure a number, describe the result qualitatively or run a measurement before publishing it.
 
-### 8.2 GitHub checklist
+### 8.2 GitHub portfolio guidance
 
 A strong repository should make it easy for someone else to understand and run the project.
 
@@ -459,7 +458,7 @@ This is a starting order, not a universal ranking. If the job description focuse
 
 ## 10. DSA interview handbook: from recognition to proof
 
-Companion references: [Python complexity](Python_Complexity_Reference.md), [testing standard](DSA_Testing_Standard.md), [practice tracker](PRACTICE_TRACKER.md).
+Companion references: [Python complexity](Python_Complexity_Reference.md) and [testing standard](DSA_Testing_Standard.md).
 
 Use [the pattern cheat sheet](pattern_cheatsheet_guide.md) as the primary pattern index. It contains conditions, complexity estimates, examples, and links to topic folders. Do not treat pattern names as answers: derive the state, invariant, or exchange argument for the particular problem.
 
@@ -538,7 +537,7 @@ These are suggested LeetCode IDs, not copied statements or predictions of interv
 | Advanced | 862, 315, 1192, 1755, 1483, 847 | Derive the state/structure, then compare against a simpler method. |
 | Data-structure design | 146, 380, 460, 981 | Explain average vs amortised complexity, invariants and edge cases. |
 
-A strong practice session: 5 minutes read/clarify, 10–15 minutes reason, 15–20 minutes code, 5–10 minutes test and review. Adjust these to the problem and interview format. Keep a log with problem, pattern, missed clue, failed approach, correction and next review date.
+A strong practice session: 5 minutes read/clarify, 10–15 minutes reason, 15–20 minutes code, 5–10 minutes test and review. Adjust these to the problem and interview format. Review missed clues and incorrect approaches before trying a fresh problem.
 
 <a id="section-11"></a>
 
@@ -1086,7 +1085,7 @@ For TP=30, FP=10, FN=20 and TN=140: precision=0.75; recall=0.60; F1=2PR/(P+R)=2/
 
 ---
 
-## 19. Mock interviews, revision paths and readiness rubric
+## 19. Mock interviews and revision paths
 
 ### 19.1 Choose a plan based on the actual deadline
 
@@ -1110,7 +1109,7 @@ If you have already solved many coding questions, skip familiar repetitions unti
 | Mock | Illustrative timing | Evidence |
 |---|---|---|
 | DSA live | 45 min: 5 clarify, 10 approach, 20 code, 10 tests/follow-ups | Correctness, invariant, complexity and communication. |
-| OA | 70–90 min or actual invited duration | Independent solving, reliable submission, error log. |
+| OA | 70–90 min or actual invited duration | Independent solving, reliable submission and review. |
 | SQL/CS | 45 min: 20 SQL, 25 fundamentals | Execute queries on a fixture; explain answers with examples. |
 | Backend/project | 45 min: 5 overview, 25 deep dive, 15 failure/trade-offs | Show actual code/tests; defend ownership and design. |
 | LLD/HLD | 45 min: requirements, model, core flow, trade-offs | Scope, APIs, state, correctness and failures. |
@@ -1118,34 +1117,7 @@ If you have already solved many coding questions, skip familiar repetitions unti
 
 Rotate topics and include at least one fully unfamiliar task. Ask a peer or use a self-recorded mock; follow the actual company's rules during assessments.
 
-### 19.3 Readiness rubric
-
-Score each skill 0–5 based on recent evidence, not confidence alone: 0 = not studied; 1 = recognise terminology; 2 = solve/explain with substantial help; 3 = independently handle standard tasks; 4 = handle unfamiliar tasks and follow-ups; 5 = consistently demonstrate correct reasoning, implementation, testing and trade-offs across several mocks.
-
-| Category | Weight | Evidence for a strong score |
-|---|---:|---|
-| Unseen standard DSA | 20 | Solve several fresh mixed problems independently with correct tests. |
-| Advanced DSA and follow-ups | 10 | Adapt constraints, prove approach and explain alternatives. |
-| Programming language and OOP | 10 | Explain behaviour and implement/debug small tasks. |
-| DBMS/SQL | 10 | Execute joins, windows, aggregation and explain transactions/indexes. |
-| OS/networking | 10 | Explain mechanisms using concrete examples and trade-offs. |
-| Backend/software engineering | 10 | Implement/test a reliable API or role-equivalent practical task. |
-| Project deep-dive | 10 | Demonstrate actual code, design, bugs, evidence and limitations. |
-| Design | 10 | Complete a scoped LLD/HLD discussion with clear invariants. |
-| Behavioral | 5 | Give truthful stories and answer follow-ups. |
-| Timed mock | 5 | Complete realistic mocks; review and fix recurring mistakes. |
-
-Weighted score = sum(weight × rating / 5). Example: 4/5 on a 20-weight skill contributes 16. Use the resulting score to prioritise low-evidence, high-relevance skills, not to predict hiring or to decide whether you are allowed to apply. Reweight categories based on the exact job description; a pure ML, cloud or data role may need a different rubric.
-
-### 19.4 Error and progress tracker template
-
-| Date | Role/topic | Task or mock | Independent? | Failure category | Root cause | Correction | Re-test date |
-|---|---|---|---|---|---|---|---|
-| YYYY-MM-DD | DSA | Unseen graph question | Yes/No | State definition | Missing resource in state | Re-derive state and test | YYYY-MM-DD |
-
-Keep weekly notes: what you can now demonstrate, which failures repeat, and which next exercise will test the correction. Track applications separately using the existing job-search section.
-
-### 19.5 Behavioral and project follow-up prompts
+### 19.3 Behavioral and project follow-up prompts
 
 | Prompt | Evidence to prepare |
 |---|---|
@@ -1178,7 +1150,7 @@ This is a revision sprint for someone who already knows basic programming. It is
 | Days 22–26 | Greedy and introductory DP, debugging, testing and project deep-dive | One timed OA mock; review errors rather than just counting solved problems. |
 | Days 27–30 | Behavioral stories, resume, company-specific revision and mock interviews | Two practice interviews, final resume check and a role-specific revision sheet. |
 
-### Day-before checklist
+### Preparation on the day before an interview
 
 - Read the invitation and job description again.
 - Check the time, time zone, location and meeting link.
@@ -1189,7 +1161,7 @@ This is a revision sprint for someone who already knows basic programming. It is
 
 ### After every interview
 
-Record the topics asked, what went well, where you struggled and what you will revise. Do not share confidential interview questions or violate a company's instructions. Use the notes to improve your preparation for future interviews.
+Reflect on what went well and where you struggled. Do not share confidential interview questions or violate a company's instructions. Use the notes to improve your preparation for future interviews.
 
 ---
 
@@ -1199,7 +1171,7 @@ Record the topics asked, what went well, where you struggled and what you will r
 
 1. **Consistency:** A manageable daily schedule is usually easier to sustain than irregular marathon sessions.
 2. **Active recall:** Close the solution and explain or re-implement it from memory.
-3. **Error log:** Record why a solution failed and what concept would prevent the mistake next time.
+3. **Learn from mistakes:** Understand why a solution failed and revisit the underlying concept.
 4. **Spaced revision:** Revisit older problems and concepts rather than solving only new questions.
 5. **Mock interviews:** Practise speaking and coding under realistic constraints. Quality matters more than reaching an arbitrary number.
 6. **Project depth:** Reserve time to build, test and document real software.
@@ -1548,23 +1520,7 @@ Do not apply solely because a title sounds attractive. Read the responsibilities
 
 Preparation without applications gives you no feedback from the market. Apply to suitable roles while improving your skills.
 
-### 26.1 Build a target list
-
-Create a simple tracker with:
-
-| Field | What to record |
-|---|---|
-| Company and role | Exact company and job title. |
-| Job link / requisition ID | Official job page and reference number. |
-| Location and work mode | City, remote/hybrid/on-site and relocation requirements. |
-| Eligibility | Degree, graduation year, marks/CGPA, work authorisation and other requirements. |
-| Required skills | The skills explicitly listed in the posting. |
-| Resume version | Which tailored resume you used. |
-| Application date and status | Applied, assessment, interview, rejected, offer or no response. |
-| Follow-up | Date and action, if appropriate. |
-| Learning notes | Skills or interview topics to improve. |
-
-### 26.2 Apply with relevance
+### 26.1 Apply with relevance
 
 - Apply through official company career pages where possible.
 - Tailor the top part of your resume to the role, but do not invent skills or experience.
@@ -1573,7 +1529,7 @@ Create a simple tracker with:
 - Apply to a balanced range of internships, graduate roles and junior roles for which you meet the requirements.
 - Continue applying while waiting for results. Do not treat an interview invitation as a confirmed offer.
 
-### 26.3 Learn from outcomes
+### 26.2 Learn from outcomes
 
 If applications receive no responses, review role fit, eligibility, resume clarity and project relevance. If you reach assessments but struggle, improve coding practice. If you reach technical interviews but cannot explain fundamentals, focus on CS concepts and project depth. If you repeatedly fail behavioral rounds, practise clearer, more specific examples.
 
@@ -1674,59 +1630,6 @@ Do not collect books instead of practising. Pick a resource that matches your cu
 - *Designing Machine Learning Systems* by Chip Huyen — ML systems and production considerations.
 - *Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow* by Aurélien Géron — practical ML foundations; check the edition and library versions.
 - *AI Engineering* by Chip Huyen — building applications with foundation models; check for the current edition and supporting materials.
-
----
-
-<a id="section-30"></a>
-
-## 30. Final action checklist
-
-Use the [practice tracker](PRACTICE_TRACKER.md) to record evidence and the [testing standard](DSA_Testing_Standard.md) before claiming that implementations pass.
-
-Use this as a living checklist. Do not mark a skill complete because you watched a video; mark it complete when you can explain or demonstrate it.
-
-### Core foundation
-
-- [ ] I can write code independently in one primary language.
-- [ ] I understand common DSA patterns and can explain complexity.
-- [ ] I can solve and test problems without copying a solution.
-- [ ] I understand OOP and basic software-design principles.
-- [ ] I can write practical SQL queries and explain indexes and transactions.
-- [ ] I can explain core OS and networking concepts.
-- [ ] I can use Git, debug code and write basic tests.
-
-### Projects and resume
-
-- [ ] I have one or two substantial projects that I personally understand.
-- [ ] My README explains setup, architecture, tests and limitations.
-- [ ] My public repositories contain no passwords, API keys or private data.
-- [ ] Every skill on my resume is something I can discuss honestly.
-- [ ] I can explain my personal contribution to each project.
-- [ ] My resume and project links have been checked.
-
-### Interview preparation
-
-- [ ] I have completed timed coding mocks and reviewed the mistakes.
-- [ ] I can explain a solution before, during and after coding.
-- [ ] I have revised the CS subjects relevant to my target jobs.
-- [ ] I have six to eight genuine behavioral examples.
-- [ ] I have practised at least one project deep-dive aloud.
-- [ ] I have read the specific job description and assessment instructions.
-
-### Specialisation
-
-- [ ] I have chosen one primary role family for the next preparation cycle.
-- [ ] I have built a project that demonstrates the skills required for that role.
-- [ ] I can explain the trade-offs and limitations of the technologies I used.
-- [ ] I have checked cloud costs, permissions and deployment security where relevant.
-
-### Job search
-
-- [ ] I maintain a tracker of relevant applications.
-- [ ] I apply to roles for which I meet the stated requirements.
-- [ ] I tailor my resume without exaggerating experience.
-- [ ] I review rejection and interview feedback for recurring gaps.
-- [ ] I continue applying while preparing.
 
 ---
 

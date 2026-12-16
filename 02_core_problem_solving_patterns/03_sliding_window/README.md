@@ -60,7 +60,7 @@ Learn how contiguous windows avoid repeated work, starting with rolling totals a
 - [Hashing](../../01_foundations/04_hashing/README.md) — frequency state and exact-count transformations.
 - [Two Pointers](../02_two_pointers/README.md) — aggregate pointer movement and invariants.
 
-## 6. Mastery checklist
+## 6. Key concepts
 
 Explain when a condition is monotone, derive longest versus shortest update timing, count suffixes without enumeration, handle duplicate requirements, and justify deque dominance. Test empty inputs, strict inequalities and signed counterexamples. Use the [agreed five-section study format](../../00_guide/dsa_study_format.md). Each code cell contains its own assertions; run all cells in order with Python 3.10+.
 

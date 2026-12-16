@@ -40,7 +40,7 @@ A route planner tries a branch, explores it, then returns to the junction before
 
 - [Q12 — Sudoku Solver (LC 37)](questions/04_duplicate_choices_and_constraint_search.ipynb) — **Hard**. Maintain row/column/box sets (or masks); choose blank with fewest legal digits (MRV) to fail early.
 
-## 5. Mastery checklist
+## 5. Key concepts
 
 Use start index for unordered choices, used indices for permutations, sorted same-depth skipping for duplicates. For positive candidates, remaining target decreases on reuse; zero or negative candidates invalidate that termination argument. For grids, mark and restore cells, and check bounds before indexing. Pruning removes only branches proved impossible; memoization is valid only when the key captures all relevant state. Enumeration is output-sensitive: subsets require Θ(n·2^n) total element copies in worst case, permutations Θ(n·n!).
 

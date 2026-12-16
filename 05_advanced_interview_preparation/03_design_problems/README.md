@@ -40,7 +40,7 @@ Study operation contracts, state invariants, caches, histories, iterators, aggre
 - [Q15 — Maximum Frequency Stack (LC 895)](questions/05_ordered_streams_and_frequency_design.ipynb) — **Hard**. Frequency buckets: group[f] stores values in order they reached frequency f, maxFreq tracks highest nonempty group.
 - [Q16 — All O(1) Data Structure (LC 432)](questions/05_ordered_streams_and_frequency_design.ipynb) — **Hard**. Keep counts in sorted buckets, key→bucket map.
 
-## 5. Mastery checklist
+## 5. Key concepts
 
 Specify APIs, choose state, prove invariants, explain per-operation cost and compare against a direct reference. Distinguish single-threaded interview code from distributed production requirements.
 

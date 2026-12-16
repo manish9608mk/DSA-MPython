@@ -12,7 +12,7 @@
 | 05 | [sliding window with hashing](concepts/05_sliding_window_with_hashing.ipynb) | Fixed windows, distinct counts, last-seen indices, longest and exactly-k windows with proof of at-most subtraction. |
 | 06 | [hash table internals and custom keys](concepts/06_hash_table_internals_and_custom_keys.ipynb) | Chaining, open addressing, tombstones, load factor, resizing, probing variants, custom equality and design. |
 | 07 | [rolling hash and ordered lookup](concepts/07_rolling_hash_and_ordered_lookup.ipynb) | Polynomial fingerprints, verified streaming matches, deliberate collision example, prefix hashes, ordered lookup and integer buckets. |
-| 08 | [detailed revision cheatsheet](concepts/08_detailed_revision_cheatsheet.ipynb) | Pattern recognition, invariants, costs, common mistakes, decision checklist and independent revision exercises. |
+| 08 | [detailed revision cheatsheet](concepts/08_detailed_revision_cheatsheet.ipynb) | Pattern recognition, invariants, costs, common mistakes, decision reference and independent revision exercises. |
 
 Read 00–04 first. Study 06 for collision handling and design after basic patterns. Learn 05 and 07 as cross-topic extensions; return to 08 for revision.
 
@@ -63,6 +63,6 @@ Read 00–04 first. Study 06 for collision handling and design after basic patte
 
 Use concept 08 for final revision. XOR examples are supplemental; advanced rolling hash and ordered windows can wait for their prerequisites. The existing 36-question roadmap remains unchanged.
 
-**[Full practice checklist](questions/README.md)** · [Study standard](../../00_guide/dsa_study_format.md) · [Foundations](../README.md)
+**[Full practice questions](questions/README.md)** · [Study standard](../../00_guide/dsa_study_format.md) · [Foundations](../README.md)
 
 Next: Recursion.

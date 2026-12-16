@@ -71,6 +71,6 @@ The recommended pointer solutions for Q20–Q23 can be studied now; other approa
 - Can you handle duplicates, strict comparisons, empty inputs, and mutation?
 - Can you solve unfamiliar variants without remembering exact code?
 
-**[Full practice checklist](questions/README.md)** · [Back to Phase 02](../README.md)
+**[Full practice questions](questions/README.md)** · [Back to Phase 02](../README.md)
 
 Next: [Sliding Window](../03_sliding_window/).

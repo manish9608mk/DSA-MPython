@@ -27,16 +27,10 @@ Follow [DSA testing standard](DSA_Testing_Standard.md). Use deterministic cases,
 
 ## 5. Roadmap and navigation
 
-Provide prerequisite order, must-do and strengthening questions, actual chapter links and a checklist. Prefer independent mixed practice over memorizing solutions. Record attempts in the [practice tracker](PRACTICE_TRACKER.md). Link to the [interview handbook](Interview_Guide_Corrected.md) for non-DSA preparation.
+Provide prerequisite order, must-do and strengthening questions, actual chapter links. Prefer independent mixed practice over memorizing solutions. Link to the [interview handbook](Interview_Guide_Corrected.md) for non-DSA preparation.
 
-## 6. Publication checklist
+## 6. Publication standard
 
-- [ ] All constraints, assumptions, references and examples are correct.
-- [ ] Every meaningful method has a correctness argument, complexity and compatible executable code.
-- [ ] Tests cover legal boundaries and regressions; any unexecuted checks are labeled.
-- [ ] Markdown tables, relative links, notebook ordering and imports are consistent.
-- [ ] No secrets, private data, fabricated results or irrelevant files are included.
-- [ ] Review the diff; preserve unrelated chapters and existing local work.
-- [ ] Commit only the intended files after verification. To sync a clean local main branch, run git pull --ff-only origin main; if local changes or diverging history exist, inspect before merging.
+Verify constraints, examples, correctness arguments, complexity, tests, imports, links and notebook ordering. Label unexecuted checks. Keep secrets and fabricated results out of the repository, review the diff and preserve unrelated work. Commit intended changes only. To sync a clean local main branch, run git pull --ff-only origin main; inspect local changes or diverging history before merging.
 
 See the [guide index](README.md) for the maintained documentation hierarchy.

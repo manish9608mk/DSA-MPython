@@ -1,4 +1,4 @@
-# Arrays — Practice roadmap and question checklist
+# Arrays — practice question index
 
 **56 interview questions · 16 practice notebooks · 178 Python implementations.** Start with the 27 must-do questions, then do the 8 strengthening questions. Complete the remaining 21 as you learn their prerequisites. The order below is intentional; Q numbers identify problems, not difficulty or the order you must solve them.
 
@@ -120,7 +120,7 @@ Do these after the named prerequisite. Do not get stuck on advanced questions wh
 - [Q45 — Baseball game (LC 682)](13_stack_and_advanced_dp.ipynb) — Simulate score history with a stack.
 - [Q46 — Count permutations with prefix inversion requirements (LC 3193) — optional](13_stack_and_advanced_dp.ipynb) — Optional advanced prefix inversion DP; after DP.
 
-## Mastery check
+## Concept review
 
 After Must-do and Strengthening, revisit the [revision cheat sheet](../concepts/06_detailed_revision_cheatsheet.ipynb). Pick 10–15 unfamiliar array problems whose prerequisites you already know. Try them without solution hints or pattern labels; explain your approach, code it and test it. Review the concept behind every mistake and retry difficult questions on another day. A fixed question list cannot guarantee every possible interview problem.
 

@@ -35,7 +35,7 @@ Prerequisites: prefix sums, binary search, trees, graphs, heaps. Learn range-que
 - [Q10 — Reconstruct Itinerary (LC 332)](questions/03_graph_connectivity_and_euler.ipynb) — **Hard**. Hierholzer: consume smallest unused outgoing edge, append vertex only when no outgoing edges remain; reverse postorder to splice circuits. Do not output greedy visits immediately.
 - [Q12 — Lowest common ancestor — repeated tree queries](questions/04_binary_lifting.ipynb) — **Guided**. Lift deeper node by depth difference; then from largest jump downward lift both only when ancestors differ. Their parents become LCA.
 
-## 5. Mastery checklist
+## 5. Key concepts
 
 Derive each invariant; state preprocessing, update, query and memory separately. Explain when prefix sum is preferable and when binary lifting is worthwhile. Run shared tests before moving on.
 

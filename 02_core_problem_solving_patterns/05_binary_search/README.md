@@ -59,7 +59,7 @@ Start with dictionary-like sorted search, derive boundary invariants and monoton
 
 [Arrays](../../01_foundations/02_arrays/README.md) — index ranges and sorted input. [Sorting](../01_sorting/README.md) — sorting cost and ordered keys. [Two Pointers](../02_two_pointers/README.md) — safe elimination and progress. [Prefix Sum](../04_prefix_sum_difference_array/README.md) — monotonicity only when appropriate, range query alternatives.
 
-## 6. Mastery checklist
+## 6. Key concepts
 
 Explain exact search versus lower/upper bounds, prove first/last true templates, justify midpoint progress, derive feasibility for capacity and placement, account for duplicate ambiguity, and explain median partition boundaries. State total predicate cost rather than just saying logarithmic. Follow the [five-section study standard](../../00_guide/dsa_study_format.md). Run every code cell using Python 3.10+.
 

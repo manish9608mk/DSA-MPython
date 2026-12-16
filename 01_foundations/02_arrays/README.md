@@ -57,6 +57,6 @@ Do not skip these forever: revisit them as each prerequisite is completed. In pa
 
 If you are stuck, revise the relevant concept, redo the question without notes, and try a fresh variation. Completing a fixed number of problems does not guarantee that you can solve every array problem. Mastery means transferring the idea to unfamiliar inputs and problem statements.
 
-**[Open the full question-by-question practice checklist](questions/README.md)** · [Back to Foundations](../README.md)
+**[Open the full question-by-question practice index](questions/README.md)** · [Back to Foundations](../README.md)
 
 Next: Strings, Hashing and Recursion, followed by the dedicated core problem-solving patterns.

@@ -74,6 +74,6 @@ Do not memorize duplicate solutions. Study the new invariant and revisit 3Sum / 
 
 Every practice question uses the [established study format](../../00_guide/dsa_study_format.md): problem understanding, baseline, meaningful improvement, recommended approach with dry run and complexity, and one English interview paragraph. All useful implementations share one code cell with assertions. Factorial and quadratic baselines are for tiny tests. Randomized bounds are expectations over random pivots; fixed seeds in examples support reproducibility, not a worst-case guarantee.
 
-**[Full question-by-question practice checklist](questions/README.md)** · [Back to Phase 02](../README.md)
+**[Full question-by-question practice index](questions/README.md)** · [Back to Phase 02](../README.md)
 
 Next: [Two Pointers](../02_two_pointers/).

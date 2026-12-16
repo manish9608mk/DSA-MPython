@@ -1,4 +1,4 @@
-# Advanced DSA — full practice checklist
+# Advanced DSA — full practice questions
 
 [Concept roadmap](../README.md) · [Revision](../concepts/99_detailed_revision_cheatsheet.ipynb)
 

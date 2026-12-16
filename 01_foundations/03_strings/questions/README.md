@@ -1,4 +1,4 @@
-# Strings — Practice roadmap and question checklist
+# Strings — practice question index
 
 **38 questions · 10 focused notebooks · 119 complete Python implementations.** Each question has the same five-section interview format as Arrays. Only meaningful alternatives are included; methods with identical asymptotic bounds may teach different trade-offs.
 

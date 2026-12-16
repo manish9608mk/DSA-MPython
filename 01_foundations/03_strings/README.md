@@ -65,7 +65,7 @@ These are not required for the first pass through strings. Revisit them after th
 
 Use notebook 08 to revise. Manacher and advanced matching are extensions; learn the simpler patterns first.
 
-**[Full question-by-question checklist](questions/README.md)** · [Back to Foundations](../README.md)
+**[Full question-by-question index](questions/README.md)** · [Back to Foundations](../README.md)
 
 Next: Hashing, then Recursion.
 

@@ -70,4 +70,4 @@ For enumeration compare normalized valid outputs only when order is unspecified.
 
 Example local command (requires Jupyter/nbconvert installed): `jupyter nbconvert --to notebook --execute path/to/notebook.ipynb --output /tmp/dsa-verified.ipynb`. Use a fresh output location, a suitable kernel and bounded timeout; execute only trusted notebooks in an appropriate environment. This command is an example, not a claim that it has been run here.
 
-See [study format](dsa_study_format.md), [Python complexity reference](Python_Complexity_Reference.md) and [practice tracker](PRACTICE_TRACKER.md).
+See [study format](dsa_study_format.md) and [Python complexity reference](Python_Complexity_Reference.md).

@@ -56,7 +56,7 @@ Prerequisites: Arrays, Hashing, Stack, Queue, Heap and Binary Search. Learn repr
 - [Q26 — Accounts Merge (LC 721)](questions/10_weighted_paths_and_union_find.ipynb) — **Medium**. Union accounts by email ownership; group all emails by root and sort.
 - [Q27 — Evaluate Division (LC 399)](questions/10_weighted_paths_and_union_find.ipynb) — **Medium**. Weighted DSU stores weight[x]=x/parent[x].
 
-## 5. Mastery checklist
+## 5. Key concepts
 
 Explain representation costs, traversal invariants, graph direction, cycle tests, DSU, shortest path restrictions and MST cut property. Compare against a tiny oracle and trace a disconnected example.
 

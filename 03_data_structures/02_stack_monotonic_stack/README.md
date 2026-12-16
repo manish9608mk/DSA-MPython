@@ -48,7 +48,7 @@ Learn LIFO, nested state, unresolved candidates, aggregate complexity, boundary 
 - [Q17 — Maximal Rectangle (LC 85)](questions/05_stack_boundaries_and_expression_extensions.ipynb) — **Hard**. For each bottom row maintain heights of consecutive ones.
 - [Q18 — Sum of Subarray Ranges (LC 2104)](questions/05_stack_boundaries_and_expression_extensions.ipynb) — **Medium**. For each left endpoint extend right and update running min/max; O(n²) time O(1) extra..
 
-## 5. Mastery checklist
+## 5. Key concepts
 
 Distinguish ordinary and monotonic stacks. Explain amortized pops, equality handling, contribution ownership, expression operand order and output-sensitive expansion. Test increasing, decreasing, repeated and empty inputs. Connect to [Recursion](../../01_foundations/05_recursion/README.md) and [Two Pointers](../../02_core_problem_solving_patterns/02_two_pointers/README.md).
 
